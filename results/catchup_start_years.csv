@@ -287,3 +287,211 @@ m_after_up,"ATM monthly, catch up after an up month",Monthly,2014,0.4109,-26602.
 m_after_up,"ATM monthly, catch up after an up month",Monthly,2016,0.4448,-26602.0,16.28,12187.1996,186933.0
 m_after_up,"ATM monthly, catch up after an up month",Monthly,2018,0.4258,-26602.0,16.28,11666.6079,186933.0
 m_after_up,"ATM monthly, catch up after an up month",Monthly,2020,0.4538,-26474.0,9.28,12227.7632,112667.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1990,0.22,-27603.0,8.11,6288.5724,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1992,0.2154,-27603.0,8.11,6155.0712,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1994,0.2161,-27603.0,8.11,6175.4693,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1996,0.2231,-27603.0,8.11,6376.0444,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1998,0.2183,-27603.0,8.11,6238.0237,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2000,0.1905,-27603.0,8.11,5443.2852,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2002,0.2059,-27603.0,8.11,5885.8979,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2004,0.2105,-27603.0,8.11,6015.0248,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2006,0.226,-27603.0,8.11,6458.0979,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2008,0.2374,-27603.0,8.11,6785.2378,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2010,0.2357,-27603.0,8.11,6735.7021,108702.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2012,0.3076,-20773.0,5.34,6874.544,74128.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2014,0.3194,-20773.0,5.34,7140.1413,74128.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2016,0.5422,-12819.0,3.3,7728.8081,45514.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2018,0.5437,-12819.0,3.3,7751.2208,45514.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2020,0.571,-12819.0,3.3,8139.3954,45514.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1990,0.0196,-259738.0,35.71,5113.7994,604750.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1992,0.0196,-259738.0,35.71,5123.7745,604750.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1994,0.02,-259738.0,35.71,5219.5985,604750.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1996,0.0189,-259738.0,35.71,4938.5847,604750.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1998,0.0396,-122721.0,17.98,4946.7721,290002.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2000,0.0723,-71418.0,17.98,5319.1098,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2002,0.0781,-71418.0,17.98,5747.605,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2004,0.0781,-71418.0,17.98,5742.8958,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2006,0.0828,-71418.0,17.98,6090.7632,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2008,0.085,-71418.0,17.98,6251.1849,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2010,0.082,-71418.0,17.98,6035.8189,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2012,0.0826,-71418.0,17.98,6082.2301,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2014,0.0799,-71418.0,17.98,5879.9365,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2016,0.0848,-71418.0,17.98,6243.6637,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2018,0.0788,-71418.0,17.98,5808.1844,239556.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2020,0.488,-12696.0,2.61,7017.8696,38806.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1990,0.259,-23783.0,4.81,6357.1618,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1992,0.2525,-23783.0,4.81,6199.6374,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1994,0.2541,-23783.0,4.81,6237.3696,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1996,0.2561,-23783.0,4.81,6287.1765,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1998,0.2525,-23783.0,4.81,6197.7707,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2000,0.2236,-23783.0,4.81,5488.3933,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2002,0.2422,-23783.0,4.81,5944.7628,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2004,0.2324,-23783.0,4.81,5706.2345,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2006,0.2403,-23783.0,4.81,5899.5511,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2008,0.2601,-23783.0,4.81,6384.8663,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2010,0.2545,-23783.0,4.81,6247.2795,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2012,0.2362,-23783.0,4.81,5797.9202,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2014,0.2487,-23783.0,4.81,6105.6775,71909.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2016,0.4542,-14802.0,2.95,6723.0369,39953.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2018,0.4085,-14802.0,2.95,6047.4622,39953.0
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2020,0.3988,-14802.0,2.95,5903.8868,39953.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,1990,0.1683,-14355.0,1.0,2696.2489,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,1992,0.1652,-14355.0,1.0,2646.2942,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,1994,0.1665,-14355.0,1.0,2667.7218,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,1996,0.183,-14355.0,1.0,2932.1276,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,1998,0.1741,-14355.0,1.0,2789.5359,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2000,0.1274,-14355.0,1.0,2041.6045,24355.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2002,0.1576,-14132.0,1.0,2423.9578,24132.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2004,0.157,-14132.0,1.0,2415.0145,24132.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2006,0.21,-11647.0,1.0,2931.1191,21647.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2008,0.2979,-9644.0,1.0,3440.0863,19644.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2010,0.2733,-9644.0,1.0,3155.44,19644.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2012,0.2752,-9644.0,1.0,3178.0679,19644.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2014,0.2896,-9644.0,1.0,3344.2303,19644.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2016,0.3944,-8936.0,1.0,4554.4847,18936.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2018,0.332,-8936.0,1.0,3833.4797,18936.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Mar/Jun/Sep/Dec,2020,0.673,-8316.0,1.0,5759.9602,18316.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,1990,0.0368,-31883.0,1.0,1237.642,41883.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,1992,0.0375,-31883.0,1.0,1259.3944,41883.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,1994,0.0422,-31883.0,1.0,1416.4894,41883.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,1996,0.0306,-31883.0,1.0,1029.0304,41883.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,1998,0.0425,-25865.0,1.0,1192.663,35865.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2000,0.0771,-22346.0,1.0,1766.5906,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2002,0.1,-22346.0,1.0,2289.9967,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2004,0.0934,-22346.0,1.0,2139.6291,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2006,0.104,-22346.0,1.0,2382.082,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2008,0.1238,-22346.0,1.0,2834.6622,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2010,0.0998,-22346.0,1.0,2286.6632,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2012,0.1151,-22346.0,1.0,2637.3588,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2014,0.1013,-22346.0,1.0,2322.7703,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2016,0.1096,-22346.0,1.0,2513.3144,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2018,0.0666,-22346.0,1.0,1534.1187,32346.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Jan/Apr/Jul/Oct,2020,0.2793,-11281.0,1.0,3627.5966,21281.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,1990,0.2354,-12610.0,1.0,3594.5812,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,1992,0.2191,-12610.0,1.0,3345.9905,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,1994,0.2173,-12610.0,1.0,3318.1175,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,1996,0.2281,-12610.0,1.0,3483.8055,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,1998,0.2263,-12610.0,1.0,3456.239,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2000,0.1864,-12610.0,1.0,2846.0495,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2002,0.2257,-12610.0,1.0,3233.7791,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2004,0.1924,-12610.0,1.0,2755.4418,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2006,0.1912,-12610.0,1.0,2738.8209,22610.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2008,0.2634,-11024.0,1.0,3122.8795,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2010,0.2554,-11024.0,1.0,3028.0288,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2012,0.1936,-11024.0,1.0,2294.9084,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2014,0.2277,-11024.0,1.0,2542.9403,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2016,0.3349,-11024.0,1.0,3692.1222,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2018,0.2111,-11024.0,1.0,2326.9131,21024.0
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",Feb/May/Aug/Nov,2020,0.2435,-11024.0,1.0,2684.8247,21024.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1990,0.1221,-49708.0,21.09,6085.6101,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1992,0.1175,-49708.0,21.09,5856.5808,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1994,0.1158,-49708.0,21.09,5773.2697,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1996,0.1205,-49708.0,21.09,6007.1891,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,1998,0.1182,-49708.0,21.09,5894.2486,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2000,0.1014,-49708.0,21.09,5054.3416,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2002,0.1096,-49708.0,21.09,5465.328,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2004,0.1016,-49708.0,21.09,5065.0104,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2006,0.1065,-49708.0,21.09,5307.0484,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2008,0.1104,-49708.0,21.09,5501.7268,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2010,0.1099,-49708.0,21.09,5476.9319,260599.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2012,0.1966,-27136.0,9.88,5566.4265,125909.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2014,0.2086,-27136.0,9.88,5905.0617,125909.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2016,0.465,-11260.0,3.7,6309.4176,46741.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2018,0.4877,-11260.0,3.7,6617.5121,46741.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Mar/Jun/Sep/Dec,2020,0.5323,-11260.0,3.54,7223.269,46628.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1990,0.0667,-81774.0,13.87,5457.5737,215775.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1992,0.0678,-81774.0,13.87,5543.9085,215775.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1994,0.069,-81774.0,13.87,5648.4831,215775.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1996,0.0679,-81774.0,13.87,5555.7166,215775.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,1998,0.0662,-81774.0,13.87,5420.8318,215775.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2000,0.1105,-46801.0,9.1,5174.8425,126929.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2002,0.2633,-19457.0,9.1,5591.716,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2004,0.2558,-19457.0,9.1,5433.4289,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2006,0.2691,-19457.0,9.1,5716.5917,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2008,0.2804,-19457.0,9.1,5955.8265,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2010,0.2725,-19457.0,9.1,5789.1946,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2012,0.2733,-19457.0,9.1,5807.4275,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2014,0.2687,-19457.0,9.1,5711.5527,108818.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2016,0.286,-19457.0,4.06,6080.3382,60070.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2018,0.2926,-19457.0,4.06,6221.0359,60070.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Jan/Apr/Jul/Oct,2020,0.5516,-12176.0,2.89,7354.6586,40839.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1990,0.2834,-18868.0,5.17,6194.8859,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1992,0.2809,-18868.0,5.17,6139.9184,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1994,0.2802,-18868.0,5.17,6124.4026,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1996,0.2823,-18868.0,5.17,6169.4577,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,1998,0.2825,-18868.0,5.17,6175.0904,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2000,0.2388,-18868.0,5.17,5219.4644,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2002,0.2605,-18868.0,5.17,5694.4107,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2004,0.2527,-18868.0,5.17,5523.8513,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2006,0.2597,-18868.0,5.17,5677.5393,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2008,0.315,-17690.0,5.17,6000.0027,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2010,0.3147,-17690.0,5.17,5994.8044,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2012,0.3034,-17690.0,5.17,5778.8784,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2014,0.3173,-17690.0,5.17,6043.2201,68781.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2016,0.3686,-17690.0,3.77,6519.9962,53573.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2018,0.3682,-17690.0,3.77,6513.1873,53573.0
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",Feb/May/Aug/Nov,2020,0.3574,-17690.0,3.77,6322.6495,53573.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,1990,0.1835,-56906.0,23.06,10494.0012,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,1992,0.1837,-56906.0,23.06,10505.4005,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,1994,0.1919,-56906.0,23.06,10975.0756,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,1996,0.1941,-56906.0,23.06,11103.0098,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,1998,0.1847,-56906.0,23.06,10560.7695,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2000,0.1772,-56906.0,23.06,10132.3332,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2002,0.1763,-56906.0,23.06,10082.5829,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2004,0.1815,-56906.0,23.06,10381.5659,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2006,0.2677,-39754.0,23.06,10854.2469,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2008,0.2767,-39754.0,23.06,11218.0213,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2010,0.2645,-39754.0,23.06,10723.1416,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2012,0.3123,-34780.0,23.06,11107.7662,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2014,0.313,-34780.0,23.06,11130.3902,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2016,0.3323,-34780.0,23.06,11817.6167,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2018,0.3318,-34780.0,23.06,11799.2615,265386.0
+m_skip,"ATM monthly, sell only after an up month, catch up then",Monthly,2020,0.5728,-21153.0,8.93,12399.0609,106589.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,1990,0.1303,-49735.0,4.99,6640.8668,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,1992,0.1254,-49735.0,4.99,6390.9184,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,1994,0.1247,-49735.0,4.99,6356.7714,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,1996,0.1292,-49735.0,4.99,6583.9721,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,1998,0.1267,-49735.0,4.99,6461.1599,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2000,0.1034,-49735.0,4.99,5270.3375,98786.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2002,0.1801,-32110.0,4.99,5957.5771,82060.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2004,0.1661,-32110.0,4.99,5495.2836,82060.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2006,0.1782,-32110.0,4.99,5893.5453,82060.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2008,0.3345,-18358.0,4.82,6362.8972,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2010,0.3375,-18358.0,4.82,6420.3884,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2012,0.3386,-18358.0,4.82,6440.2281,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2014,0.3576,-18358.0,4.82,6801.941,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2016,0.3887,-18358.0,4.82,7393.8369,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2018,0.3964,-18358.0,4.82,7539.8036,66572.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Mar/Jun/Sep/Dec,2020,0.6323,-11313.0,2.53,8800.6318,33692.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,1990,0.1715,-28997.0,3.6,5933.6045,61437.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,1992,0.1741,-28997.0,3.57,6024.6248,61437.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,1994,0.1768,-28997.0,3.57,6116.8377,61437.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,1996,0.1726,-28997.0,3.57,5973.2428,61437.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,1998,0.1716,-28997.0,3.57,5938.5128,61437.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2000,0.171,-28486.0,3.57,5832.5544,60466.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2002,0.2909,-19868.0,3.57,6457.4923,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2004,0.2769,-19868.0,3.57,6147.9281,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2006,0.2955,-19868.0,3.57,6561.0937,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2008,0.3024,-19868.0,3.09,6714.3898,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2010,0.297,-19868.0,3.09,6595.8729,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2012,0.2987,-19868.0,3.09,6635.0244,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2014,0.2887,-19868.0,3.09,6414.198,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2016,0.3174,-19868.0,3.09,7050.8969,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2018,0.3101,-19868.0,3.09,6891.8052,48674.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Jan/Apr/Jul/Oct,2020,0.4371,-17902.0,3.09,8421.6511,40307.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,1990,0.1537,-37275.0,5.55,6725.5676,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,1992,0.1517,-37275.0,5.55,6640.5794,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,1994,0.1531,-37275.0,5.55,6702.9466,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,1996,0.154,-37275.0,5.55,6741.9916,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,1998,0.1522,-37275.0,5.55,6662.5079,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2000,0.1246,-37275.0,5.55,5455.763,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2002,0.1822,-32562.0,5.55,5981.2313,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2004,0.1751,-32562.0,5.55,5748.1268,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2006,0.1867,-32562.0,5.55,6128.2118,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2008,0.2049,-32562.0,5.55,6725.9724,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2010,0.1925,-32562.0,5.55,6317.9056,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2012,0.1818,-32562.0,5.55,5967.6022,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2014,0.1879,-32562.0,5.55,6166.9579,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2016,0.2168,-32562.0,5.55,7117.864,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2018,0.2064,-32562.0,5.55,6774.9936,88071.0
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",Feb/May/Aug/Nov,2020,0.1969,-32562.0,5.55,6465.1029,88071.0

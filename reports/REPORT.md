@@ -14,7 +14,7 @@
 
 8. **From 2008, winning back every loss in one quarter (section 9).** On $100k of base notional, not reinvested: a normal quarter that expires OTM pays about $4,216; total P&L $242,680 (fixed size: $151,765). The worst cumulated loss was -$53,140 at an expiry and -$104,425 inside a quarter, holding up to 7.9x size ($793,846 of notional).
 9. **Combined with the NQ pyramid strategy in one account (section 10).** Per $100k pyramid unit plus 1-2 put units (-5% hedge, recovery rule): Calmar 0.43 alone, 0.47-0.50 combined, with $85,366-$95,197 a year instead of $75,535. The pyramid holds little NQ when the market is down, so one account needs 19-24% less capital than two. Profit per dollar of peak capital does not improve (36% alone, 35% and 32% combined), and in choppy corrections (2010, 2015-16, 2025) both lose together. The longest stretch below an old P&L high shrinks from 3.6 to 2.5 years (pyramid + 2 put units).
-10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up trade only after NQ has risen for a quarter. With the -5% hedge, over 48 start-year and calendar tests: median Calmar 0.26 against 0.20 at fixed size and 0.19 catching up at once; worst day -$48,189 instead of -$131,230, at most 11x size. It is still a martingale: with implied vol 10% below the model it needed up to 45x.
+10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up trade only after NQ has risen for a quarter. With the -5% hedge, over 48 start-year and calendar tests: median Calmar 0.26 against 0.20 at fixed size and 0.19 catching up at once; worst day -$48,189 instead of -$131,230, at most 11x size. It is still a martingale: with implied vol 10% below the model it needed up to 45x. Selling only after an up quarter (and catching up then) was worse: worst day -$259,738, up to 36x.
 
 ## 1. What was tested
 
@@ -577,7 +577,7 @@ Every variant keeps the delta hedge from 5% below the strike until expiry, on $1
 
 ### 9.6 When to make the catch-up trade: at once, after an up quarter, or after a win
 
-A put is sold every period. After a loss the recovery rule sizes one trade so that, if it expires out of the money, it repays the whole cumulated loss plus the normal premium. Three timings for that catch-up trade: *at the next trade* (the rule used so far); *after an up period*: only when NQ closed higher at this roll than at the previous roll, otherwise the put is still sold, at base size, and the catch-up waits; *after a win*: only when the previous trade made money. $100k of notional at a time, not reinvested; quarterly puts on three roll calendars and monthly puts, from 2008 and from 1990 (6 quarterly tests, 2 monthly). The reinvested columns trade 1x a $100k account and reset the base after each new high, with margin (10% of notional) capping the size.
+A put is sold every period. After a loss the recovery rule sizes one trade so that, if it expires out of the money, it repays the whole cumulated loss plus the normal premium. Three timings for that catch-up trade: *at the next trade* (the rule used so far); *after an up period*: only when NQ closed higher at this roll than at the previous roll, otherwise the put is still sold, at base size, and the catch-up waits; *after a win*: only when the previous trade made money; *sell only after an up period*: after a down period nothing is sold, and the next sale (after an up period) is sized to win back the whole loss: put payouts minus premiums, net of the hedge's P&L and all trading costs. $100k of notional at a time, not reinvested; quarterly puts on three roll calendars and monthly puts, from 2008 and from 1990 (6 quarterly tests, 2 monthly). The reinvested columns trade 1x a $100k account and reset the base after each new high, with margin (10% of notional) capping the size.
 
 **ATM quarterly put, -5% hedge to expiry:**
 
@@ -587,6 +587,8 @@ A put is sold every period. After a loss the recovery rule sizes one trade so th
 | Catch up at the next trade | $10,133 | 0.19 | 0.06 | -$131,230 | 18.0x | $311,270 | 85% | no |
 | Catch up after an up period | $7,575 | 0.23 | 0.12 | -$48,189 | 10.8x | $142,997 | 66% | no |
 | Catch up after a winning trade | $6,271 | 0.08 | 0.04 | -$107,915 | 26.5x | $373,198 | 88% | no |
+| Sell only after an up period, catch up then | $6,785 | 0.23 | 0.02 | -$259,738 | 35.7x | $604,750 | 100% | 2 test(s) |
+| Sell only after an up period, fixed size | $3,440 | 0.20 | 0.04 | -$31,883 | 1.0x | $41,883 | 33% | no |
 
 **ATM monthly put, -5% hedge to expiry:**
 
@@ -596,26 +598,48 @@ A put is sold every period. After a loss the recovery rule sizes one trade so th
 | Catch up at the next trade | $17,005 | 0.07 | 0.01 | -$1,451,354 | 219.7x | $3,647,930 | 100% | no |
 | Catch up after an up period | $11,387 | 0.28 | 0.14 | -$80,169 | 16.3x | $195,794 | 68% | no |
 | Catch up after a winning trade | $10,770 | 0.22 | 0.11 | -$94,744 | 16.3x | $233,802 | 72% | no |
+| Sell only after an up period, catch up then | $11,218 | 0.23 | 0.18 | -$56,906 | 23.1x | $265,386 | 82% | no |
+| Sell only after an up period, fixed size | $4,075 | 0.18 | 0.11 | -$25,840 | 1.0x | $35,840 | 27% | no |
 
-**Catch up after an up period, every strike and hedge:**
+**Catch up after an up period (sell every period), every strike and hedge:**
 
-| Strike | Hedge | Quarterly: Calmar median | Quarterly: worst test | Quarterly: worst day | Monthly: Calmar median | Monthly: worst test | Monthly: worst day | Wiped out (reinvested) |
-|---|---|---|---|---|---|---|---|---|
-| ATM | no hedge | 0.15 | 0.04 | -$248,039 | 0.13 | 0.10 | -$135,605 | 1 test(s) |
-| ATM | -5% hedge to expiry | 0.23 | 0.12 | -$48,189 | 0.28 | 0.14 | -$80,169 | no |
-| ATM | delta cap | 0.18 | 0.08 | -$96,982 | 0.14 | 0.06 | -$163,421 | 1 test(s) |
-| 2.5% OTM | no hedge | 0.14 | 0.04 | -$218,664 | 0.10 | 0.09 | -$113,748 | 1 test(s) |
-| 2.5% OTM | -5% hedge to expiry | 0.29 | 0.09 | -$69,692 | 0.09 | 0.07 | -$138,681 | no |
-| 2.5% OTM | -5% hedge, from the entry price | 0.21 | 0.12 | -$39,827 | 0.19 | 0.12 | -$64,360 | 2 test(s) |
-| 2.5% OTM | delta cap | 0.16 | 0.08 | -$80,492 | 0.11 | 0.05 | -$136,278 | 1 test(s) |
-| 5% OTM | no hedge | 0.14 | 0.04 | -$186,825 | 0.14 | 0.09 | -$92,974 | 1 test(s) |
-| 5% OTM | -5% hedge to expiry | 0.28 | 0.08 | -$76,509 | 0.12 | 0.05 | -$150,210 | no |
-| 5% OTM | -5% hedge, from the entry price | 0.20 | 0.12 | -$32,216 | 0.19 | 0.12 | -$50,611 | no |
-| 5% OTM | delta cap | 0.15 | 0.08 | -$64,479 | 0.14 | 0.05 | -$109,104 | no |
-| 10% OTM | no hedge | 0.12 | 0.04 | -$132,628 | 0.13 | 0.12 | -$40,646 | 1 test(s) |
-| 10% OTM | -5% hedge to expiry | 0.17 | 0.10 | -$44,918 | 0.13 | 0.02 | -$206,741 | no |
-| 10% OTM | -5% hedge, from the entry price | 0.19 | 0.10 | -$26,322 | 0.16 | 0.05 | -$52,208 | no |
-| 10% OTM | delta cap | 0.13 | 0.07 | -$47,978 | 0.10 | 0.03 | -$102,498 | no |
+| Strike | Hedge | Quarterly: Calmar median | Quarterly: worst test | Quarterly: worst day | Quarterly: biggest size | Monthly: Calmar median | Monthly: worst test | Monthly: worst day | Monthly: biggest size | Wiped out (reinvested) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ATM | no hedge | 0.15 | 0.04 | -$248,039 | 17x | 0.13 | 0.10 | -$135,605 | 12x | 1 test(s) |
+| ATM | -5% hedge to expiry | 0.23 | 0.12 | -$48,189 | 11x | 0.28 | 0.14 | -$80,169 | 16x | no |
+| ATM | delta cap | 0.18 | 0.08 | -$96,982 | 10x | 0.14 | 0.06 | -$163,421 | 15x | 1 test(s) |
+| 2.5% OTM | no hedge | 0.14 | 0.04 | -$218,664 | 18x | 0.10 | 0.09 | -$113,748 | 12x | 1 test(s) |
+| 2.5% OTM | -5% hedge to expiry | 0.29 | 0.09 | -$69,692 | 12x | 0.09 | 0.07 | -$138,681 | 35x | no |
+| 2.5% OTM | -5% hedge, from the entry price | 0.21 | 0.12 | -$39,827 | 14x | 0.19 | 0.12 | -$64,360 | 36x | 2 test(s) |
+| 2.5% OTM | delta cap | 0.16 | 0.08 | -$80,492 | 10x | 0.11 | 0.05 | -$136,278 | 15x | 1 test(s) |
+| 5% OTM | no hedge | 0.14 | 0.04 | -$186,825 | 19x | 0.14 | 0.09 | -$92,974 | 16x | 1 test(s) |
+| 5% OTM | -5% hedge to expiry | 0.28 | 0.08 | -$76,509 | 10x | 0.12 | 0.05 | -$150,210 | 19x | no |
+| 5% OTM | -5% hedge, from the entry price | 0.20 | 0.12 | -$32,216 | 11x | 0.19 | 0.12 | -$50,611 | 51x | no |
+| 5% OTM | delta cap | 0.15 | 0.08 | -$64,479 | 9x | 0.14 | 0.05 | -$109,104 | 16x | no |
+| 10% OTM | no hedge | 0.12 | 0.04 | -$132,628 | 22x | 0.13 | 0.12 | -$40,646 | 23x | 1 test(s) |
+| 10% OTM | -5% hedge to expiry | 0.17 | 0.10 | -$44,918 | 10x | 0.13 | 0.02 | -$206,741 | 37x | no |
+| 10% OTM | -5% hedge, from the entry price | 0.19 | 0.10 | -$26,322 | 8x | 0.16 | 0.05 | -$52,208 | 65x | no |
+| 10% OTM | delta cap | 0.13 | 0.07 | -$47,978 | 9x | 0.10 | 0.03 | -$102,498 | 35x | no |
+
+**Sell only after an up period, catch up then, every strike and hedge:**
+
+| Strike | Hedge | Quarterly: Calmar median | Quarterly: worst test | Quarterly: worst day | Quarterly: biggest size | Monthly: Calmar median | Monthly: worst test | Monthly: worst day | Monthly: biggest size | Wiped out (reinvested) |
+|---|---|---|---|---|---|---|---|---|---|---|
+| ATM | no hedge | 0.20 | 0.09 | -$93,410 | 7x | 0.09 | 0.09 | -$135,339 | 14x | no |
+| ATM | -5% hedge to expiry | 0.23 | 0.02 | -$259,738 | 36x | 0.23 | 0.18 | -$56,906 | 23x | 2 test(s) |
+| ATM | delta cap | 0.19 | 0.13 | -$49,735 | 6x | 0.10 | 0.09 | -$88,276 | 18x | no |
+| 2.5% OTM | no hedge | 0.20 | 0.09 | -$79,929 | 9x | 0.06 | 0.06 | -$129,627 | 17x | no |
+| 2.5% OTM | -5% hedge to expiry | 0.20 | 0.07 | -$81,774 | 21x | 0.06 | 0.06 | -$119,045 | 49x | no |
+| 2.5% OTM | -5% hedge, from the entry price | 0.25 | 0.02 | -$205,532 | 33x | 0.19 | 0.19 | -$36,018 | 46x | 2 test(s) |
+| 2.5% OTM | delta cap | 0.18 | 0.12 | -$42,519 | 6x | 0.12 | 0.12 | -$45,523 | 17x | no |
+| 5% OTM | no hedge | 0.18 | 0.09 | -$64,616 | 11x | 0.07 | 0.07 | -$79,667 | 19x | no |
+| 5% OTM | -5% hedge to expiry | 0.19 | 0.06 | -$80,104 | 15x | 0.07 | 0.07 | -$75,887 | 13x | no |
+| 5% OTM | -5% hedge, from the entry price | 0.24 | 0.02 | -$163,074 | 31x | 0.18 | 0.18 | -$25,943 | 65x | 2 test(s) |
+| 5% OTM | delta cap | 0.17 | 0.11 | -$35,695 | 7x | 0.12 | 0.11 | -$32,766 | 25x | no |
+| 10% OTM | no hedge | 0.16 | 0.11 | -$33,896 | 16x | 0.08 | 0.07 | -$32,333 | 26x | no |
+| 10% OTM | -5% hedge to expiry | 0.14 | 0.09 | -$38,200 | 11x | 0.13 | 0.11 | -$19,745 | 26x | no |
+| 10% OTM | -5% hedge, from the entry price | 0.18 | 0.02 | -$85,715 | 18x | 0.13 | 0.12 | -$15,280 | 87x | no |
+| 10% OTM | delta cap | 0.17 | 0.08 | -$33,168 | 9x | 0.10 | 0.08 | -$19,500 | 48x | no |
 
 **Robustness.** Every second start year from 1990 to 2020 on every calendar (48 quarterly tests, 16 monthly); then implied vol 10% lower or higher than the model, and double trading costs (from 2008 and 1990):
 
@@ -629,6 +653,11 @@ A put is sold every period. After a loss the recovery rule sizes one trade so th
 | ATM monthly, fixed size | 16 | 0.13 | 0.03 | -$64,508 | 1x | -0.00 | -$97,826 | 1x | 0.12 | 0.03 |
 | ATM monthly, catch up at the next trade | 16 | 0.12 | 0.01 | -$1,451,354 | 220x | 0.00 | -$4,042,667 | 665x | 0.03 | 0.01 |
 | ATM monthly, catch up after an up month | 16 | 0.31 | 0.14 | -$80,169 | 16x | 0.10 | -$98,742 | 27x | 0.20 | 0.13 |
+| ATM quarterly, sell only after an up quarter, catch up then | 48 | 0.22 | 0.02 | -$259,738 | 36x | 0.01 | -$746,204 | 116x | 0.05 | 0.02 |
+| ATM quarterly, sell only after an up quarter, fixed size | 48 | 0.19 | 0.03 | -$31,883 | 1x | 0.00 | -$42,049 | 1x | 0.09 | 0.03 |
+| 2.5% OTM quarterly, sell only after an up quarter, catch up then | 48 | 0.26 | 0.07 | -$81,774 | 21x | 0.03 | -$146,951 | 39x | 0.13 | 0.06 |
+| ATM monthly, sell only after an up month, catch up then | 16 | 0.23 | 0.18 | -$56,906 | 23x | 0.12 | -$77,984 | 34x | 0.27 | 0.16 |
+| ATM quarterly, sell only after an up quarter, catch up then, delta cap | 48 | 0.18 | 0.10 | -$49,735 | 6x | 0.09 | -$60,882 | 7x | 0.19 | 0.12 |
 
 **Why it helps: the 2000-03 bust** (Feb/May/Aug/Nov calendar, from 1990, ATM, -5% hedge, cumulated loss per $100k):
 
@@ -653,9 +682,32 @@ A put is sold every period. After a loss the recovery rule sizes one trade so th
 * **Why:** in a long fall, catching up at once adds size every quarter while NQ keeps falling. Waiting for an up quarter sells base size through the fall and makes the catch-up trade only after NQ has risen for a quarter. In 2000-03 the catch-up-at-once rule grew to 18x and -$131,230; waiting stayed at 1x after every down quarter and reached -$32,148. Both had won the loss back by May 2003.
 * **Monthly puts work with it too:** catch up after an up month, median Calmar 0.31 over 16 start years (fixed monthly 0.13, catching up at once needed 220x), better than fixed size in 16 of 16, but it needs up to 16x size and a worst day of -$80,169.
 * **Waiting for a winning trade instead is worse:** on quarterly puts median Calmar 0.08 with up to 27x size; on monthly puts 0.22, below waiting for an up month.
+* **Selling only after an up quarter, and catching up then, is worse than catching up after an up quarter while selling every quarter.** ATM quarterly, -5% hedge, 48 tests: median Calmar 0.22 against 0.26, worst test 0.02 against 0.12, worst day -$259,738 against -$48,189, biggest size 36x against 11x. It did better in only 9 of 48 tests. Skipping does not shrink the loss, it only waits: the whole catch-up then lands on the few up quarters, which in a long bear market are short rallies. On the Jan/Apr/Jul/Oct calendar it sold 20x in Jan 2002, 25x in Jan 2003, 36x in Apr 2003; in Jan 2003 NQ fell through the hedge trigger and bounced back, and the hedge lost $229,025 at that size (table below).
+* **With the delta cap instead of the -5% hedge, skipping is the tamest catch-up rule:** biggest size 5.5x (7.4x with implied vol 10% lower), worst day -$49,735, worst test 0.10; but its median Calmar (0.18) is below fixed size (0.20).
+* **Monthly puts, selling only after an up month: the steadiest Calmar of all** (worst test 0.18, 0.12 with implied vol 10% lower) and a worst day of -$56,906, but a lower median than catching up after an up month while selling every month (0.23 against 0.31) and up to 23x size (34x with implied vol 10% lower). Better than monthly fixed size in 16 of 16 start years, better than the sell-every-month version in 7.
 * **The -5% hedge is still needed:** without it the same timing rule had a worst day of -$248,039 and wiped out a reinvested account; the delta cap was in between.
 * **It is still a martingale.** If true implied vol was 10% lower than the model, the ATM quarterly version needed 45x size and had a worst day of -$282,810 (fixed size -$45,253). The monthly version held up best there (27x, -$98,742). Cap the size, or check live premiums against the model.
-* Full results: [`results/catchup_summary.csv`](../results/catchup_summary.csv) (every strike, hedge and timing), [`results/catchup_study.csv`](../results/catchup_study.csv), [`results/catchup_robustness.csv`](../results/catchup_robustness.csv), [`results/catchup_crash_2000_03.csv`](../results/catchup_crash_2000_03.csv).
+**Selling only after an up quarter in 2000-03** (Jan/Apr/Jul/Oct calendar, from 1990, ATM, -5% hedge, per $100k; size 0 = skipped):
+
+| Sold | NQ up last quarter | Size | Quarter P&L | of which hedge | Loss at expiry | Worst day |
+|---|---|---|---|---|---|---|
+| 2000-01-21 | yes | 9.7x | -$67,630 | -$38,155 | -$128,268 | -$128,268 |
+| 2000-04-20 | no | 0.0x | $0 | $0 | -$128,268 | -$130,042 |
+| 2000-07-21 | yes | 17.6x | -$43,108 | $45,307 | -$171,376 | -$186,978 |
+| 2000-10-20 | no | 0.0x | $0 | $0 | -$171,376 | -$171,376 |
+| 2001-01-19 | no | 0.0x | $0 | $0 | -$171,376 | -$171,376 |
+| 2001-04-20 | no | 0.0x | $0 | $0 | -$171,376 | -$171,376 |
+| 2001-07-20 | no | 0.0x | $0 | $0 | -$171,376 | -$171,376 |
+| 2001-10-19 | no | 0.0x | $0 | $0 | -$171,376 | -$173,550 |
+| 2002-01-18 | yes | 20.4x | -$897 | $38,409 | -$172,272 | -$205,579 |
+| 2002-04-19 | no | 0.0x | $0 | $0 | -$172,272 | -$172,272 |
+| 2002-07-19 | no | 0.0x | $0 | $0 | -$172,272 | -$172,272 |
+| 2002-10-18 | no | 0.0x | $0 | $0 | -$172,272 | -$175,078 |
+| 2003-01-17 | yes | 25.4x | -$50,657 | -$229,025 | -$222,929 | -$259,738 |
+| 2003-04-17 | yes | 35.7x | $229,353 | $0 | $0 | -$247,696 |
+| 2003-07-18 | yes | 1.0x | -$1,537 | -$7,758 | -$1,537 | -$1,817 |
+
+* Full results: [`results/catchup_summary.csv`](../results/catchup_summary.csv) (every strike, hedge and timing), [`results/catchup_study.csv`](../results/catchup_study.csv), [`results/catchup_robustness.csv`](../results/catchup_robustness.csv), [`results/catchup_crash_2000_03.csv`](../results/catchup_crash_2000_03.csv), [`results/catchup_skip_2000_03.csv`](../results/catchup_skip_2000_03.csv).
 
 ## 10. Combined with the NQ pyramid strategy (one account)
 

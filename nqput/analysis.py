@@ -530,7 +530,8 @@ def recovery_campaigns(df: pd.DataFrame, vp: VolParams, mp: MarketParams, start:
         "campaigns": len(camp), "capital_needed": float(led.capital_needed_usd.max()),
         "capital_needed_at": str(led.entry[led.capital_needed_usd.idxmax()]),
         "hedge_pnl_total": float(s.hedge_pnl_usd.sum()),
-        "max_campaign_quarters": int(camp.loc[camp.won_back.astype(str).str[:2] == "20", "quarters"].max())
+        "max_campaign_quarters": int(camp.loc[camp.won_back.astype(str).str[:2] == "20", "quarters"].fillna(0).max()
+                                     if (camp.won_back.astype(str).str[:2] == "20").any() else 0)
         if len(camp) else 0,
     }
     # Calmar ratio: average annual P&L / largest peak-to-trough drawdown of the daily marked P&L (settled period).

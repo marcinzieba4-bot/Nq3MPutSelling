@@ -24,7 +24,27 @@ from .ideas import MONTHLY, _entry_trigger
 from .volmodel import VolParams
 
 TIMINGS = [("fixed", "Fixed size"), ("always", "Catch up at the next trade"),
-           ("after_up", "Catch up after an up period"), ("after_win", "Catch up after a winning trade")]
+           ("after_up", "Catch up after an up period"), ("after_win", "Catch up after a winning trade"),
+           ("skip", "Sell only after an up period, catch up then"),
+           ("skip_fixed", "Sell only after an up period, fixed size")]
+
+
+def _sizing(tid: str):
+    """Sizing for a timing id. 'skip' sells nothing after a down period (NQ lower than at the previous roll) and
+    sizes the next sale to win back the whole loss; 'skip_fixed' skips the same periods at base size."""
+    if tid == "fixed":
+        return FIXED
+    if tid == "skip":
+        return replace(RECOVER, up_filter=True)
+    if tid == "skip_fixed":
+        return replace(FIXED, up_filter=True)
+    return replace(RECOVER, recover_when=tid)
+
+
+def _reinvest(units, tid: str, base: float) -> dict:
+    recover = tid not in ("fixed", "skip_fixed")
+    when = tid if tid in ("after_up", "after_win") else "always"
+    return run_reinvest(units, recover, base, 1.0, True, up_filter=tid in ("skip", "skip_fixed"), recover_when=when)
 CAP = Hedge("Delta cap (hedge delta above entry)", "cap", every=1)
 STRIKES = [0.0, 0.025, 0.05, 0.10]
 
@@ -54,13 +74,12 @@ def catchup_study(df: pd.DataFrame, vp: VolParams, mp: MarketParams, base: float
                 st = Structure(f"{otm:.1%} OTM put" if otm else "ATM put", short_moneyness=otm)
                 for hid, hd in _hedges(otm):
                     for tid, tlabel in TIMINGS:
-                        sz = FIXED if tid == "fixed" else replace(RECOVER, recover_when=tid)
+                        sz = _sizing(tid)
                         for st_ in starts:
                             out = recovery_campaigns(df, vp, mp, st_, base, sizing=sz, structure=st, hedge=hd, ctx=ctx)
                             sm = out["summary"]
                             units = [u for u in ctx_acct.units(st, hd) if u.cycle.entry >= pd.Timestamp(st_)]
-                            rr = run_reinvest(units, tid != "fixed", base, 1.0, True, recover_when=tid
-                                              if tid != "fixed" else "always")
+                            rr = _reinvest(units, tid, base)
                             yrs = (pd.Timestamp(sm["last_expiry"]) - pd.Timestamp(sm["first_roll"])).days / 365.25
                             rows.append({
                                 "cadence": cadence, "calendar": cname, "otm": otm, "hedge": hid, "timing": tid,
@@ -106,6 +125,14 @@ CANDIDATES = [
     ("m_fixed", "ATM monthly, fixed size", "monthly", 0.0, H5_LATCH, "fixed"),
     ("m_always", "ATM monthly, catch up at the next trade", "monthly", 0.0, H5_LATCH, "always"),
     ("m_after_up", "ATM monthly, catch up after an up month", "monthly", 0.0, H5_LATCH, "after_up"),
+    ("q_skip", "ATM quarterly, sell only after an up quarter, catch up then", "quarterly", 0.0, H5_LATCH, "skip"),
+    ("q_skip_fixed", "ATM quarterly, sell only after an up quarter, fixed size", "quarterly", 0.0, H5_LATCH,
+     "skip_fixed"),
+    ("q25_skip", "2.5% OTM quarterly, sell only after an up quarter, catch up then", "quarterly", 0.025, H5_LATCH,
+     "skip"),
+    ("m_skip", "ATM monthly, sell only after an up month, catch up then", "monthly", 0.0, H5_LATCH, "skip"),
+    ("q_skip_cap", "ATM quarterly, sell only after an up quarter, catch up then, delta cap", "quarterly", 0.0, CAP,
+     "skip"),
 ]
 
 
@@ -115,7 +142,7 @@ def _candidate_runs(df, vp, mp, starts, base=100_000.0) -> pd.DataFrame:
     rows = []
     for cid, label, cad, otm, hd, tid in CANDIDATES:
         st = Structure(f"{otm:.1%} OTM put" if otm else "ATM put", short_moneyness=otm)
-        sz = FIXED if tid == "fixed" else replace(RECOVER, recover_when=tid)
+        sz = _sizing(tid)
         for c in (CALENDARS if cad == "quarterly" else MONTHLY):
             for y in starts:
                 sm = recovery_campaigns(df, vp, mp, f"{y}-01-01", base, sizing=sz, structure=st, hedge=hd,
@@ -139,7 +166,10 @@ def candidate_robustness(df: pd.DataFrame, vp: VolParams, mp: MarketParams) -> d
     (from 2008 and 1990). Also head-to-head wins of 'after an up period' against fixed size and 'next trade'."""
     r = _candidate_runs(df, vp, mp, range(1990, 2021, 2))
     p = r.pivot_table(index=["calendar", "start_year"], columns="id", values="calmar")
-    wins = {"q_after_up_vs_fixed": int((p.q_after_up > p.q_fixed).sum()),
+    wins = {"q_skip_vs_after_up": int((p.q_skip > p.q_after_up).sum()), "q_skip_vs_fixed": int((p.q_skip > p.q_fixed).sum()),
+            "m_skip_vs_after_up": int((p.m_skip > p.m_after_up).sum()), "m_skip_vs_fixed": int((p.m_skip > p.m_fixed).sum()),
+            "q_skip_cap_vs_after_up": int((p.q_skip_cap > p.q_after_up).sum()),
+            "q_after_up_vs_fixed": int((p.q_after_up > p.q_fixed).sum()),
             "q_after_up_vs_always": int((p.q_after_up > p.q_always).sum()), "q_tests": int(p.q_fixed.notna().sum()),
             "m_after_up_vs_fixed": int((p.m_after_up > p.m_fixed).sum()), "m_tests": int(p.m_fixed.notna().sum())}
     sens = []
@@ -167,3 +197,17 @@ def crash_episode(df: pd.DataFrame, vp: VolParams, mp: MarketParams, calendar: s
     x.insert(0, "ndx_up_last_quarter", [up.get(d) for d in x.index])
     x = x[(x.index >= pd.Timestamp(frm).date()) & (x.index <= pd.Timestamp(to).date())]
     return x.reset_index()
+
+
+def skip_episode(df: pd.DataFrame, vp: VolParams, mp: MarketParams, calendar: str = "Jan/Apr/Jul/Oct",
+                 start: str = "1990-01-01", frm: str = "2000-01-01", to: str = "2003-07-31") -> pd.DataFrame:
+    """'Sell only after an up quarter, catch up then' with the -5% hedge through 2000-03: the worst case found."""
+    big = replace(mp, capital=1e12, base_notional=100_000.0)
+    ctx = Context(df, vp, big, *CALENDARS[calendar])
+    up = {c.entry.date(): c.prev_up for c in ctx.cycles}
+    led = recovery_campaigns(df, vp, mp, start, 100_000.0, sizing=_sizing("skip"), structure=NAKED, hedge=H5_LATCH,
+                             ctx=ctx)["ledger"]
+    led.insert(1, "ndx_up_last_quarter", [up.get(d) for d in led.entry])
+    led = led[(led.entry >= pd.Timestamp(frm).date()) & (led.entry <= pd.Timestamp(to).date())]
+    return led[["entry", "ndx_up_last_quarter", "size_x", "pnl_usd", "hedge_pnl_usd", "cum_loss_usd",
+                "worst_cum_loss_in_quarter_usd"]].reset_index(drop=True)

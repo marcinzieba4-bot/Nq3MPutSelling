@@ -147,13 +147,14 @@ def main() -> None:
     # when to make the catch-up trade: at once, after an up period, after a winning trade
     ct = catchup.catchup_study(df, vp, mp)
     cu = {"table": ct, "summary": catchup.catchup_summary(ct), "robust": catchup.candidate_robustness(df, vp, mp),
-          "episode": catchup.crash_episode(df, vp, mp)}
+          "episode": catchup.crash_episode(df, vp, mp), "skip_episode": catchup.skip_episode(df, vp, mp)}
     ct.round(4).to_csv(RES / "catchup_study.csv", index=False)
     cu["summary"].round(4).to_csv(RES / "catchup_summary.csv", index=False)
     cu["robust"]["start_years"].round(4).to_csv(RES / "catchup_start_years.csv", index=False)
     pd.concat([cu["robust"]["by_start_year"].assign(scenario="Every 2nd start year 1990-2020"),
                cu["robust"]["sensitivity"]]).round(4).to_csv(RES / "catchup_robustness.csv", index=False)
     cu["episode"].to_csv(RES / "catchup_crash_2000_03.csv", index=False)
+    cu["skip_episode"].to_csv(RES / "catchup_skip_2000_03.csv", index=False)
     h5["catchup"] = cu
     camp["h5"] = h5
 
