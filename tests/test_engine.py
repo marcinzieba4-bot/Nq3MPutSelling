@@ -65,6 +65,25 @@ def test_recovery_sizing_targets_deficit():
         assert abs(cyc.mult_wanted.iloc[i] - expected) < 1e-9
 
 
+def test_catch_up_waits_for_an_up_period():
+    """recover_when='after_up': base size after a down period, the full catch-up size after an up period."""
+    from dataclasses import replace as dc_replace
+    mp = MarketParams(opt_slip_vol=0.0, opt_comm_pts=0.0, fut_cost_bp=0.0)
+    vp = VolParams(skew_alpha=0.0)
+    units = []
+    for s in range(40):
+        u = unit_cycle(_synthetic_cycle(s, 0.3, 0.2), Structure("naked"), Hedge(), mp, vp)
+        u.cycle = dc_replace(u.cycle, prev_up=bool(s % 3))   # every third period follows a down period
+        units.append(u)
+    res = run_sizing(units, Sizing("recover after up", "recover", recover_when="after_up"), mp)
+    cyc = res.cycles
+    assert (cyc.deficit_before > 0).any()
+    for i in range(len(cyc)):
+        catch_up = 1 + cyc.deficit_before.iloc[i] / (mp.base_notional * units[i].premium_frac)
+        expected = catch_up if units[i].cycle.prev_up else 1.0
+        assert abs(cyc.mult_wanted.iloc[i] - expected) < 1e-9
+
+
 def test_drawdown_limit_caps_size():
     """With dd_limit, a stress loss at the chosen size never exceeds the remaining drawdown budget."""
     from nqput.backtest import stress_loss_frac

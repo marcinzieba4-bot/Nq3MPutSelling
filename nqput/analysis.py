@@ -7,7 +7,7 @@ import numpy as np
 import pandas as pd
 
 from .backtest import (NQ_MULT, Cycle, Hedge, MarketParams, RunResult, Sizing, Structure, UnitCycle,
-                       build_cycles, metrics, run_sizing, unit_cycle)
+                       _wait_to_recover, build_cycles, metrics, run_sizing, unit_cycle)
 from .black76 import put_delta, put_price
 from .volmodel import VolParams, atm_vol_for_tau, build_vol_inputs, strike_vol
 
@@ -753,13 +753,13 @@ def calmar_by_test(df: pd.DataFrame, vp: VolParams, mp: MarketParams, base: floa
 
 # ----------------------------------------------------------------------------- reinvesting after successful series
 def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_frac: float, reinvest: bool,
-                 up_filter: bool = False) -> dict:
+                 up_filter: bool = False, recover_when: str = "always") -> dict:
     """Account-level simulation. Base notional = base_frac x account; with `reinvest` the base is reset to
     base_frac x equity whenever a quarter ends at a new equity high (a series fully won back), and stays
     fixed during a losing series. Margin (u.margin_frac of notional) caps the size; equity <= 0 is ruin."""
     E = hwm = capital
     base = base_frac * capital
-    pieces, rows, ruined = [], [], None
+    pieces, rows, ruined, prev_pnl = [], [], None, 0.0
     for u in units:
         c = u.cycle
         at_high = E >= hwm - 1e-6
@@ -767,6 +767,8 @@ def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_fra
             base = base_frac * E
         deficit = max(0.0, hwm - E)
         m = 1.0 + deficit / (base * max(u.premium_frac, 1e-4)) if recover else 1.0
+        if recover and _wait_to_recover(recover_when, c, prev_pnl):
+            m = 1.0
         m = max(0.0, min(m, E / (base * u.margin_frac) if E > 0 else 0.0))
         if up_filter and not c.prev_up:
             m = 0.0
@@ -777,6 +779,7 @@ def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_fra
         pieces.append(pd.Series(eq, index=c.dates[: len(eq)]))
         rows.append({"entry": c.entry, "expiry": c.expiry, "open": c.open, "base": base, "mult": m,
                      "notional": m * base, "equity": eq[-1]})
+        prev_pnl = eq[-1] - E
         E = eq[-1]
         if not c.open:
             hwm = max(hwm, E)

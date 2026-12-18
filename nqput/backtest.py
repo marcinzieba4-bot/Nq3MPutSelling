@@ -66,6 +66,8 @@ class Sizing:
     extra_profit: float = 0.0          # extra target as fraction of deficit
     trend_filter: bool = False         # only sell when NDX > 200-day average at the roll
     up_filter: bool = False            # only sell when NDX rose since the previous roll
+    recover_when: str = "always"       # recover mode: always | after_up (NDX rose since the previous roll)
+                                       # | after_win (the previous trade made money); otherwise base size
     dd_limit: float | None = None      # e.g. 0.5: never size so a stress move breaks -50% from the equity high
     dd_stress: float = 0.40            # NQ fall by expiry the drawdown limit is sized against
 
@@ -284,6 +286,17 @@ def stress_loss_frac(u: UnitCycle, drop: float) -> float:
     return max(pay - u.credit, 0.0) / F0
 
 
+def _wait_to_recover(when: str, c: Cycle, prev_pnl: float) -> bool:
+    """True when the catch-up size should wait and this trade goes at base size."""
+    if when == "always":
+        return False
+    if when == "after_up":
+        return not c.prev_up
+    if when == "after_win":
+        return prev_pnl < 0
+    raise ValueError(when)
+
+
 @dataclass
 class RunResult:
     name: str
@@ -313,6 +326,8 @@ def run_sizing(units: list[UnitCycle], sz: Sizing, mp: MarketParams, name: str =
             m = 1.0 + loss * (1 + sz.extra_profit) / (N0 * p)
         else:
             raise ValueError(sz.mode)
+        if sz.mode == "recover" and _wait_to_recover(sz.recover_when, c, prev_pnl):
+            m = 1.0
         m = min(m, sz.max_mult)
         if sz.trend_filter and not c.trend_up:
             m = 0.0

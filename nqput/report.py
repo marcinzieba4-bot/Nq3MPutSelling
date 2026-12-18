@@ -697,6 +697,8 @@ def _h5_section(h5: dict) -> list[str]:
     L.extend(_improve_section(h5["improve"]))
     if "ideas" in h5:
         L.extend(_ideas_section(h5["ideas"]))
+    if "catchup" in h5:
+        L.extend(_catchup_section(h5["catchup"]))
     return L
 
 
@@ -827,6 +829,136 @@ def _ideas_section(ideas: dict) -> list[str]:
     w("* Full results: [`results/ideas_study.csv`](../results/ideas_study.csv), "
       "[`results/ideas_summary.csv`](../results/ideas_summary.csv), "
       "[`results/ideas_after_up_down.csv`](../results/ideas_after_up_down.csv).\n")
+    return L
+
+
+def _catchup_tldr(cu: dict) -> str:
+    by = cu["robust"]["by_start_year"].set_index("id")
+    lo = cu["robust"]["sensitivity"]
+    lo = lo[lo.scenario == "Implied vol -10%"].set_index("id")
+    qa, qf, qn = by.loc["q_after_up"], by.loc["q_fixed"], by.loc["q_always"]
+    return (f"10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up "
+            f"trade only after NQ has risen for a quarter. With the -5% hedge, over {int(qa.tests)} start-year and "
+            f"calendar tests: median Calmar {qa.calmar_median:.2f} against {qf.calmar_median:.2f} at fixed size and "
+            f"{qn.calmar_median:.2f} catching up at once; worst day {_usd(qa.worst_day)} instead of {_usd(qn.worst_day)}, "
+            f"at most {qa.max_size_x:.0f}x size. It is still a martingale: with implied vol 10% below the model it needed "
+            f"up to {lo.loc['q_after_up', 'max_size_x']:.0f}x.")
+
+
+def _catchup_section(cu: dict) -> list[str]:
+    t, sm, rb, ep = cu["table"], cu["summary"], cu["robust"], cu["episode"]
+    L: list[str] = []
+    w = L.append
+    money = lambda v: _usd(v)
+    f2 = lambda v: f"{v:.2f}"
+    w("### 9.6 When to make the catch-up trade: at once, after an up quarter, or after a win\n")
+    w("A put is sold every period. After a loss the recovery rule sizes one trade so that, if it expires out of the "
+      "money, it repays the whole cumulated loss plus the normal premium. Three timings for that catch-up trade: "
+      "*at the next trade* (the rule used so far); *after an up period*: only when NQ closed higher at this roll "
+      "than at the previous roll, otherwise the put is still sold, at base size, and the catch-up waits; *after a "
+      "win*: only when the previous trade made money. $100k of notional at a time, not reinvested; quarterly puts on "
+      "three roll calendars and monthly puts, from 2008 and from 1990 (6 quarterly tests, 2 monthly). The reinvested "
+      "columns trade 1x a $100k account and reset the base after each new high, with margin (10% of notional) "
+      "capping the size.\n")
+    lab = {"fixed": "Fixed size", "always": "Catch up at the next trade", "after_up": "Catch up after an up period",
+           "after_win": "Catch up after a winning trade"}
+    for cad, name in (("quarterly", "ATM quarterly put"), ("monthly", "ATM monthly put")):
+        x = sm[(sm.cadence == cad) & (sm.otm == 0) & (sm.hedge == "h5")].copy()
+        x["timing"] = x.timing.map(lab)
+        x = x[["timing", "pnl_per_year_2008", "calmar_median", "calmar_worst", "worst_day", "max_size_x",
+               "capital_needed", "reinv_dd_worst", "wiped"]]
+        x.columns = ["Sizing", "Profit / yr from 2008", "Calmar, median", "Calmar, worst test", "Worst day",
+                     "Biggest size", "Capital needed", "Reinvested: worst drawdown", "Reinvested: wiped out"]
+        w(f"**{name}, -5% hedge to expiry:**\n")
+        w(_md_table(x, {"Profit / yr from 2008": money, "Calmar, median": f2, "Calmar, worst test": f2,
+                        "Worst day": money, "Biggest size": lambda v: f"{v:.1f}x", "Capital needed": money,
+                        "Reinvested: worst drawdown": lambda v: f"{100 * v:.0f}%",
+                        "Reinvested: wiped out": lambda v: f"{int(v)} test(s)" if v else "no"}) + "\n")
+
+    hl = {"none": "no hedge", "h5": "-5% hedge to expiry", "h5_entry": "-5% hedge, from the entry price", "cap": "delta cap"}
+    rows = []
+    for (otm, hid), g in sm[sm.timing == "after_up"].groupby(["otm", "hedge"], sort=False):
+        q = g[g.cadence == "quarterly"].iloc[0]
+        m = g[g.cadence == "monthly"].iloc[0]
+        rows.append({"Strike": "ATM" if otm == 0 else f"{100 * otm:g}% OTM", "Hedge": hl[hid],
+                     "Quarterly: Calmar median": q.calmar_median, "Quarterly: worst test": q.calmar_worst,
+                     "Quarterly: worst day": q.worst_day, "Monthly: Calmar median": m.calmar_median,
+                     "Monthly: worst test": m.calmar_worst, "Monthly: worst day": m.worst_day,
+                     "Wiped out (reinvested)": int(q.wiped + m.wiped)})
+    w("**Catch up after an up period, every strike and hedge:**\n")
+    w(_md_table(pd.DataFrame(rows), {c: f2 for c in ["Quarterly: Calmar median", "Quarterly: worst test",
+                                                     "Monthly: Calmar median", "Monthly: worst test"]}
+                | {"Quarterly: worst day": money, "Monthly: worst day": money,
+                   "Wiped out (reinvested)": lambda v: f"{int(v)} test(s)" if v else "no"}) + "\n")
+
+    by = rb["by_start_year"].set_index("id")
+    se = rb["sensitivity"]
+    lo = se[se.scenario == "Implied vol -10%"].set_index("id")
+    hi = se[se.scenario == "Implied vol +10%"].set_index("id")
+    dc = se[se.scenario == "Double trading costs"].set_index("id")
+    rows = []
+    for cid in by.index:
+        rows.append({"Variant (-5% hedge)": by.loc[cid, "label"], "Tests": int(by.loc[cid, "tests"]),
+                     "Calmar, median": by.loc[cid, "calmar_median"], "Calmar, worst": by.loc[cid, "calmar_worst"],
+                     "Worst day": by.loc[cid, "worst_day"], "Biggest size": by.loc[cid, "max_size_x"],
+                     "IV -10%: Calmar worst": lo.loc[cid, "calmar_worst"], "IV -10%: worst day": lo.loc[cid, "worst_day"],
+                     "IV -10%: biggest size": lo.loc[cid, "max_size_x"],
+                     "IV +10%: Calmar worst": hi.loc[cid, "calmar_worst"],
+                     "Double costs: Calmar worst": dc.loc[cid, "calmar_worst"]})
+    w("**Robustness.** Every second start year from 1990 to 2020 on every calendar (48 quarterly tests, 16 monthly); "
+      "then implied vol 10% lower or higher than the model, and double trading costs (from 2008 and 1990):\n")
+    w(_md_table(pd.DataFrame(rows), {"Calmar, median": f2, "Calmar, worst": f2, "Worst day": money,
+                                     "Biggest size": lambda v: f"{v:.0f}x", "IV -10%: Calmar worst": f2,
+                                     "IV -10%: worst day": money, "IV -10%: biggest size": lambda v: f"{v:.0f}x",
+                                     "IV +10%: Calmar worst": f2, "Double costs: Calmar worst": f2}) + "\n")
+
+    e = ep.copy()
+    e = e[["entry", "ndx_up_last_quarter", "size_x_always", "cum_loss_usd_always", "worst_cum_loss_in_quarter_usd_always",
+           "size_x_after_up", "cum_loss_usd_after_up", "worst_cum_loss_in_quarter_usd_after_up"]]
+    e.columns = ["Sold", "NQ up last quarter", "At once: size", "At once: loss at expiry", "At once: worst day",
+                 "After up: size", "After up: loss at expiry", "After up: worst day"]
+    e["NQ up last quarter"] = e["NQ up last quarter"].map({True: "yes", False: "no"})
+    w("**Why it helps: the 2000-03 bust** (Feb/May/Aug/Nov calendar, from 1990, ATM, -5% hedge, cumulated loss per "
+      "$100k):\n")
+    w(_md_table(e, {"At once: size": lambda v: f"{v:.1f}x", "After up: size": lambda v: f"{v:.1f}x",
+                    "At once: loss at expiry": money, "At once: worst day": money,
+                    "After up: loss at expiry": money, "After up: worst day": money}) + "\n")
+
+    wn = rb["wins"]
+    qa, qf, qn = by.loc["q_after_up"], by.loc["q_fixed"], by.loc["q_always"]
+    ma, mf = by.loc["m_after_up"], by.loc["m_fixed"]
+    w(f"* **Waiting for an up quarter is the first catch-up rule that beats fixed size.** ATM quarterly with the -5% "
+      f"hedge, over {wn['q_tests']} start-year and calendar tests: median Calmar {qa.calmar_median:.2f} against "
+      f"{qf.calmar_median:.2f} at fixed size and {qn.calmar_median:.2f} catching up at once; worst test "
+      f"{qa.calmar_worst:.2f} against {qf.calmar_worst:.2f} and {qn.calmar_worst:.2f}. It beat fixed size in "
+      f"{wn['q_after_up_vs_fixed']} and catching up at once in {wn['q_after_up_vs_always']} of the {wn['q_tests']} "
+      f"tests. Worst day {money(qa.worst_day)} instead of {money(qn.worst_day)}, biggest size {qa.max_size_x:.0f}x "
+      f"instead of {qn.max_size_x:.0f}x.")
+    w("* **Why:** in a long fall, catching up at once adds size every quarter while NQ keeps falling. Waiting for an "
+      "up quarter sells base size through the fall and makes the catch-up trade only after NQ has risen for a "
+      f"quarter. In 2000-03 the catch-up-at-once rule grew to {e['At once: size'].max():.0f}x and "
+      f"{money(e['At once: worst day'].min())}; waiting stayed at 1x after every down quarter and reached "
+      f"{money(e['After up: worst day'].min())}. Both had won the loss back by May 2003.")
+    w(f"* **Monthly puts work with it too:** catch up after an up month, median Calmar {ma.calmar_median:.2f} over "
+      f"{wn['m_tests']} start years (fixed monthly {mf.calmar_median:.2f}, catching up at once needed "
+      f"{by.loc['m_always', 'max_size_x']:.0f}x), better than fixed size in {wn['m_after_up_vs_fixed']} of "
+      f"{wn['m_tests']}, but it needs up to {ma.max_size_x:.0f}x size and a worst day of {money(ma.worst_day)}.")
+    qw = sm[(sm.cadence == "quarterly") & (sm.otm == 0) & (sm.hedge == "h5") & (sm.timing == "after_win")].iloc[0]
+    mw = sm[(sm.cadence == "monthly") & (sm.otm == 0) & (sm.hedge == "h5") & (sm.timing == "after_win")].iloc[0]
+    w(f"* **Waiting for a winning trade instead is worse:** on quarterly puts median Calmar {qw.calmar_median:.2f} "
+      f"with up to {qw.max_size_x:.0f}x size; on monthly puts {mw.calmar_median:.2f}, below waiting for an up month.")
+    w("* **The -5% hedge is still needed:** without it the same timing rule had a worst day of "
+      f"{money(sm[(sm.cadence == 'quarterly') & (sm.otm == 0) & (sm.hedge == 'none') & (sm.timing == 'after_up')].worst_day.iloc[0])} "
+      "and wiped out a reinvested account; the delta cap was in between.")
+    w(f"* **It is still a martingale.** If true implied vol was 10% lower than the model, the ATM quarterly version "
+      f"needed {lo.loc['q_after_up', 'max_size_x']:.0f}x size and had a worst day of {money(lo.loc['q_after_up', 'worst_day'])} "
+      f"(fixed size {money(lo.loc['q_fixed', 'worst_day'])}). The monthly version held up best there "
+      f"({lo.loc['m_after_up', 'max_size_x']:.0f}x, {money(lo.loc['m_after_up', 'worst_day'])}). Cap the size, or "
+      "check live premiums against the model.")
+    w("* Full results: [`results/catchup_summary.csv`](../results/catchup_summary.csv) (every strike, hedge and "
+      "timing), [`results/catchup_study.csv`](../results/catchup_study.csv), "
+      "[`results/catchup_robustness.csv`](../results/catchup_robustness.csv), "
+      "[`results/catchup_crash_2000_03.csv`](../results/catchup_crash_2000_03.csv).\n")
     return L
 
 
@@ -1236,6 +1368,9 @@ def _markdown(df, ctx, runs, grid, grid01, pt, sy, sens, lad, cal, pao, snap, ca
           + (lambda u: f"The longest stretch below an old P&L high shrinks from "
              f"{u.loc['pyramid', 'longest_days'] / 365.25:.1f} to {u.loc['1+2', 'longest_days'] / 365.25:.1f} years "
              f"(pyramid + 2 put units).")(cb["underwater"].set_index("key")) + "\n")
+    if "catchup" in camp.get("h5", {}):
+        L[-1] = L[-1].rstrip("\n")
+        w(_catchup_tldr(camp["h5"]["catchup"]) + "\n")
     w("## 1. What was tested\n")
     w("* **Trade.** At the close of each quarterly NQ expiry (3rd Friday of Mar/Jun/Sep/Dec), sell the put that expires "
       "at the next quarterly expiry (~13 weeks) with the **strike at the futures price (ATM-forward)**. Hold it to expiry. "

@@ -1,0 +1,289 @@
+id,label,calendar,start_year,calmar,worst_day,max_size_x,pnl_per_year,capital_needed
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,1990,0.1566,-23892.0,1.0,4005.26,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,1992,0.1582,-23892.0,1.0,4045.2887,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,1994,0.1598,-23892.0,1.0,4087.8034,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,1996,0.175,-23892.0,1.0,4476.4429,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,1998,0.1565,-23892.0,1.0,4003.5737,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2000,0.1308,-23892.0,1.0,3346.9743,33892.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2002,0.2378,-15617.0,1.0,3835.8797,25617.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2004,0.2656,-15617.0,1.0,4284.4207,25617.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2006,0.2825,-13971.0,1.0,4386.6574,23971.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2008,0.3991,-12934.0,1.0,5203.8934,22934.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2010,0.3902,-10739.0,1.0,4812.7914,20739.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2012,0.4219,-10739.0,1.0,5203.0376,20739.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2014,0.4113,-10739.0,1.0,5074.206,20739.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2016,0.5604,-9739.0,1.0,6810.7318,19739.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2018,0.4803,-9739.0,1.0,5840.827,19739.0
+q_fixed,"ATM quarterly, fixed size",Mar/Jun/Sep/Dec,2020,0.6256,-9739.0,1.0,7607.9128,19739.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,1990,0.1109,-28272.0,1.0,3278.3766,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,1992,0.1012,-28272.0,1.0,2990.3818,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,1994,0.1101,-28272.0,1.0,3255.2952,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,1996,0.0972,-28272.0,1.0,2874.1154,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,1998,0.0955,-28272.0,1.0,2824.4609,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2000,0.096,-28272.0,1.0,2717.9238,38272.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2002,0.1441,-23303.0,1.0,3500.6527,33303.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2004,0.1406,-23303.0,1.0,3416.6634,33303.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2006,0.1495,-23303.0,1.0,3633.2585,33303.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2008,0.1872,-20908.0,1.0,4014.0687,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2010,0.2029,-20908.0,1.0,4350.463,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2012,0.2156,-20908.0,1.0,4623.13,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2014,0.202,-20908.0,1.0,4334.1169,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2016,0.2051,-20908.0,1.0,4401.602,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2018,0.1523,-20908.0,1.0,3273.1755,30908.0
+q_fixed,"ATM quarterly, fixed size",Jan/Apr/Jul/Oct,2020,0.3435,-13742.0,1.0,5302.4991,23742.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,1990,0.1148,-29770.0,1.0,4165.3082,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,1992,0.1035,-29770.0,1.0,3757.9508,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,1994,0.1007,-29770.0,1.0,3654.3319,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,1996,0.1109,-29770.0,1.0,4026.0401,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,1998,0.1083,-29770.0,1.0,3932.8033,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2000,0.0925,-29770.0,1.0,3358.1172,39770.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2002,0.2441,-14806.0,1.0,4461.0659,24806.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2004,0.2421,-14806.0,1.0,4424.6286,24806.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2006,0.2474,-14806.0,1.0,4522.7692,24806.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2008,0.3546,-14064.0,1.0,4992.6738,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2010,0.3509,-14064.0,1.0,4940.4868,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2012,0.2964,-14064.0,1.0,4175.0311,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2014,0.2861,-14064.0,1.0,4031.7166,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2016,0.3393,-14064.0,1.0,4780.8965,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2018,0.2208,-14064.0,1.0,3116.6706,24064.0
+q_fixed,"ATM quarterly, fixed size",Feb/May/Aug/Nov,2020,0.2903,-14064.0,1.0,4097.0555,24064.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,1990,0.1568,-57638.0,6.67,9304.1103,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,1992,0.1575,-57638.0,6.67,9346.5156,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,1994,0.1588,-57638.0,6.67,9420.9088,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,1996,0.1641,-57638.0,6.67,9733.5323,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,1998,0.1583,-57638.0,6.67,9393.2306,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2000,0.1489,-57638.0,6.67,8835.7978,98531.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2002,0.3734,-22616.0,6.67,9040.2333,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2004,0.3904,-22616.0,6.67,9451.4771,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2006,0.3979,-22616.0,6.67,9632.9445,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2008,0.4185,-22616.0,6.67,10133.0384,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2010,0.3994,-22616.0,6.67,9671.3376,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2012,0.408,-22616.0,6.67,9880.8431,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2014,0.4133,-22616.0,6.67,10009.4826,87763.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2016,0.6377,-16447.0,3.36,11416.6333,50005.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2018,0.6437,-16447.0,3.36,11525.5883,50005.0
+q_always,"ATM quarterly, catch up at the next trade",Mar/Jun/Sep/Dec,2020,0.6868,-16447.0,3.36,12301.8293,50005.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,1990,0.0696,-126350.0,15.27,8806.2839,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,1992,0.0679,-126350.0,15.27,8584.9723,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,1994,0.0696,-126350.0,15.27,8807.7917,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,1996,0.0685,-126350.0,15.27,8662.879,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,1998,0.0679,-126350.0,15.27,8582.5749,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2000,0.0666,-126350.0,15.27,8420.0505,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2002,0.0683,-126350.0,15.27,8636.7863,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2004,0.0671,-126350.0,15.27,8490.5569,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2006,0.069,-126350.0,15.27,8733.3522,279079.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2008,0.2211,-38352.0,5.18,8970.0193,90161.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2010,0.3691,-20806.0,4.96,9078.1759,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2012,0.3728,-20806.0,4.96,9168.6367,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2014,0.3725,-20806.0,4.96,9164.048,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2016,0.3839,-20806.0,4.96,9444.2284,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2018,0.3723,-20806.0,4.96,9161.8019,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Jan/Apr/Jul/Oct,2020,0.4149,-20806.0,4.96,10212.3248,68296.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,1990,0.0637,-131230.0,18.0,8784.4176,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,1992,0.0617,-131230.0,18.0,8500.1857,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,1994,0.0619,-131230.0,18.0,8527.0899,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,1996,0.0633,-131230.0,18.0,8725.265,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,1998,0.0627,-131230.0,18.0,8647.3807,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2000,0.0589,-131230.0,18.0,8120.5331,311270.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2002,0.1759,-46401.0,6.52,8774.1983,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2004,0.1764,-46401.0,6.52,8801.7821,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2006,0.181,-46401.0,6.52,9032.819,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2008,0.2401,-39055.0,6.52,9453.009,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2010,0.2281,-39055.0,6.52,8980.1471,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2012,0.2102,-39055.0,6.52,8277.8932,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2014,0.2104,-39055.0,6.52,8289.0172,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2016,0.2192,-39055.0,6.52,8635.042,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2018,0.1991,-39055.0,6.52,7847.7942,104294.0
+q_always,"ATM quarterly, catch up at the next trade",Feb/May/Aug/Nov,2020,0.2089,-39055.0,6.52,8241.2496,104294.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1990,0.2712,-25859.0,6.26,7036.8213,88336.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1992,0.2717,-23892.0,4.35,6946.968,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1994,0.2719,-23892.0,4.35,6952.3332,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1996,0.2818,-23892.0,4.35,7203.6582,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1998,0.2663,-23892.0,4.35,6809.8124,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2000,0.2369,-23892.0,4.35,6058.1095,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2002,0.3378,-17804.0,4.35,6550.7157,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2004,0.3475,-17804.0,4.35,6739.2581,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2006,0.3604,-17804.0,4.35,6990.3681,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2008,0.3906,-17804.0,4.35,7575.4234,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2010,0.3764,-17804.0,4.35,7302.3335,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2012,0.3954,-17804.0,4.35,7670.6636,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2014,0.4066,-17804.0,4.35,7888.4877,59918.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2016,0.7133,-11776.0,2.99,9248.8422,40754.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2018,0.6823,-11776.0,2.99,8850.0263,40754.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2020,0.8358,-11517.0,2.99,10841.9068,40754.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1990,0.1233,-48189.0,10.83,6151.1105,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1992,0.1209,-48189.0,10.83,6027.9345,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1994,0.1239,-48189.0,10.83,6179.342,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1996,0.1195,-48189.0,10.83,5960.556,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1998,0.1337,-41658.0,10.83,5915.1368,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2000,0.1394,-41658.0,10.83,6166.2354,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2002,0.1514,-41658.0,10.83,6697.6915,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2004,0.1523,-41658.0,10.83,6738.4207,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2006,0.1574,-41658.0,10.83,6963.5245,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2008,0.1624,-41658.0,10.83,7184.2103,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2010,0.16,-41658.0,10.83,7079.9277,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2012,0.1642,-41658.0,10.83,7268.8346,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2014,0.1628,-41658.0,10.83,7207.7831,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2016,0.1732,-41658.0,10.83,7665.4135,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2018,0.1575,-41658.0,10.83,6973.3914,142997.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2020,0.5529,-13742.0,3.23,8527.1941,42890.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1990,0.1861,-32148.0,4.41,7193.5424,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1992,0.18,-32148.0,4.41,6959.9825,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1994,0.179,-32148.0,4.41,6919.7212,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1996,0.1814,-32148.0,4.41,7013.7428,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1998,0.1784,-32148.0,4.41,6897.7636,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2000,0.1614,-32148.0,4.41,6240.5347,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2002,0.2712,-24844.0,4.41,6742.8688,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2004,0.2651,-24844.0,4.41,6590.8086,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2006,0.2736,-24844.0,4.41,6802.3898,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2008,0.289,-24844.0,4.41,7184.3337,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2010,0.2873,-24844.0,4.41,7142.7927,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2012,0.268,-24844.0,4.41,6665.2365,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2014,0.2675,-24844.0,4.41,6654.6902,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2016,0.3035,-24844.0,4.41,7550.2672,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2018,0.2618,-24844.0,4.41,6516.2701,68957.0
+q_after_up,"ATM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2020,0.2615,-24844.0,4.41,6512.5379,68957.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1990,0.2293,-28421.0,5.09,6842.2952,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1992,0.2231,-28421.0,5.09,6657.406,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1994,0.2187,-28421.0,5.09,6526.4748,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1996,0.225,-28421.0,5.09,6716.9095,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,1998,0.2178,-28421.0,5.09,6500.9517,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2000,0.1912,-28421.0,5.09,5706.6304,68725.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2002,0.3063,-17986.0,5.09,6170.6566,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2004,0.2895,-17986.0,5.09,5833.4665,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2006,0.2956,-17986.0,5.09,5957.6225,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2008,0.3379,-16181.0,5.09,6330.8378,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2010,0.3603,-14549.0,5.09,6148.0417,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2012,0.3557,-14549.0,5.09,6071.0492,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2014,0.3764,-14549.0,5.09,6425.0868,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2016,0.4362,-14549.0,5.09,7446.5867,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2018,0.4323,-14549.0,5.09,7381.27,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Mar/Jun/Sep/Dec,2020,0.5588,-14549.0,5.09,9542.9836,64187.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1990,0.0878,-69692.0,11.94,6120.0265,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1992,0.0884,-69692.0,11.94,6164.6406,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1994,0.0905,-69692.0,11.94,6307.375,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1996,0.0903,-69692.0,11.94,6296.854,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,1998,0.0887,-69692.0,11.94,6184.413,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2000,0.0824,-69692.0,11.94,5744.2435,185083.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2002,0.234,-25734.0,6.33,6206.9866,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2004,0.2301,-25734.0,6.33,6102.651,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2006,0.2356,-25734.0,6.33,6250.6746,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2008,0.3043,-19184.0,6.33,6460.8062,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2010,0.3058,-19184.0,6.33,6450.4416,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2012,0.3109,-19184.0,6.33,6558.9618,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2014,0.3119,-19184.0,6.33,6580.6202,75122.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2016,0.3306,-19184.0,4.01,6976.6749,59284.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2018,0.3247,-19184.0,4.01,6854.1588,59284.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Jan/Apr/Jul/Oct,2020,0.5737,-13070.0,2.45,8161.4994,30793.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1990,0.2766,-23362.0,4.42,7246.9724,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1992,0.2731,-23362.0,4.42,7156.1486,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1994,0.2669,-23362.0,4.42,6993.3636,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1996,0.2707,-23362.0,4.42,7094.7252,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,1998,0.2734,-23362.0,4.42,7165.1266,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2000,0.2397,-23362.0,4.42,6283.2569,53870.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2002,0.5005,-12409.0,4.42,6739.436,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2004,0.5354,-12409.0,4.42,6647.5148,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2006,0.5405,-12409.0,4.42,6711.9566,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2008,0.5705,-12409.0,4.42,7084.7201,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2010,0.5627,-12409.0,4.42,6987.5704,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2012,0.5221,-12409.0,4.42,6484.6444,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2014,0.525,-12409.0,4.42,6522.086,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2016,0.5735,-12409.0,4.42,7125.8629,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2018,0.549,-12409.0,4.42,6823.2902,52868.0
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",Feb/May/Aug/Nov,2020,0.5408,-12409.0,2.72,6725.2546,37675.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,1990,0.2221,-19229.0,7.03,4537.1801,87859.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,1992,0.2204,-19229.0,4.78,4502.6629,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,1994,0.2208,-19229.0,4.78,4511.5697,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,1996,0.2304,-19229.0,4.78,4706.1991,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,1998,0.214,-19229.0,4.78,4371.8414,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2000,0.186,-19229.0,4.78,3800.7732,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2002,0.3122,-11964.0,4.78,4004.6952,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2004,0.3149,-11964.0,4.78,4039.8837,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2006,0.3254,-11964.0,4.78,4174.0419,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2008,0.3494,-11964.0,4.78,4482.2057,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2010,0.333,-11964.0,4.78,4272.825,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2012,0.3504,-11964.0,4.78,4497.1449,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2014,0.3626,-11964.0,4.78,4653.7364,55723.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2016,0.5311,-9289.0,3.28,5578.0607,38603.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2018,0.538,-9289.0,3.28,5652.4435,38603.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Mar/Jun/Sep/Dec,2020,0.8678,-7054.0,3.28,7790.6147,38509.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,1990,0.1168,-32216.0,11.33,3905.2,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,1992,0.1133,-32216.0,11.33,3791.0193,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,1994,0.1173,-32216.0,11.33,3922.2522,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,1996,0.1137,-32216.0,11.33,3802.6923,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,1998,0.1364,-27100.0,11.33,3780.094,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2000,0.1426,-27100.0,11.33,3868.2836,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2002,0.1761,-22423.0,11.33,4211.1462,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2004,0.1757,-22423.0,11.33,4202.8586,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2006,0.1775,-22423.0,11.33,4246.7667,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2008,0.1859,-22423.0,11.33,4447.0761,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2010,0.1814,-22423.0,11.33,4339.4781,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2012,0.1879,-22423.0,11.33,4497.3993,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2014,0.1923,-22423.0,11.33,4603.8762,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2016,0.2034,-22423.0,11.33,4868.7909,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2018,0.1994,-22423.0,11.33,4775.4836,132699.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Jan/Apr/Jul/Oct,2020,0.4481,-12425.0,2.39,5921.2302,28033.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,1990,0.1433,-28015.0,4.62,4736.7696,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,1992,0.1393,-28015.0,4.62,4606.0468,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,1994,0.1367,-28015.0,4.62,4519.0185,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,1996,0.1397,-28015.0,4.62,4618.5676,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,1998,0.1377,-28015.0,4.62,4551.015,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2000,0.1232,-28015.0,4.62,4072.0217,67153.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2002,0.2763,-15521.0,4.62,4399.8005,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2004,0.2692,-15521.0,4.62,4287.3466,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2006,0.2706,-15521.0,4.62,4308.996,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2008,0.2885,-15521.0,4.62,4482.507,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2010,0.2858,-15521.0,4.62,4441.6263,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2012,0.2627,-15521.0,4.62,4083.2782,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2014,0.2496,-15521.0,4.62,3881.2226,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2016,0.2733,-15521.0,4.62,4250.6469,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2018,0.249,-15521.0,4.62,3876.0572,61769.0
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",Feb/May/Aug/Nov,2020,0.2591,-15521.0,4.62,4034.797,61769.0
+m_fixed,"ATM monthly, fixed size",Monthly,1990,0.0418,-64508.0,1.0,2776.8122,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,1992,0.0404,-64508.0,1.0,2679.648,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,1994,0.0438,-64508.0,1.0,2907.8359,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,1996,0.0461,-64508.0,1.0,3057.554,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,1998,0.0379,-64508.0,1.0,2519.3756,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,2000,0.027,-64508.0,1.0,1795.6137,74508.0
+m_fixed,"ATM monthly, fixed size",Monthly,2002,0.0954,-32166.0,1.0,3225.3282,42166.0
+m_fixed,"ATM monthly, fixed size",Monthly,2004,0.1477,-27229.0,1.0,4075.7505,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2006,0.1653,-27229.0,1.0,4561.0888,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2008,0.1819,-27229.0,1.0,5020.2368,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2010,0.1673,-27229.0,1.0,4618.3081,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2012,0.1666,-27229.0,1.0,4599.1973,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2014,0.1553,-27229.0,1.0,4287.7546,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2016,0.1785,-27229.0,1.0,4929.6766,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2018,0.1076,-27229.0,1.0,2974.4049,37229.0
+m_fixed,"ATM monthly, fixed size",Monthly,2020,0.1654,-27229.0,1.0,4569.0597,37229.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,1990,0.0115,-1451354.0,219.66,16674.7729,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,1992,0.0114,-1451354.0,219.66,16638.5926,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,1994,0.0117,-1451354.0,219.66,16957.6397,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,1996,0.0118,-1451354.0,219.66,17207.0919,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,1998,0.0116,-1451354.0,219.66,16852.4304,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2000,0.0111,-1451354.0,219.66,16110.2457,3647930.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2002,0.0429,-375029.0,75.7,16146.208,1132056.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2004,0.1234,-130989.0,36.22,16399.0421,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2006,0.1263,-130989.0,36.22,16781.387,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2008,0.128,-130989.0,36.22,17004.6408,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2010,0.1222,-130989.0,36.22,16235.7276,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2012,0.119,-130989.0,36.22,15821.972,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2014,0.1201,-130989.0,36.22,15958.6214,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2016,0.1243,-130989.0,36.22,16529.8211,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2018,0.1258,-130989.0,36.22,16719.8932,493165.0
+m_always,"ATM monthly, catch up at the next trade",Monthly,2020,0.1305,-130989.0,36.22,17352.0789,493165.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,1990,0.1406,-80169.0,16.28,11267.368,195794.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,1992,0.1406,-80169.0,16.28,11266.0941,195794.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,1994,0.1471,-80169.0,16.28,11782.3661,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,1996,0.1488,-80169.0,16.28,11925.5763,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,1998,0.1428,-80169.0,16.28,11440.2125,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2000,0.1354,-80169.0,16.28,10846.6951,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2002,0.214,-49927.0,16.28,10747.1753,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2004,0.2145,-49927.0,16.28,10770.6289,194510.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2006,0.4093,-26602.0,16.28,11212.1525,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2008,0.4157,-26602.0,16.28,11387.3495,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2010,0.3983,-26602.0,16.28,10912.5041,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2012,0.4133,-26602.0,16.28,11322.6152,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2014,0.4109,-26602.0,16.28,11258.033,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2016,0.4448,-26602.0,16.28,12187.1996,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2018,0.4258,-26602.0,16.28,11666.6079,186933.0
+m_after_up,"ATM monthly, catch up after an up month",Monthly,2020,0.4538,-26474.0,9.28,12227.7632,112667.0

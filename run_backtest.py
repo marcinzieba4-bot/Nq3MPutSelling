@@ -17,7 +17,7 @@ import pandas as pd
 
 from nqput import analysis as A
 from nqput import combo
-from nqput import ideas
+from nqput import catchup, ideas
 from nqput.backtest import MarketParams
 from nqput.data import download_all, load_market_data
 from nqput.volmodel import VolParams
@@ -144,6 +144,17 @@ def main() -> None:
     h5["ideas"] = {"table": it, "summary": ideas.idea_summary(it), "updown": ideas.after_up_down(df, vp, mp)}
     h5["ideas"]["summary"].round(4).to_csv(RES / "ideas_summary.csv", index=False)
     h5["ideas"]["updown"].round(4).to_csv(RES / "ideas_after_up_down.csv", index=False)
+    # when to make the catch-up trade: at once, after an up period, after a winning trade
+    ct = catchup.catchup_study(df, vp, mp)
+    cu = {"table": ct, "summary": catchup.catchup_summary(ct), "robust": catchup.candidate_robustness(df, vp, mp),
+          "episode": catchup.crash_episode(df, vp, mp)}
+    ct.round(4).to_csv(RES / "catchup_study.csv", index=False)
+    cu["summary"].round(4).to_csv(RES / "catchup_summary.csv", index=False)
+    cu["robust"]["start_years"].round(4).to_csv(RES / "catchup_start_years.csv", index=False)
+    pd.concat([cu["robust"]["by_start_year"].assign(scenario="Every 2nd start year 1990-2020"),
+               cu["robust"]["sensitivity"]]).round(4).to_csv(RES / "catchup_robustness.csv", index=False)
+    cu["episode"].to_csv(RES / "catchup_crash_2000_03.csv", index=False)
+    h5["catchup"] = cu
     camp["h5"] = h5
 
     if (PYRAMID / "equity_daily.csv").exists():
