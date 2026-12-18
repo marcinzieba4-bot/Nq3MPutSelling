@@ -184,3 +184,95 @@ def run(df: pd.DataFrame, vp: VolParams, mp: MarketParams, ndx_mix: dict, res_di
         R(out["caps_all"]).to_csv(r / "size_caps_by_test.csv", index=False)
         R(out["caps"]).to_csv(r / "size_caps.csv", index=False)
     return out
+
+
+# ----------------------------------------------------------------------------- hedge trigger: 2-3% instead of 5%?
+TRIGGERS = [None, 0.0, 0.02, 0.03, 0.04, 0.05, 0.07]   # None = no hedge; 0 = hedge as soon as below the strike
+TRIG_STRATS = [
+    # id, label, cadence, timing, max size
+    ("q_fixed", "Quarterly, fixed size", "quarterly", "fixed", None),
+    ("q_after_up", "Version 1: quarterly, catch up after an up quarter", "quarterly", "after_up", None),
+    ("q_after_up_cap3", "Version 1 capped at 3x", "quarterly", "after_up", 3.0),
+    ("m_fixed", "Monthly, fixed size", "monthly", "fixed", None),
+    ("m_after_up", "Monthly version 1: catch up after an up month", "monthly", "after_up", None),
+]
+
+
+def trigger_hedge(t):
+    from .backtest import Hedge
+    from .analysis import NO_HEDGE
+    if t is None:
+        return NO_HEDGE
+    return Hedge(f"hedge from -{100 * t:g}% to expiry", "itm_latch", itm_trigger=t)
+
+
+def trigger_study(inputs: dict) -> pd.DataFrame:
+    """Delta hedge switched on when the future is t% below the strike and kept to expiry, for every t in TRIGGERS,
+    on every calendar and every second start year 1990-2020, and with implied vol 10% lower (starts 2008, 1990)."""
+    rows = []
+    for idx, (d, vp, mp) in inputs.items():
+        big = replace(mp, capital=1e12, base_notional=BASE)
+        for scen, v, starts in (("Base case", vp, range(1990, 2021, 2)),
+                                ("Implied vol -10%", replace(vp, iv_scale=0.9), (2008, 1990))):
+            ctxs = {c: Context(d, v, big, m, s) for c, (m, s) in {**CALENDARS, **MONTHLY}.items()}
+            for t in TRIGGERS:
+                hd = trigger_hedge(t)
+                for sid, label, cad, tid, cap in TRIG_STRATS:
+                    sz = replace(_sizing(tid), max_mult=cap if cap else np.inf)
+                    for cal in (CALENDARS if cad == "quarterly" else MONTHLY):
+                        for y in starts:
+                            sm = recovery_campaigns(d, v, mp, f"{y}-01-01", BASE, sizing=sz, structure=NAKED,
+                                                    hedge=hd, ctx=ctxs[cal])["summary"]
+                            rows.append({"index": idx, "scenario": scen, "trigger": np.nan if t is None else t,
+                                         "id": sid, "label": label, "calendar": cal, "start_year": y,
+                                         "calmar": sm["calmar"], "worst_day": sm["worst_cum_loss_mtm"],
+                                         "max_size_x": sm["max_size_x"], "pnl_per_year": sm["total_pnl_per_year"],
+                                         "capital_needed": sm["capital_needed"]})
+    return pd.DataFrame(rows)
+
+
+def trigger_summary(t: pd.DataFrame) -> pd.DataFrame:
+    return (t.assign(trigger=t.trigger.fillna(-1.0))
+            .groupby(["index", "scenario", "id", "label", "trigger"], sort=False)
+            .agg(tests=("calmar", "size"), calmar_median=("calmar", "median"), calmar_worst=("calmar", "min"),
+                 worst_day=("worst_day", "min"), max_size_x=("max_size_x", "max"),
+                 pnl_per_year_median=("pnl_per_year", "median"), capital_needed=("capital_needed", "max"))
+            .reset_index())
+
+
+def trigger_periods(inputs: dict, start: str = "1990-01-01") -> pd.DataFrame:
+    """Fixed size, one period at a time: how often each trigger hedges, and what the hedge earns or costs."""
+    rows = []
+    for idx, (d, vp, mp) in inputs.items():
+        big = replace(mp, capital=1e12, base_notional=BASE)
+        for cad, (months, cs) in (("quarterly", CALENDARS["Mar/Jun/Sep/Dec"]), ("monthly", MONTHLY["Monthly"])):
+            ctx = Context(d, vp, big, months, cs)
+            for t in TRIGGERS:
+                us = [u for u in ctx.units(NAKED, trigger_hedge(t))
+                      if u.cycle.entry >= pd.Timestamp(start) and not u.cycle.open]
+                x = pd.DataFrame([{"pnl": u.ret.sum(), "hedged": u.info["hedge_days"] > 0,
+                                   "hedge_pnl": (u.info["hedge_pnl"] - u.info["hedge_cost"]) / u.cycle.F0,
+                                   "itm": u.cycle.S[-1] < u.info["K1"]} for u in us])
+                h = x[x.hedged]
+                per_year = 4 if cad == "quarterly" else 12
+                rows.append({"index": idx, "cadence": cad, "trigger": np.nan if t is None else t,
+                             "pnl_per_year_usd": x.pnl.mean() * per_year * BASE, "share_hedged": x.hedged.mean(),
+                             "hedge_pnl_per_year_usd": x.hedge_pnl.sum() / len(x) * per_year * BASE,
+                             "share_hedges_that_lost": (h.hedge_pnl < 0).mean() if len(h) else np.nan,
+                             "share_hedged_ending_otm": (~h.itm).mean() if len(h) else np.nan,
+                             "worst_period_pct": x.pnl.min(), "pnl_sd_pct": x.pnl.std()})
+    return pd.DataFrame(rows)
+
+
+def run_triggers(df: pd.DataFrame, vp: VolParams, mp: MarketParams, res_dir=None) -> dict:
+    sdf, svp, smp = spx_inputs(df)
+    inputs = {"NDX": (df, vp, mp), "SPX": (sdf, svp, smp)}
+    out = {"periods": trigger_periods(inputs), "all": trigger_study(inputs)}
+    out["summary"] = trigger_summary(out["all"])
+    if res_dir is not None:
+        from pathlib import Path
+        r = Path(res_dir)
+        mix._round(out["periods"]).to_csv(r / "hedge_trigger_periods.csv", index=False)
+        mix._round(out["summary"]).to_csv(r / "hedge_trigger.csv", index=False)
+        mix._round(out["all"]).to_csv(r / "hedge_trigger_by_test.csv", index=False)
+    return out

@@ -17,6 +17,7 @@
 10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up trade only after NQ has risen for a quarter. With the -5% hedge, over 48 start-year and calendar tests: median Calmar 0.26 against 0.20 at fixed size and 0.19 catching up at once; worst day -$48,189 instead of -$131,230, at most 11x size. It is still a martingale: with implied vol 10% below the model it needed up to 45x. Selling only after an up quarter (and catching up then) was worse: worst day -$259,738, up to 36x.
 11. **Recovery times and mixing versions (section 9.7).** Since 1990 the longest stretch below an old P&L high was 9.6 years at fixed size, 3.4 for version 1 (catch up after an up quarter) and 1.3 for the monthly versions. Two rules on the same puts move together (monthly P&L correlation 0.84); different roll dates diversify (0.36-0.46). Best mix: half version 1 spread over the three quarterly calendars, half monthly version 2: Calmar 0.28 from 1990 and 0.41 from 2008, longest stretch below the high 1.7 years.
 12. **S&P 500 instead of Nasdaq-100, and a size cap (section 9.8).** At fixed size the SPX put earns about the same per $100k from a smaller premium, because the S&P moves less: median Calmar 0.28 against 0.20. Catching up quarterly is riskier on SPX (worst day -$211,738, up to 43x; -$640,032 with implied vol 10% lower). The best SPX version is monthly version 1 (median Calmar 0.25, worst 0.21, worst day -$44,547). A 3x size cap on quarterly version 1 keeps its median Calmar on both indexes and cuts the worst day with implied vol 10% lower from -$282,810 to -$106,229 (NDX) and from -$640,032 to -$64,892 (SPX).
+13. **Hedge trigger on SPX: -2% or -3% instead of -5%? (section 9.9)** Not for the catch-up versions: a lower trigger hedges more dips that come back, and every hedge loss raises the next catch-up size (version 1 capped at 3x: median Calmar 0.22 at -3%, 0.13 at -2%, 0.29 at -5%; monthly version 1 at -3% needed up to 75x). At fixed size -3% is an option: same median Calmar (0.28 against 0.28), worst day -$16,550 instead of -$27,168, about 17% less profit.
 
 ## 1. What was tested
 
@@ -854,6 +855,80 @@ Same engine, rules, hedge and $100k base notional; only the inputs change. Under
 * **A 3x cap on quarterly version 1 keeps the median result and removes most of the stress tail.** Median Calmar 0.26 (uncapped 0.26) on NDX and 0.29 (0.29) on SPX; worst test 0.09 (0.12) on NDX and 0.11 (0.03) on SPX; capital needed $75,527 instead of $142,997 (NDX) and $80,249 instead of $642,258 (SPX); with implied vol 10% lower the worst day is -$106,229 instead of -$282,810 (NDX) and -$64,892 instead of -$640,032 (SPX).
 * **On the monthly versions a cap is mixed.** A capped catch-up takes several months, so a loss can still be open when the next one comes. NDX monthly version 1: median Calmar 0.21 with a 3x cap against 0.31 uncapped, with no smaller worst day (-$80,053 against -$80,169). SPX monthly version 1: a 3x cap keeps its Calmar (0.28 against 0.25) and needs $68,806 instead of $182,046, but with implied vol 10% lower its worst day is -$84,771 against -$60,256 uncapped (2 tests only).
 * Files: [`results/spx_vs_ndx_periods.csv`](../results/spx_vs_ndx_periods.csv), [`results/spx_robustness.csv`](../results/spx_robustness.csv), [`results/spx_start_years.csv`](../results/spx_start_years.csv), [`results/spx_recovery.csv`](../results/spx_recovery.csv), [`results/spx_combinations.csv`](../results/spx_combinations.csv), [`results/spx_correlation.csv`](../results/spx_correlation.csv), [`results/ndx_spx_together.csv`](../results/ndx_spx_together.csv), [`results/size_caps.csv`](../results/size_caps.csv), [`results/size_caps_by_test.csv`](../results/size_caps_by_test.csv).
+
+### 9.9 Hedge trigger: does SPX need -2% or -3% instead of -5%?
+
+The S&P moves about a third less than the Nasdaq-100 (section 9.8), so a 5% fall is a bigger event on SPX. Tested: the delta hedge switched on when the future closes t% below the strike and kept to expiry, for t = 0% (as soon as the put is in the money), 2%, 3%, 4%, 5% (the rule so far) and 7%, and no hedge; on both indexes, same tests as section 9.8.
+
+**SPX, one period at a time at fixed size, from 1990** (Mar/Jun/Sep/Dec and monthly rolls; hedge P&L includes its trading cost):
+
+| Trigger | Quarterly: P&L per year per $100k | ... quarters hedged | ... hedge P&L per year | ... hedged quarters where the put expired worthless | ... worst quarter | Monthly: P&L per year | ... months hedged | ... worst month |
+|---|---|---|---|---|---|---|---|---|
+| no hedge | $6,291 | 0% | $0 |  | -26.0% | $6,023 | 0% | -29.4% |
+| at the strike (0%) | $1,870 | 92% | -$4,422 | 69% | -5.0% | $1,018 | 84% | -3.9% |
+| -2% | $1,515 | 69% | -$4,776 | 61% | -5.0% | $2,168 | 45% | -5.4% |
+| -3% | $3,285 | 52% | -$3,007 | 51% | -5.0% | $4,505 | 29% | -5.4% |
+| -4% | $3,968 | 40% | -$2,323 | 43% | -7.2% | $5,241 | 21% | -5.9% |
+| -5% | $4,084 | 34% | -$2,207 | 40% | -7.2% | $5,428 | 16% | -9.2% |
+| -7% | $5,261 | 23% | -$1,031 | 24% | -9.6% | $5,819 | 8% | -9.9% |
+
+**SPX: Calmar median (worst test)**, 48 quarterly / 16 monthly tests:
+
+| Trigger | Quarterly, fixed size | Version 1 | Version 1 capped at 3x | Monthly, fixed size | Monthly version 1 |
+|---|---|---|---|---|---|
+| no hedge | 0.15 (0.12) | 0.19 (0.09) | 0.18 (0.07) | 0.14 (0.10) | 0.22 (0.16) |
+| at the strike (0%) | 0.17 (0.08) | 0.11 (0.08) | 0.11 (0.06) | 0.08 (0.04) | 0.05 (0.03) |
+| -2% | 0.19 (0.06) | 0.12 (0.01) | 0.13 (0.04) | 0.10 (0.04) | 0.14 (0.06) |
+| -3% | 0.28 (0.16) | 0.22 (0.06) | 0.22 (0.12) | 0.33 (0.13) | 0.06 (0.05) |
+| -4% | 0.24 (0.13) | 0.23 (0.04) | 0.23 (0.11) | 0.40 (0.15) | 0.22 (0.20) |
+| -5% | 0.28 (0.13) | 0.29 (0.03) | 0.29 (0.11) | 0.28 (0.15) | 0.25 (0.21) |
+| -7% | 0.23 (0.13) | 0.26 (0.09) | 0.26 (0.15) | 0.20 (0.15) | 0.13 (0.12) |
+
+**SPX: worst day / largest size**:
+
+| Trigger | Quarterly, fixed size | Version 1 | Version 1 capped at 3x | Monthly, fixed size | Monthly version 1 |
+|---|---|---|---|---|---|
+| no hedge | -$44,036 / 1x | -$101,072 / 17x | -$95,894 / 3x | -$42,361 / 1x | -$61,892 / 17x |
+| at the strike (0%) | -$13,062 / 1x | -$22,792 / 4x | -$22,792 / 3x | -$21,906 / 1x | -$104,511 / 25x |
+| -2% | -$18,796 / 1x | -$248,513 / 39x | -$43,410 / 3x | -$31,468 / 1x | -$111,989 / 38x |
+| -3% | -$16,550 / 1x | -$80,087 / 17x | -$36,522 / 3x | -$26,102 / 1x | -$156,608 / 75x |
+| -4% | -$20,916 / 1x | -$159,772 / 33x | -$47,585 / 3x | -$27,952 / 1x | -$42,934 / 14x |
+| -5% | -$27,168 / 1x | -$211,738 / 43x | -$50,249 / 3x | -$29,122 / 1x | -$44,547 / 14x |
+| -7% | -$34,246 / 1x | -$82,257 / 16x | -$43,987 / 3x | -$29,723 / 1x | -$82,533 / 14x |
+
+**SPX with implied vol 10% lower: Calmar median (worst test)**, starts 2008 and 1990:
+
+| Trigger | Quarterly, fixed size | Version 1 | Version 1 capped at 3x | Monthly, fixed size | Monthly version 1 |
+|---|---|---|---|---|---|
+| no hedge | 0.12 (0.10) | 0.15 (0.06) | 0.14 (0.06) | 0.08 (0.07) | 0.14 (0.13) |
+| at the strike (0%) | 0.02 (-0.01) | 0.02 (0.01) | 0.02 (0.01) | -0.03 (-0.03) | 0.02 (0.00) |
+| -2% | 0.07 (0.00) | 0.05 (0.00) | 0.08 (-0.00) | 0.01 (-0.00) | 0.06 (0.01) |
+| -3% | 0.11 (0.07) | 0.10 (0.02) | 0.12 (0.05) | 0.12 (0.06) | 0.02 (0.02) |
+| -4% | 0.09 (0.07) | 0.13 (0.01) | 0.11 (0.06) | 0.16 (0.08) | 0.12 (0.12) |
+| -5% | 0.17 (0.09) | 0.15 (0.01) | 0.18 (0.06) | 0.13 (0.08) | 0.15 (0.15) |
+| -7% | 0.14 (0.10) | 0.18 (0.06) | 0.19 (0.12) | 0.10 (0.08) | 0.08 (0.08) |
+
+**NDX for comparison: Calmar median (worst test)**, 48 quarterly / 16 monthly tests:
+
+| Trigger | Quarterly, fixed size | Version 1 | Version 1 capped at 3x | Monthly, fixed size | Monthly version 1 |
+|---|---|---|---|---|---|
+| no hedge | 0.17 (0.05) | 0.17 (0.04) | 0.16 (0.06) | 0.10 (0.05) | 0.15 (0.09) |
+| at the strike (0%) | 0.08 (0.02) | 0.07 (0.01) | 0.05 (0.02) | -0.01 (-0.02) | 0.04 (0.02) |
+| -2% | 0.09 (-0.01) | 0.06 (0.02) | 0.07 (0.02) | 0.06 (0.01) | 0.34 (0.07) |
+| -3% | 0.13 (0.06) | 0.07 (0.02) | 0.12 (0.03) | 0.14 (0.02) | 0.10 (0.06) |
+| -4% | 0.15 (0.05) | 0.23 (0.14) | 0.20 (0.10) | 0.12 (0.02) | 0.41 (0.13) |
+| -5% | 0.20 (0.09) | 0.26 (0.12) | 0.26 (0.09) | 0.13 (0.03) | 0.31 (0.14) |
+| -7% | 0.22 (0.07) | 0.19 (0.09) | 0.24 (0.10) | 0.16 (0.02) | 0.19 (0.09) |
+
+* **A lower trigger mostly sells dips that come back.** On SPX the -3% hedge switches on in 52% of quarters (-5%: 34%); 76% of those hedges lost money, and in 51% of those quarters the put expired worthless anyway. Hedging costs $3,007 a year per $100k at -3% against $2,207 at -5%; it caps the worst quarter at -5.0% (-5%: -7.2%).
+* **On SPX, -2% and hedging at the strike are worse in every version.** Fixed size quarterly: median Calmar 0.19 / 0.17 against 0.28; version 1: 0.12 / 0.11 against 0.29.
+* **At fixed size, -3% trades profit for a smaller drawdown.** Quarterly: median Calmar 0.28 (-5%: 0.28), worst test 0.16 (0.13), worst day -$16,550 (-$27,168), median profit $3,711 a year ($4,462). With implied vol 10% lower -3% is worse (0.11 against 0.17). Monthly at fixed size -4% was best: 0.40 (0.15) against 0.28 (0.15) at -5%; the 16 monthly tests are start years on one calendar, so they overlap more than the quarterly ones.
+* **The catch-up versions get worse with a lower trigger**, because every hedge loss is added to the loss the next trade must win back. Version 1 capped at 3x: 0.22 at -3%, 0.23 at -4%, 0.29 at -5%. Monthly version 1 at -3%: median 0.06, up to 75x and a worst day of -$156,608 (at -5%: 0.25, 14x, -$44,547).
+* **If anything, a wider trigger suits capped version 1 on SPX:** at -7% its median Calmar is 0.26 (-5%: 0.29) but its worst test is 0.15 (0.11), and with implied vol 10% lower its worst day is -$48,852 (-$64,892).
+* **No hedge at all** earns the most per period but has the deepest losses (worst quarter -26.0%); its median Calmar is 0.15 at fixed size quarterly against 0.28 with the -5% hedge.
+* **NDX:** -5% stays the best or near-best trigger for the quarterly versions (version 1: 0.26; -4%: 0.23; -3%: 0.07).
+* **Monthly catch-up results jump between neighbouring triggers** (NDX monthly version 1: 0.34 at -2%, 0.10 at -3%, 0.41 at -4%, 0.31 at -5%): the catch-up size makes the result hang on a few months, so a trigger that wins there is not reliably better. The fixed-size rows are the steadier guide.
+* Files: [`results/hedge_trigger.csv`](../results/hedge_trigger.csv), [`results/hedge_trigger_by_test.csv`](../results/hedge_trigger_by_test.csv), [`results/hedge_trigger_periods.csv`](../results/hedge_trigger_periods.csv).
 
 ## 10. Combined with the NQ pyramid strategy (one account)
 

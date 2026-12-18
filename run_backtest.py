@@ -160,6 +160,8 @@ def main() -> None:
     h5["mix"] = mix.run(df, vp, mp, RES)
     # the same strategy on the S&P 500 (ES options), and a maximum size for the catch-up trade
     h5["spx"] = spx.run(df, vp, mp, h5["mix"], RES)
+    # hedge trigger: -0/2/3/4/5/7% below the strike, on both indexes
+    h5["trigger"] = spx.run_triggers(df, vp, mp, RES)
     camp["h5"] = h5
 
     if (PYRAMID / "equity_daily.csv").exists():

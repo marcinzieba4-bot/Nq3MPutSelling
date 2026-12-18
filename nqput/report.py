@@ -703,6 +703,8 @@ def _h5_section(h5: dict) -> list[str]:
         L.extend(_mix_section(h5["mix"]))
     if "spx" in h5 and "catchup" in h5:
         L.extend(_spx_section(h5["spx"], h5["catchup"]))
+    if "trigger" in h5:
+        L.extend(_trigger_section(h5["trigger"]))
     return L
 
 
@@ -1525,6 +1527,9 @@ def _markdown(df, ctx, runs, grid, grid01, pt, sy, sens, lad, cal, pao, snap, ca
     if "spx" in camp.get("h5", {}) and "catchup" in camp["h5"]:
         L[-1] = L[-1].rstrip("\n")
         w(_spx_tldr(camp["h5"]["spx"], camp["h5"]["catchup"]) + "\n")
+    if "trigger" in camp.get("h5", {}):
+        L[-1] = L[-1].rstrip("\n")
+        w(_trigger_tldr(camp["h5"]["trigger"]) + "\n")
     w("## 1. What was tested\n")
     w("* **Trade.** At the close of each quarterly NQ expiry (3rd Friday of Mar/Jun/Sep/Dec), sell the put that expires "
       "at the next quarterly expiry (~13 weeks) with the **strike at the futures price (ATM-forward)**. Hold it to expiry. "
@@ -1903,4 +1908,118 @@ def _spx_section(sx: dict, cu: dict) -> list[str]:
       "[`results/ndx_spx_together.csv`](../results/ndx_spx_together.csv), "
       "[`results/size_caps.csv`](../results/size_caps.csv), "
       "[`results/size_caps_by_test.csv`](../results/size_caps_by_test.csv).\n")
+    return L
+
+
+# ----------------------------------------------------------------------------- 9.9 hedge trigger
+def _trig_label(t: float) -> str:
+    return "no hedge" if t < 0 else ("at the strike (0%)" if t == 0 else f"-{100 * t:g}%")
+
+
+def _trigger_tldr(tr: dict) -> str:
+    s = tr["summary"].set_index(["index", "scenario", "id", "trigger"])
+    g = lambda i, t, k="calmar_median", sc="Base case", ix="SPX": s.loc[(ix, sc, i, t), k]
+    return (f"13. **Hedge trigger on SPX: -2% or -3% instead of -5%? (section 9.9)** Not for the catch-up versions: a "
+            f"lower trigger hedges more dips that come back, and every hedge loss raises the next catch-up size "
+            f"(version 1 capped at 3x: median Calmar {g('q_after_up_cap3', 0.03):.2f} at -3%, "
+            f"{g('q_after_up_cap3', 0.02):.2f} at -2%, {g('q_after_up_cap3', 0.05):.2f} at -5%; monthly version 1 at -3% "
+            f"needed up to {g('m_after_up', 0.03, 'max_size_x'):.0f}x). At fixed size -3% is an option: same median "
+            f"Calmar ({g('q_fixed', 0.03):.2f} against {g('q_fixed', 0.05):.2f}), worst day "
+            f"{_usd(g('q_fixed', 0.03, 'worst_day'))} instead of {_usd(g('q_fixed', 0.05, 'worst_day'))}, about "
+            f"{100 * (1 - g('q_fixed', 0.03, 'pnl_per_year_median') / g('q_fixed', 0.05, 'pnl_per_year_median')):.0f}% "
+            "less profit.")
+
+
+def _trigger_section(tr: dict) -> list[str]:
+    """tr from nqput.spx.run_triggers."""
+    L: list[str] = []
+    w = L.append
+    pc = lambda v, d=0: f"{100 * v:.{d}f}%"
+    s = tr["summary"].set_index(["index", "scenario", "id", "trigger"])
+    trig = sorted(tr["summary"].trigger.unique())
+    ids = [("q_fixed", "Quarterly, fixed size"), ("q_after_up", "Version 1"), ("q_after_up_cap3", "Version 1 capped at 3x"),
+           ("m_fixed", "Monthly, fixed size"), ("m_after_up", "Monthly version 1")]
+    w("### 9.9 Hedge trigger: does SPX need -2% or -3% instead of -5%?\n")
+    w("The S&P moves about a third less than the Nasdaq-100 (section 9.8), so a 5% fall is a bigger event on SPX. "
+      "Tested: the delta hedge switched on when the future closes t% below the strike and kept to expiry, for t = 0% "
+      "(as soon as the put is in the money), 2%, 3%, 4%, 5% (the rule so far) and 7%, and no hedge; on both indexes, "
+      "same tests as section 9.8.\n")
+    p = tr["periods"].assign(trigger=tr["periods"].trigger.fillna(-1.0)).set_index(["index", "cadence", "trigger"])
+    rows = []
+    for t in trig:
+        q, m = p.loc[("SPX", "quarterly", t)], p.loc[("SPX", "monthly", t)]
+        rows.append({"Trigger": _trig_label(t), "Quarterly: P&L per year per $100k": _usd(q.pnl_per_year_usd),
+                     "... quarters hedged": pc(q.share_hedged), "... hedge P&L per year": _usd(q.hedge_pnl_per_year_usd),
+                     "... hedged quarters where the put expired worthless": "" if t < 0 else pc(q.share_hedged_ending_otm / 1),
+                     "... worst quarter": pc(q.worst_period_pct, 1), "Monthly: P&L per year": _usd(m.pnl_per_year_usd),
+                     "... months hedged": pc(m.share_hedged), "... worst month": pc(m.worst_period_pct, 1)})
+    w("**SPX, one period at a time at fixed size, from 1990** (Mar/Jun/Sep/Dec and monthly rolls; hedge P&L includes "
+      "its trading cost):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    def grid(ix, sc, fn):
+        out = []
+        for t in trig:
+            r = {"Trigger": _trig_label(t)}
+            for i, lab in ids:
+                r[lab] = fn(s.loc[(ix, sc, i, t)])
+            out.append(r)
+        return pd.DataFrame(out)
+
+    cm = lambda r: f"{r.calmar_median:.2f} ({r.calmar_worst:.2f})"
+    n_q = int(s.loc[("SPX", "Base case", "q_fixed", 0.05), "tests"])
+    n_m = int(s.loc[("SPX", "Base case", "m_fixed", 0.05), "tests"])
+    w(f"**SPX: Calmar median (worst test)**, {n_q} quarterly / {n_m} monthly tests:\n")
+    w(_md_table(grid("SPX", "Base case", cm)) + "\n")
+    w("**SPX: worst day / largest size**:\n")
+    w(_md_table(grid("SPX", "Base case", lambda r: f"{_usd(r.worst_day)} / {r.max_size_x:.0f}x")) + "\n")
+    w("**SPX with implied vol 10% lower: Calmar median (worst test)**, starts 2008 and 1990:\n")
+    w(_md_table(grid("SPX", "Implied vol -10%", cm)) + "\n")
+    w(f"**NDX for comparison: Calmar median (worst test)**, {n_q} quarterly / {n_m} monthly tests:\n")
+    w(_md_table(grid("NDX", "Base case", cm)) + "\n")
+
+    g = lambda i, t, k="calmar_median", sc="Base case", ix="SPX": s.loc[(ix, sc, i, t), k]
+    q3, q5 = p.loc[("SPX", "quarterly", 0.03)], p.loc[("SPX", "quarterly", 0.05)]
+    w(f"* **A lower trigger mostly sells dips that come back.** On SPX the -3% hedge switches on in "
+      f"{pc(q3.share_hedged)} of quarters (-5%: {pc(q5.share_hedged)}); {pc(q3.share_hedges_that_lost)} of those hedges lost "
+      f"money, and in {pc(q3.share_hedged_ending_otm)} of those quarters the put expired worthless anyway. Hedging costs {_usd(-q3.hedge_pnl_per_year_usd)} a year "
+      f"per $100k at -3% against {_usd(-q5.hedge_pnl_per_year_usd)} at -5%; it caps the worst quarter at "
+      f"{pc(q3.worst_period_pct, 1)} (-5%: {pc(q5.worst_period_pct, 1)}).")
+    w(f"* **On SPX, -2% and hedging at the strike are worse in every version.** Fixed size quarterly: median Calmar "
+      f"{g('q_fixed', 0.02):.2f} / {g('q_fixed', 0.0):.2f} against {g('q_fixed', 0.05):.2f}; version 1: "
+      f"{g('q_after_up', 0.02):.2f} / {g('q_after_up', 0.0):.2f} against {g('q_after_up', 0.05):.2f}.")
+    w(f"* **At fixed size, -3% trades profit for a smaller drawdown.** Quarterly: median Calmar {g('q_fixed', 0.03):.2f} "
+      f"(-5%: {g('q_fixed', 0.05):.2f}), worst test {g('q_fixed', 0.03, 'calmar_worst'):.2f} "
+      f"({g('q_fixed', 0.05, 'calmar_worst'):.2f}), worst day {_usd(g('q_fixed', 0.03, 'worst_day'))} "
+      f"({_usd(g('q_fixed', 0.05, 'worst_day'))}), median profit {_usd(g('q_fixed', 0.03, 'pnl_per_year_median'))} a year "
+      f"({_usd(g('q_fixed', 0.05, 'pnl_per_year_median'))}). With implied vol 10% lower -3% is worse "
+      f"({g('q_fixed', 0.03, sc='Implied vol -10%'):.2f} against {g('q_fixed', 0.05, sc='Implied vol -10%'):.2f}). "
+      f"Monthly at fixed size -4% was best: {g('m_fixed', 0.04):.2f} ({g('m_fixed', 0.04, 'calmar_worst'):.2f}) against "
+      f"{g('m_fixed', 0.05):.2f} ({g('m_fixed', 0.05, 'calmar_worst'):.2f}) at -5%; the {n_m} monthly tests are start "
+      "years on one calendar, so they overlap more than the quarterly ones.")
+    w(f"* **The catch-up versions get worse with a lower trigger**, because every hedge loss is added to the loss the "
+      f"next trade must win back. Version 1 capped at 3x: {g('q_after_up_cap3', 0.03):.2f} at -3%, "
+      f"{g('q_after_up_cap3', 0.04):.2f} at -4%, {g('q_after_up_cap3', 0.05):.2f} at -5%. Monthly version 1 at -3%: "
+      f"median {g('m_after_up', 0.03):.2f}, up to {g('m_after_up', 0.03, 'max_size_x'):.0f}x and a worst day of "
+      f"{_usd(g('m_after_up', 0.03, 'worst_day'))} (at -5%: {g('m_after_up', 0.05):.2f}, "
+      f"{g('m_after_up', 0.05, 'max_size_x'):.0f}x, {_usd(g('m_after_up', 0.05, 'worst_day'))}).")
+    w(f"* **If anything, a wider trigger suits capped version 1 on SPX:** at -7% its median Calmar is "
+      f"{g('q_after_up_cap3', 0.07):.2f} (-5%: {g('q_after_up_cap3', 0.05):.2f}) but its worst test is "
+      f"{g('q_after_up_cap3', 0.07, 'calmar_worst'):.2f} ({g('q_after_up_cap3', 0.05, 'calmar_worst'):.2f}), and with "
+      f"implied vol 10% lower its worst day is {_usd(g('q_after_up_cap3', 0.07, 'worst_day', 'Implied vol -10%'))} "
+      f"({_usd(g('q_after_up_cap3', 0.05, 'worst_day', 'Implied vol -10%'))}).")
+    w(f"* **No hedge at all** earns the most per period but has the deepest losses (worst quarter "
+      f"{pc(p.loc[('SPX', 'quarterly', -1.0)].worst_period_pct, 1)}); its median Calmar is "
+      f"{g('q_fixed', -1.0):.2f} at fixed size quarterly against {g('q_fixed', 0.05):.2f} with the -5% hedge.")
+    w(f"* **NDX:** -5% stays the best or near-best trigger for the quarterly versions (version 1: "
+      f"{g('q_after_up', 0.05, ix='NDX'):.2f}; -4%: {g('q_after_up', 0.04, ix='NDX'):.2f}; -3%: "
+      f"{g('q_after_up', 0.03, ix='NDX'):.2f}).")
+    w(f"* **Monthly catch-up results jump between neighbouring triggers** (NDX monthly version 1: "
+      f"{g('m_after_up', 0.02, ix='NDX'):.2f} at -2%, {g('m_after_up', 0.03, ix='NDX'):.2f} at -3%, "
+      f"{g('m_after_up', 0.04, ix='NDX'):.2f} at -4%, {g('m_after_up', 0.05, ix='NDX'):.2f} at -5%): the catch-up size "
+      "makes the result hang on a few months, so a trigger that wins there is not reliably better. The fixed-size rows "
+      "are the steadier guide.")
+    w("* Files: [`results/hedge_trigger.csv`](../results/hedge_trigger.csv), "
+      "[`results/hedge_trigger_by_test.csv`](../results/hedge_trigger_by_test.csv), "
+      "[`results/hedge_trigger_periods.csv`](../results/hedge_trigger_periods.csv).\n")
     return L

@@ -1,0 +1,141 @@
+index,scenario,id,label,trigger,tests,calmar_median,calmar_worst,worst_day,max_size_x,pnl_per_year_median,capital_needed
+NDX,Base case,q_fixed,"Quarterly, fixed size",-1.0,48,0.1693,0.0545,-83401.0,1.0,7894.0038,93401.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",-1.0,48,0.1653,0.037,-248039.0,17.39,10323.6481,421946.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,-1.0,48,0.1642,0.0561,-123154.0,3.0,9619.7356,148543.0
+NDX,Base case,m_fixed,"Monthly, fixed size",-1.0,16,0.1048,0.0459,-77463.0,1.0,6069.4308,87463.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,-1.0,16,0.1517,0.0924,-135605.0,12.36,12743.284,259205.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.0,48,0.0802,0.0206,-26813.0,1.0,1278.4363,36813.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.0,48,0.0654,0.006,-222433.0,31.34,2228.5178,535835.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.0,48,0.0535,0.0175,-46888.0,3.0,1727.1227,76888.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.0,16,-0.0109,-0.0219,-91886.0,1.0,-258.9363,101886.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.0,16,0.0416,0.0194,-181897.0,126.84,3719.8007,1450252.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.02,48,0.0911,-0.0079,-23691.0,1.0,2018.2839,33691.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.02,48,0.0629,0.0161,-185847.0,28.28,4185.2739,468623.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.02,48,0.0735,0.0226,-54967.0,3.0,3442.2904,84967.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.02,16,0.062,0.0137,-51276.0,1.0,1555.1506,61276.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.02,16,0.3434,0.0703,-111172.0,26.93,8332.0345,354373.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.03,48,0.1342,0.0568,-26378.0,1.0,2521.0746,36378.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.03,48,0.0665,0.0207,-190084.0,28.9,5023.2283,479102.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.03,48,0.1172,0.0336,-60468.0,3.0,4103.7316,90468.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.03,16,0.1441,0.02,-57893.0,1.0,2715.9017,67893.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.03,16,0.1035,0.0599,-157422.0,53.51,10012.1009,627629.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.04,48,0.1458,0.0514,-27847.0,1.0,3258.9141,37847.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.04,48,0.2307,0.1352,-37258.0,5.92,6017.3669,79526.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.04,48,0.2016,0.0969,-40821.0,3.0,5334.8754,70821.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.04,16,0.1207,0.0248,-60392.0,1.0,2943.1274,70392.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.04,16,0.4143,0.131,-80438.0,11.04,10961.4875,168120.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.05,48,0.2024,0.0925,-29770.0,1.0,4092.4295,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.05,48,0.2635,0.1195,-48189.0,10.83,6956.1578,142997.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.05,48,0.2602,0.093,-47600.0,3.0,6342.012,75527.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.05,16,0.1276,0.027,-64508.0,1.0,3650.5394,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.05,16,0.3064,0.1354,-80169.0,16.28,11294.9916,195794.0
+NDX,Base case,q_fixed,"Quarterly, fixed size",0.07,48,0.217,0.0719,-41707.0,1.0,4717.473,51707.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.07,48,0.1888,0.0877,-77848.0,11.48,7666.7548,190104.0
+NDX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.07,48,0.2419,0.099,-54629.0,3.0,7279.9804,84629.0
+NDX,Base case,m_fixed,"Monthly, fixed size",0.07,16,0.1596,0.0177,-91860.0,1.0,4689.6549,101860.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.07,16,0.1904,0.0877,-133494.0,30.82,12213.6479,362055.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",-1.0,6,0.1065,0.0482,-93074.0,1.0,6071.3377,103074.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",-1.0,6,0.1071,0.0275,-336143.0,23.35,9308.1184,569674.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,-1.0,6,0.1162,0.05,-136820.0,3.0,8387.9346,160821.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",-1.0,2,0.0479,0.0295,-97265.0,1.0,3093.3392,107265.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,-1.0,2,0.0856,0.0671,-173806.0,18.99,11430.0453,337112.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.0,6,-0.0175,-0.034,-54759.0,1.0,-682.8629,64759.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.0,6,0.0078,0.0001,-7619960.0,1151.18,1551.7244,19131780.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.0,6,-0.0165,-0.0217,-120254.0,3.0,-1506.8209,150254.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.0,2,-0.0331,-0.0391,-183842.0,1.0,-3358.3225,193842.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.0,2,0.0014,0.0014,-1921634.0,1462.16,2703.2248,16543283.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.02,6,0.008,-0.0141,-62764.0,1.0,251.5064,72764.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.02,6,0.0337,0.0059,-451080.0,73.69,3358.1048,1188005.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.02,6,0.019,-0.0108,-146200.0,3.0,1047.7211,176200.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.02,2,-0.0118,-0.0244,-97972.0,1.0,-1184.8211,107972.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.02,2,0.1098,0.0219,-310613.0,103.27,7092.3007,1343331.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.03,6,0.0315,-0.0025,-41447.0,1.0,892.0817,51447.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.03,6,0.0283,0.0089,-445794.0,72.84,4158.4642,1174187.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.03,6,0.0406,0.0047,-110754.0,3.0,2216.7008,140754.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.03,2,0.0068,-0.0193,-99145.0,1.0,-560.1106,109145.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.03,2,0.0404,0.0362,-228557.0,116.62,8517.2658,1361747.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.04,6,0.0422,0.0186,-38993.0,1.0,1520.5896,48993.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.04,6,0.1279,0.0212,-224241.0,35.52,5311.8245,579456.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.04,6,0.0734,0.0126,-88057.0,3.0,3242.5587,118057.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.04,2,0.0215,-0.0053,-88869.0,1.0,444.307,98869.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.04,2,0.2254,0.0958,-99039.0,20.32,9521.7716,252589.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.05,6,0.0709,0.0271,-45253.0,1.0,2186.4857,55253.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.05,6,0.1219,0.0187,-282810.0,44.57,6150.458,728474.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.05,6,0.0882,0.0183,-106229.0,3.0,4728.5519,136229.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.05,2,0.0323,-0.004,-97826.0,1.0,926.2418,107826.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.05,2,0.1899,0.0998,-98742.0,27.42,9923.8183,341480.0
+NDX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.07,6,0.0686,0.0434,-51688.0,1.0,2949.7782,61688.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.07,6,0.0957,0.0471,-136127.0,21.91,6825.0753,355264.0
+NDX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.07,6,0.1227,0.0627,-70893.0,3.0,5844.1086,100893.0
+NDX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.07,2,0.0493,0.0025,-114406.0,1.0,1500.0762,124406.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.07,2,0.0906,0.0662,-164098.0,54.95,10724.3492,637314.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",-1.0,48,0.1476,0.1178,-44036.0,1.0,6565.1869,54036.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",-1.0,48,0.1855,0.085,-101072.0,16.63,8456.811,267357.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,-1.0,48,0.1786,0.0744,-95894.0,3.0,7893.4923,125894.0
+SPX,Base case,m_fixed,"Monthly, fixed size",-1.0,16,0.1368,0.101,-42361.0,1.0,5734.1869,52361.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,-1.0,16,0.2173,0.1632,-61892.0,17.17,10792.2512,226427.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.0,48,0.1679,0.08,-13062.0,1.0,1864.449,23062.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.0,48,0.1147,0.0846,-22792.0,4.09,2166.6853,62016.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.0,48,0.1116,0.0612,-22792.0,3.0,2100.4454,49449.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.0,16,0.0831,0.0387,-21906.0,1.0,1219.1208,31906.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.0,16,0.0524,0.0268,-104511.0,25.0,3150.0583,339715.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.02,48,0.1894,0.0612,-18796.0,1.0,2612.3001,28796.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.02,48,0.119,0.0119,-248513.0,39.38,4034.8968,585596.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.02,48,0.1324,0.0416,-43410.0,3.0,3836.0495,73410.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.02,16,0.0961,0.0446,-31468.0,1.0,2187.5275,41468.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.02,16,0.1397,0.0565,-111989.0,38.12,6841.6075,493177.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.03,48,0.2804,0.1645,-16550.0,1.0,3711.3166,26550.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.03,48,0.2167,0.0606,-80087.0,16.65,5256.4983,246117.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.03,48,0.2193,0.1172,-36522.0,3.0,4954.0216,66522.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.03,16,0.3331,0.1328,-26102.0,1.0,4947.3211,36102.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.03,16,0.0553,0.0515,-156608.0,75.42,8671.5809,910840.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.04,48,0.2379,0.1267,-20916.0,1.0,3919.7604,30916.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.04,48,0.2266,0.0374,-159772.0,32.67,6017.7038,486487.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.04,48,0.2281,0.1109,-47585.0,3.0,5489.5033,77585.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.04,16,0.3987,0.1532,-27952.0,1.0,5699.1028,37952.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.04,16,0.2204,0.2037,-42934.0,14.33,9462.6608,178928.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.05,48,0.2843,0.1267,-27168.0,1.0,4462.0244,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.05,48,0.2884,0.0295,-211738.0,43.05,6577.9748,642258.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.05,48,0.2884,0.1108,-50249.0,3.0,6329.5452,80249.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.05,16,0.2825,0.1488,-29122.0,1.0,5763.4657,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.05,16,0.2546,0.2135,-44547.0,14.33,10199.7564,182046.0
+SPX,Base case,q_fixed,"Quarterly, fixed size",0.07,48,0.2269,0.1251,-34246.0,1.0,5228.124,44246.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.07,48,0.2645,0.0867,-82257.0,15.85,7532.8575,240724.0
+SPX,Base case,q_after_up_cap3,Version 1 capped at 3x,0.07,48,0.2634,0.145,-43987.0,3.0,7159.3529,71114.0
+SPX,Base case,m_fixed,"Monthly, fixed size",0.07,16,0.1953,0.1543,-29723.0,1.0,5811.451,39723.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,0.07,16,0.1267,0.119,-82533.0,14.22,10459.6098,224732.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",-1.0,6,0.1172,0.0968,-46644.0,1.0,5331.1257,56644.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",-1.0,6,0.1463,0.058,-134635.0,22.44,7611.1616,359035.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,-1.0,6,0.138,0.0614,-104454.0,3.0,6919.9889,134454.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",-1.0,2,0.0771,0.0665,-55248.0,1.0,3751.9872,65248.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,-1.0,2,0.1405,0.1286,-72319.0,22.52,9672.1183,290691.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.0,6,0.0237,-0.0056,-24659.0,1.0,399.28,34659.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.0,6,0.0176,0.0066,-152140.0,27.06,1298.591,406939.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.0,6,0.0193,0.0112,-38030.0,3.0,657.1705,68030.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.0,2,-0.0264,-0.0285,-57595.0,1.0,-1013.3181,67595.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.0,2,0.0173,0.0007,-2546263.0,706.34,2068.3504,9434144.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.02,6,0.0686,0.0012,-35896.0,1.0,1220.6848,45896.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.02,6,0.047,0.0048,-550090.0,112.83,3375.0538,1630342.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.02,6,0.0802,-0.0026,-89180.0,3.0,2697.528,119180.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.02,2,0.0091,-0.0042,-53796.0,1.0,226.0455,63796.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.02,2,0.0583,0.014,-388541.0,139.49,5900.0984,1783466.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.03,6,0.1109,0.0745,-23541.0,1.0,2289.872,33541.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.03,6,0.099,0.0173,-244515.0,53.62,4664.9634,780745.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.03,6,0.1245,0.0514,-52992.0,3.0,3693.3371,82992.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.03,2,0.1223,0.0592,-34726.0,1.0,2607.3185,44726.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.03,2,0.0226,0.022,-334593.0,188.76,7571.6182,2222163.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.04,6,0.0937,0.0725,-28067.0,1.0,2467.127,38067.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.04,6,0.1283,0.0106,-493110.0,107.39,5064.2965,1567051.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.04,6,0.1067,0.0579,-62904.0,3.0,3931.9536,92904.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.04,2,0.1562,0.0761,-38276.0,1.0,3319.7569,48276.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.04,2,0.1235,0.1204,-67843.0,21.32,8380.4853,281028.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.05,6,0.1729,0.0928,-31792.0,1.0,3265.3691,41792.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.05,6,0.1515,0.0088,-640032.0,139.17,5961.0778,2031765.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.05,6,0.1774,0.0634,-64892.0,3.0,5005.9807,94892.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.05,2,0.1258,0.0804,-38652.0,1.0,3494.0918,48652.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.05,2,0.1504,0.1459,-60256.0,18.7,9067.0774,230030.0
+SPX,Implied vol -10%,q_fixed,"Quarterly, fixed size",0.07,6,0.1409,0.1033,-38843.0,1.0,3916.9038,48843.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",0.07,6,0.1846,0.0621,-107305.0,21.96,6821.2099,326873.0
+SPX,Implied vol -10%,q_after_up_cap3,Version 1 capped at 3x,0.07,6,0.1862,0.1213,-48852.0,3.0,6192.4858,76386.0
+SPX,Implied vol -10%,m_fixed,"Monthly, fixed size",0.07,2,0.1008,0.0834,-42057.0,1.0,3679.9278,52057.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,0.07,2,0.0793,0.0765,-117873.0,21.09,9352.35,328750.0
