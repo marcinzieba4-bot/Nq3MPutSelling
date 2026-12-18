@@ -1,0 +1,66 @@
+id,label,tests,calmar_median,calmar_worst,worst_day,max_size_x,pnl_per_year_median,capital_needed,scenario
+q_fixed,"ATM quarterly, fixed size",48,0.2843,0.1267,-27168.0,1.0,4462.0244,37168.0,Every 2nd start year 1990-2020
+q_always,"ATM quarterly, catch up at the next trade",48,0.2663,0.0131,-587273.0,109.0,8715.1256,1677284.0,Every 2nd start year 1990-2020
+q_after_up,"ATM quarterly, catch up after an up quarter",48,0.2884,0.0295,-211738.0,43.05,6577.9748,642258.0,Every 2nd start year 1990-2020
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",48,0.2309,0.0824,-65111.0,16.54,5687.0595,230533.0,Every 2nd start year 1990-2020
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",48,0.2397,0.0731,-46933.0,17.03,3760.1037,216732.0,Every 2nd start year 1990-2020
+m_fixed,"ATM monthly, fixed size",16,0.2825,0.1488,-29122.0,1.0,5763.4657,39122.0,Every 2nd start year 1990-2020
+m_always,"ATM monthly, catch up at the next trade",16,0.229,0.0125,-1149490.0,341.19,14848.2011,4561372.0,Every 2nd start year 1990-2020
+m_after_up,"ATM monthly, catch up after an up month",16,0.2546,0.2135,-44547.0,14.33,10199.7564,182046.0,Every 2nd start year 1990-2020
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",48,0.2559,0.0273,-205827.0,41.87,5884.2675,624541.0,Every 2nd start year 1990-2020
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",48,0.2418,0.1079,-21439.0,1.0,2819.2402,31439.0,Every 2nd start year 1990-2020
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",48,0.1705,0.064,-72836.0,15.57,4973.7449,228537.0,Every 2nd start year 1990-2020
+m_skip,"ATM monthly, sell only after an up month, catch up then",16,0.1148,0.1069,-71260.0,30.9,8206.5175,380235.0,Every 2nd start year 1990-2020
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",48,0.2417,0.0559,-92317.0,11.0,5464.2676,202279.0,Every 2nd start year 1990-2020
+q_fixed,"ATM quarterly, fixed size",6,0.308,0.162,-27168.0,1.0,4744.0975,37168.0,Base case
+q_always,"ATM quarterly, catch up at the next trade",6,0.2454,0.0139,-587273.0,109.0,8687.3026,1677284.0,Base case
+q_after_up,"ATM quarterly, catch up after an up quarter",6,0.252,0.0302,-211738.0,43.05,6802.0319,642258.0,Base case
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",6,0.2249,0.0898,-65111.0,16.54,5972.7722,230533.0,Base case
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",6,0.2552,0.0739,-46933.0,17.03,3843.0637,216732.0,Base case
+m_fixed,"ATM monthly, fixed size",2,0.2546,0.1846,-29122.0,1.0,5856.4991,39122.0,Base case
+m_always,"ATM monthly, catch up at the next trade",2,0.1311,0.0125,-1149490.0,341.19,15071.7559,4561372.0,Base case
+m_after_up,"ATM monthly, catch up after an up month",2,0.2508,0.227,-44547.0,14.33,10439.602,182046.0,Base case
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",6,0.1931,0.0273,-205827.0,41.87,5916.8971,624541.0,Base case
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",6,0.2428,0.1114,-21439.0,1.0,3205.0913,31439.0,Base case
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",6,0.1507,0.0641,-72836.0,15.57,4897.2347,228537.0,Base case
+m_skip,"ATM monthly, sell only after an up month, catch up then",2,0.1359,0.1101,-71260.0,30.9,8400.6085,380235.0,Base case
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",6,0.1909,0.0559,-92317.0,11.0,5311.0015,202279.0,Base case
+q_fixed,"ATM quarterly, fixed size",6,0.1729,0.0928,-31792.0,1.0,3265.3691,41792.0,Implied vol -10%
+q_always,"ATM quarterly, catch up at the next trade",6,0.1498,0.0042,-1715449.0,341.26,7736.1476,5128073.0,Implied vol -10%
+q_after_up,"ATM quarterly, catch up after an up quarter",6,0.1515,0.0088,-640032.0,139.17,5961.0778,2031765.0,Implied vol -10%
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",6,0.1472,0.05,-98335.0,27.25,5045.2146,370797.0,Implied vol -10%
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",6,0.1132,0.009,-305464.0,125.47,3049.5963,1560161.0,Implied vol -10%
+m_fixed,"ATM monthly, fixed size",2,0.1258,0.0804,-38652.0,1.0,3494.0918,48652.0,Implied vol -10%
+m_always,"ATM monthly, catch up at the next trade",2,0.0982,0.0057,-2241095.0,737.92,13379.6069,9620262.0,Implied vol -10%
+m_after_up,"ATM monthly, catch up after an up month",2,0.1504,0.1459,-60256.0,18.7,9067.0774,230030.0,Implied vol -10%
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",6,0.1286,0.0109,-462629.0,100.8,5284.7966,1470640.0,Implied vol -10%
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",6,0.1656,0.0615,-24748.0,1.0,2300.1739,34748.0,Implied vol -10%
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",6,0.0981,0.0361,-110498.0,25.29,4140.9275,363447.0,Implied vol -10%
+m_skip,"ATM monthly, sell only after an up month, catch up then",2,0.0896,0.0697,-100211.0,46.49,7432.5996,565127.0,Implied vol -10%
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",6,0.133,0.0221,-196137.0,22.87,4427.9684,424871.0,Implied vol -10%
+q_fixed,"ATM quarterly, fixed size",6,0.4233,0.2562,-22495.0,1.0,6212.2164,32495.0,Implied vol +10%
+q_always,"ATM quarterly, catch up at the next trade",6,0.388,0.0417,-217005.0,38.05,9729.6621,597528.0,Implied vol +10%
+q_after_up,"ATM quarterly, catch up after an up quarter",6,0.4254,0.1126,-63456.0,12.47,7747.549,187690.0,Implied vol +10%
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",6,0.3287,0.1692,-40364.0,9.65,6961.4295,136824.0,Implied vol +10%
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",6,0.3826,0.2288,-19970.0,3.73,4785.4458,51722.0,Implied vol +10%
+m_fixed,"ATM monthly, fixed size",2,0.3956,0.3026,-25308.0,1.0,8217.2521,35308.0,Implied vol +10%
+m_always,"ATM monthly, catch up at the next trade",2,0.1721,0.0254,-630628.0,170.67,16791.4176,2337322.0,Implied vol +10%
+m_after_up,"ATM monthly, catch up after an up month",2,0.3775,0.292,-39524.0,11.12,11862.9721,146572.0,Implied vol +10%
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",6,0.264,0.0631,-97604.0,18.81,6553.7056,285297.0,Implied vol +10%
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",6,0.3328,0.1761,-18196.0,1.0,4105.1508,28196.0,Implied vol +10%
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",6,0.2273,0.1068,-50181.0,10.17,5667.8434,151877.0,Implied vol +10%
+m_skip,"ATM monthly, sell only after an up month, catch up then",2,0.1907,0.1668,-52119.0,21.31,9388.204,265173.0,Implied vol +10%
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",6,0.2537,0.1294,-46089.0,6.42,6235.527,103908.0,Implied vol +10%
+q_fixed,"ATM quarterly, fixed size",6,0.2719,0.1395,-28603.0,1.0,4311.1777,38603.0,Double trading costs
+q_always,"ATM quarterly, catch up at the next trade",6,0.2112,0.0099,-790969.0,146.56,8407.0584,2256520.0,Double trading costs
+q_after_up,"ATM quarterly, catch up after an up quarter",6,0.2179,0.0212,-289368.0,58.54,6535.2212,874753.0,Double trading costs
+q25_after_up,"2.5% OTM quarterly, catch up after an up quarter",6,0.2019,0.0744,-74934.0,18.91,5696.1502,264071.0,Double trading costs
+q5e_after_up,"5% OTM quarterly, hedge from entry, catch up after an up quarter",6,0.2036,0.0404,-80908.0,29.13,3610.8998,372210.0,Double trading costs
+m_fixed,"ATM monthly, fixed size",2,0.2159,0.1537,-30079.0,1.0,5100.1809,40079.0,Double trading costs
+m_always,"ATM monthly, catch up at the next trade",2,0.119,0.01,-1378811.0,409.04,14533.481,5469217.0,Double trading costs
+m_after_up,"ATM monthly, catch up after an up month",2,0.2221,0.2073,-46342.0,16.1,9940.4437,192447.0,Double trading costs
+q_skip,"ATM quarterly, sell only after an up quarter, catch up then",6,0.1685,0.0209,-259684.0,52.61,5717.4221,785772.0,Double trading costs
+q_skip_fixed,"ATM quarterly, sell only after an up quarter, fixed size",6,0.2145,0.0939,-22425.0,1.0,2899.9127,32425.0,Double trading costs
+q25_skip,"2.5% OTM quarterly, sell only after an up quarter, catch up then",6,0.1314,0.0545,-81836.0,17.39,4671.5632,255744.0,Double trading costs
+m_skip,"ATM monthly, sell only after an up month, catch up then",2,0.1182,0.0924,-81535.0,35.21,8051.0605,433673.0,Double trading costs
+q_skip_cap,"ATM quarterly, sell only after an up quarter, catch up then, delta cap",6,0.1677,0.044,-111875.0,13.17,5042.8667,243619.0,Double trading costs

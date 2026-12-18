@@ -138,7 +138,8 @@ def build_cycles(df: pd.DataFrame, vol: pd.DataFrame, months=(3, 6, 9, 12), star
         tau = tau_days / 365.0
         S = df.ndx.iloc[sl].to_numpy()
         r = df.rf.iloc[sl].to_numpy()
-        F = S * np.exp((r - mp.div_yield) * tau)
+        q = df.q.iloc[sl].to_numpy() if "q" in df.columns else mp.div_yield  # SPX: trailing dividend yield
+        F = S * np.exp((r - q) * tau)
         atm = atm_vol_for_tau(vol.atm1m.iloc[sl].to_numpy(), vol.atm3m.iloc[sl].to_numpy(), tau_days)
         if np.isnan(atm).any() or np.isnan(S).any() or np.isnan(r).any():
             if cycles:

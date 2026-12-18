@@ -17,7 +17,7 @@ import pandas as pd
 
 from nqput import analysis as A
 from nqput import combo
-from nqput import catchup, ideas, mix
+from nqput import catchup, ideas, mix, spx
 from nqput.backtest import MarketParams
 from nqput.data import download_all, load_market_data
 from nqput.volmodel import VolParams
@@ -158,6 +158,8 @@ def main() -> None:
     h5["catchup"] = cu
     # recovery times of the versions, and running several together
     h5["mix"] = mix.run(df, vp, mp, RES)
+    # the same strategy on the S&P 500 (ES options), and a maximum size for the catch-up trade
+    h5["spx"] = spx.run(df, vp, mp, h5["mix"], RES)
     camp["h5"] = h5
 
     if (PYRAMID / "equity_daily.csv").exists():

@@ -39,6 +39,7 @@ class VolParams:
     # ATM(30d) = atm_a + atm_b * VXN (vol points); refit from VOLQ when available
     atm_a: float = -2.30
     atm_b: float = 0.982
+    vol_index: str = "vxn"         # vxn: NDX (VXN, back-filled from VIX) | vix: S&P 500 (VIX, VXO before 1990)
 
 
 def _ols(y: pd.Series, X: pd.DataFrame) -> tuple[np.ndarray, float, float]:
@@ -66,6 +67,14 @@ def build_vol_inputs(df: pd.DataFrame, params: VolParams | None = None,
     vix[fill] = np.exp(b[0] + b[1] * np.log(df.vxo[fill]))
     out["vix_full"] = vix
 
+    if params.vol_index == "vix":
+        # S&P 500: VIX is its own 30-day index; ATM = atm_a + atm_b * VIX with the VOLQ fit (no SPX ATM index)
+        out["vxn_full"] = vix
+        out["vxn_src"] = np.where(df.vix.notna(), "VIX actual", "VIX from VXO")
+        return _finish(df, out, vix, params, diag, refit_atm=False)
+    elif params.vol_index != "vxn":
+        raise ValueError(params.vol_index)
+
     # --- 2) VXN back-fill from VIX and relative NDX/SPX realized vol ----------
     rvr21 = np.log(realized_vol(df.ndx, 21) / realized_vol(df.spx, 21))
     rvr63 = np.log(realized_vol(df.ndx, 63) / realized_vol(df.spx, 63))
@@ -77,7 +86,11 @@ def build_vol_inputs(df: pd.DataFrame, params: VolParams | None = None,
     vxn_hat = np.exp(b[0] + b[1] * X.lvix + b[2] * X.rvr21 + b[3] * X.rvr63)
     out["vxn_full"] = df.vxn.combine_first(vxn_hat.where(df.index < df.vxn.first_valid_index()))
     out["vxn_src"] = np.where(df.vxn.notna(), "VXN actual", "VXN proxy")
+    return _finish(df, out, vix, params, diag, refit_atm)
 
+
+def _finish(df: pd.DataFrame, out: pd.DataFrame, vix: pd.Series, params: VolParams, diag: dict,
+            refit_atm: bool) -> tuple[pd.DataFrame, dict]:
     # --- 3) Term-structure ratio VIX3M / VIX ---------------------------------
     vix_ma = vix.rolling(252, min_periods=20).mean()
     T = pd.DataFrame({"lvix": np.log(vix), "trend": np.log(vix / vix_ma)})

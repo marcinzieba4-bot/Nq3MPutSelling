@@ -16,6 +16,7 @@
 9. **Combined with the NQ pyramid strategy in one account (section 10).** Per $100k pyramid unit plus 1-2 put units (-5% hedge, recovery rule): Calmar 0.43 alone, 0.47-0.50 combined, with $85,366-$95,197 a year instead of $75,535. The pyramid holds little NQ when the market is down, so one account needs 19-24% less capital than two. Profit per dollar of peak capital does not improve (36% alone, 35% and 32% combined), and in choppy corrections (2010, 2015-16, 2025) both lose together. The longest stretch below an old P&L high shrinks from 3.6 to 2.5 years (pyramid + 2 put units).
 10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up trade only after NQ has risen for a quarter. With the -5% hedge, over 48 start-year and calendar tests: median Calmar 0.26 against 0.20 at fixed size and 0.19 catching up at once; worst day -$48,189 instead of -$131,230, at most 11x size. It is still a martingale: with implied vol 10% below the model it needed up to 45x. Selling only after an up quarter (and catching up then) was worse: worst day -$259,738, up to 36x.
 11. **Recovery times and mixing versions (section 9.7).** Since 1990 the longest stretch below an old P&L high was 9.6 years at fixed size, 3.4 for version 1 (catch up after an up quarter) and 1.3 for the monthly versions. Two rules on the same puts move together (monthly P&L correlation 0.84); different roll dates diversify (0.36-0.46). Best mix: half version 1 spread over the three quarterly calendars, half monthly version 2: Calmar 0.28 from 1990 and 0.41 from 2008, longest stretch below the high 1.7 years.
+12. **S&P 500 instead of Nasdaq-100, and a size cap (section 9.8).** At fixed size the SPX put earns about the same per $100k from a smaller premium, because the S&P moves less: median Calmar 0.28 against 0.20. Catching up quarterly is riskier on SPX (worst day -$211,738, up to 43x; -$640,032 with implied vol 10% lower). The best SPX version is monthly version 1 (median Calmar 0.25, worst 0.21, worst day -$44,547). A 3x size cap on quarterly version 1 keeps its median Calmar on both indexes and cuts the worst day with implied vol 10% lower from -$282,810 to -$106,229 (NDX) and from -$640,032 to -$64,892 (SPX).
 
 ## 1. What was tested
 
@@ -757,6 +758,102 @@ Each version is one book of $100k base notional with its own loss ledger (its ca
 * **Spreading version 1 over the three calendars** gives up the lucky Mar/Jun/Sep/Dec result from 1990 (Calmar 0.22 against 0.27) but is better than the average calendar (0.19), and from 2008 it beats every single calendar (0.49 against 0.39). Its worst drawdown is 80% / 53% of the parts'.
 * **Best mix tested: half version 1 spread over the three quarterly calendars, half monthly version 2.** Calmar 0.28 from 1990 and 0.41 from 2008, at or above its best part in both; worst drawdown 65% / 67% of its parts'; longest stretch below the old high 1.7 years from 1990 (version 1 alone 3.4).
 * Files: [`results/mix_recovery.csv`](../results/mix_recovery.csv), [`results/mix_combinations.csv`](../results/mix_combinations.csv), [`results/mix_correlation.csv`](../results/mix_correlation.csv), [`results/mix_weekly_pnl.csv`](../results/mix_weekly_pnl.csv).
+
+### 9.8 The same strategy on the S&P 500 (ES options), and a maximum size
+
+Same engine, rules, hedge and $100k base notional; only the inputs change. Underlying = S&P 500 (the ES future is SPX x exp((r - q) T), q = trailing 12-month dividend yield from the S&P 500 total-return index); implied vol from VIX (VXO before 1990) instead of VXN, with the same ATM-vs-index fit (ATM about 0.89 x VIX) and skew; commission $2.50 per ES option, slippage 0.5 vol pt and 1 bp per futures side as for NQ. There is no free SPX ATM vol index to refit the ATM level on, so read the *implied vol -10%* columns as part of the result.
+
+**One period at fixed size** (average over every roll from 1990):
+
+| Fixed size, ATM put, -5% hedge, from 1990 | NDX quarterly | SPX quarterly | NDX monthly | SPX monthly |
+|---|---|---|---|---|
+| Implied vol at entry | 24.7% | 18.3% | 22.7% | 16.7% |
+| Premium, % of notional | 4.77% | 3.51% | 2.53% | 1.85% |
+| P&L per period after hedge and costs | 1.00% | 1.02% | 0.23% | 0.45% |
+| P&L per year per $100k | $4,006 | $4,084 | $2,777 | $5,428 |
+| Ends in the money | 30% | 28% | 36% | 37% |
+| -5% hedge switched on | 45% | 34% | 28% | 16% |
+| Worst period | -8.2% | -7.2% | -8.3% | -9.2% |
+| Index move per period, std dev | 12.9% | 8.3% | 6.9% | 4.8% |
+| P&L per unit of index move | 0.08 | 0.12 | 0.03 | 0.09 |
+
+**The versions on both indexes**: 48 quarterly tests (three roll calendars x every second start year 1990-2020) and 16 monthly tests; the implied vol -10% columns use starts 2008 and 1990 on every calendar:
+
+| Version (ATM put, -5% hedge unless noted) | Calmar median, NDX / SPX | Calmar worst, NDX / SPX | Worst day, NDX / SPX | Max size, NDX / SPX | Implied vol -10%: worst day, NDX / SPX | ... max size |
+|---|---|---|---|---|---|---|
+| quarterly, fixed size | 0.20 / 0.28 | 0.09 / 0.13 | -$29,770 / -$27,168 | 1x / 1x | -$45,253 / -$31,792 | 1x / 1x |
+| quarterly, catch up at the next trade | 0.19 / 0.27 | 0.06 / 0.01 | -$131,230 / -$587,273 | 18x / 109x | -$472,510 / -$1,715,449 | 67x / 341x |
+| quarterly, catch up after an up quarter | 0.26 / 0.29 | 0.12 / 0.03 | -$48,189 / -$211,738 | 11x / 43x | -$282,810 / -$640,032 | 45x / 139x |
+| quarterly, sell only after an up quarter, catch up then | 0.22 / 0.26 | 0.02 / 0.03 | -$259,738 / -$205,827 | 36x / 42x | -$746,204 / -$462,629 | 116x / 101x |
+| quarterly, sell only after an up quarter, catch up then, delta cap | 0.18 / 0.24 | 0.10 / 0.06 | -$49,735 / -$92,317 | 6x / 11x | -$60,882 / -$196,137 | 7x / 23x |
+| monthly, fixed size | 0.13 / 0.28 | 0.03 / 0.15 | -$64,508 / -$29,122 | 1x / 1x | -$97,826 / -$38,652 | 1x / 1x |
+| monthly, catch up after an up month | 0.31 / 0.25 | 0.14 / 0.21 | -$80,169 / -$44,547 | 16x / 14x | -$98,742 / -$60,256 | 27x / 19x |
+| monthly, sell only after an up month, catch up then | 0.23 / 0.11 | 0.18 / 0.11 | -$56,906 / -$71,260 | 23x / 31x | -$77,984 / -$100,211 | 34x / 46x |
+
+**Recovery times on SPX** (same books as section 9.7):
+
+| SPX version (one book, $100k base) | Calmar 1990+ / 2008+ | Worst drawdown 1990+ / 2008+ | Longest below old high, 1990+ | Longest, 2008+ | Drawdowns > $10k: median length |
+|---|---|---|---|---|---|
+| Fixed size, quarterly | 0.19 / 0.38 | $21,766 / $14,897 | 2.5 yrs (Jul 2007 to Jan 2010) | 2.0 yrs | 26 months |
+| Version 1: quarterly, catch up after an up quarter | 0.03 / 0.53 | $212,605 / $14,897 | 3.6 yrs (Feb 2000 to Sep 2003) | 1.2 yrs | 9 months |
+| Version 1 on Jan/Apr/Jul/Oct | 0.30 / 0.35 | $21,929 / $19,571 | 1.5 yrs (Aug 2000 to Mar 2002) | 1.0 yrs | 11 months |
+| Version 1 on Feb/May/Aug/Nov | 0.10 / 0.22 | $69,706 / $33,868 | 2.9 yrs (Aug 2000 to Aug 2003) | 1.5 yrs | 15 months |
+| Version 2: quarterly, sell only after an up quarter | 0.03 / 0.52 | $207,680 / $13,879 | 3.6 yrs (Feb 2000 to Sep 2003) | 1.3 yrs | 13 months |
+| Version 2 with the delta cap | 0.06 / 0.30 | $93,950 / $21,834 | 3.6 yrs (Jan 2000 to Aug 2003) | 1.2 yrs | 9 months |
+| Monthly version 1: catch up after an up month | 0.23 / 0.29 | $44,818 / $38,959 | 1.0 yrs (May 2008 to May 2009) | 1.0 yrs | 4 months |
+| Monthly version 2: sell only after an up month | 0.11 / 0.17 | $72,695 / $54,373 | 1.0 yrs (May 2008 to May 2009) | 1.0 yrs | 5 months |
+
+**Running SPX versions together** (from 1990 / from 2008):
+
+| SPX mix (total base $100k) | Calmar 1990+ (best part) | Calmar 2008+ (best part) | Worst drawdown vs its parts | Longest below old high |
+|---|---|---|---|---|
+| Version 1 on all three quarterly calendars (1/3 each) | 0.08 (0.30) | 0.57 (0.53) | 77% / 57% | 3.6 / 1.1 yrs |
+| Version 1 + monthly version 1 (1/2 each) | 0.09 (0.23) | 0.41 (0.53) | 75% / 87% | 3.6 / 1.0 yrs |
+| Version 1 + monthly version 2 (1/2 each) | 0.08 (0.11) | 0.27 (0.53) | 68% / 92% | 3.6 / 1.0 yrs |
+| Version 1 + version 2 with delta cap (1/2 each) | 0.05 (0.06) | 0.52 (0.53) | 81% / 75% | 3.7 / 1.2 yrs |
+| Monthly version 1 + monthly version 2 (1/2 each) | 0.23 (0.23) | 0.27 (0.29) | 70% / 81% | 1.0 / 1.0 yrs |
+| Version 1 ladder (1/6 each calendar) + monthly version 2 (1/2) | 0.18 (0.30) | 0.28 (0.53) | 47% / 77% | 1.9 / 1.1 yrs |
+| Fixed size quarterly + monthly version 1 (1/2 each) | 0.26 (0.23) | 0.36 (0.38) | 83% / 87% | 1.9 / 1.0 yrs |
+| Version 1 ladder (1/6 each calendar) + monthly version 1 (1/2) | 0.21 (0.30) | 0.36 (0.53) | 54% / 83% | 1.9 / 1.1 yrs |
+
+**NDX and SPX books side by side** (from 1990 / from 2008):
+
+| NDX book + SPX book (1/2 each, total base $100k) | Monthly P&L correlation of the two halves | Calmar 1990+ (NDX half, SPX half) | Calmar 2008+ (NDX half, SPX half) | Worst drawdown vs its parts | Longest below old high |
+|---|---|---|---|---|---|
+| NDX fixed size + SPX fixed size | 0.75 / 0.89 | 0.22 (0.16, 0.19) | 0.39 (0.40, 0.38) | 76% / 100% | 4.4 / 1.9 yrs |
+| NDX version 1 + SPX version 1 | 0.40 / 0.86 | 0.06 (0.27, 0.03) | 0.56 (0.39, 0.53) | 96% / 81% | 3.6 / 1.3 yrs |
+| NDX monthly version 1 + SPX monthly version 1 | 0.56 / 0.66 | 0.23 (0.14, 0.23) | 0.46 (0.45, 0.29) | 75% / 77% | 1.2 / 0.9 yrs |
+| NDX version 1 + SPX monthly version 1 | 0.33 / 0.49 | 0.32 (0.27, 0.23) | 0.42 (0.39, 0.29) | 76% / 77% | 1.6 / 1.2 yrs |
+| NDX best mix (version 1 ladder + monthly version 2) + SPX monthly version 1 | 0.51 / 0.60 | 0.37 (0.28, 0.23) | 0.47 (0.41, 0.29) | 68% / 70% | 1.6 / 0.9 yrs |
+
+**A maximum size for the catch-up trade** (capital needed = worst cumulated loss + 10% margin on the largest position; same tests as above):
+
+| Version | Max size | NDX: Calmar median (worst) | NDX: worst day | NDX: capital needed | NDX: worst day, implied vol -10% | SPX: Calmar median (worst) | SPX: worst day | SPX: capital needed | SPX: worst day, implied vol -10% |
+|---|---|---|---|---|---|---|---|---|---|
+| Version 1, quarterly | 1x (= fixed size) | 0.20 (0.09) | -$29,770 | $39,770 | -$45,253 | 0.28 (0.13) | -$27,168 | $37,168 | -$31,792 |
+| Version 1, quarterly | 3x | 0.26 (0.09) | -$47,600 | $75,527 | -$106,229 | 0.29 (0.11) | -$50,249 | $80,249 | -$64,892 |
+| Version 1, quarterly | 5x | 0.26 (0.07) | -$68,718 | $117,489 | -$152,140 | 0.29 (0.08) | -$76,814 | $126,814 | -$98,936 |
+| Version 1, quarterly | 8x | 0.26 (0.12) | -$48,189 | $118,791 | -$199,951 | 0.29 (0.05) | -$108,980 | $188,980 | -$145,337 |
+| Version 1, quarterly | none | 0.26 (0.12) | -$48,189 | $142,997 | -$282,810 | 0.29 (0.03) | -$211,738 | $642,258 | -$640,032 |
+| Monthly version 1 | 1x (= fixed size) | 0.13 (0.03) | -$64,508 | $74,508 | -$97,826 | 0.28 (0.15) | -$29,122 | $39,122 | -$38,652 |
+| Monthly version 1 | 3x | 0.21 (0.07) | -$80,053 | $105,071 | -$144,733 | 0.28 (0.19) | -$38,806 | $68,806 | -$84,771 |
+| Monthly version 1 | 5x | 0.23 (0.07) | -$104,730 | $151,915 | -$173,011 | 0.28 (0.18) | -$48,327 | $98,327 | -$136,440 |
+| Monthly version 1 | 8x | 0.29 (0.13) | -$77,817 | $157,817 | -$250,868 | 0.25 (0.20) | -$44,758 | $124,758 | -$75,118 |
+| Monthly version 1 | none | 0.31 (0.14) | -$80,169 | $195,794 | -$98,742 | 0.25 (0.21) | -$44,547 | $182,046 | -$60,256 |
+| Monthly version 2 | 1x (= fixed size) | 0.17 (0.10) | -$25,840 | $35,840 | -$38,936 | 0.10 (0.05) | -$26,601 | $36,601 | -$36,958 |
+| Monthly version 2 | 3x | 0.20 (0.10) | -$68,864 | $98,864 | -$100,725 | 0.09 (0.08) | -$56,805 | $86,805 | -$95,045 |
+| Monthly version 2 | 5x | 0.19 (0.08) | -$103,919 | $153,919 | -$127,411 | 0.08 (0.07) | -$84,941 | $134,941 | -$135,117 |
+| Monthly version 2 | 8x | 0.21 (0.09) | -$102,007 | $182,007 | -$170,046 | 0.06 (0.05) | -$123,289 | $203,289 | -$209,739 |
+| Monthly version 2 | none | 0.23 (0.18) | -$56,906 | $265,386 | -$77,984 | 0.11 (0.11) | -$71,260 | $380,235 | -$100,211 |
+
+* **Per $100k the SPX put earns about the same as the NDX put, with less risk.** Its premium is smaller (3.5% against 4.8% a quarter), but the S&P moves less (std dev of the quarterly move 8.3% against 12.9%) and the -5% hedge switches on in 34% of quarters against 45%: $4,084 a year at fixed size against $4,006, 1.6x as much per unit of index move. Monthly the gap is larger: $5,428 a year on SPX against $2,777.
+* **Fixed size is better on SPX:** median Calmar 0.28 against 0.20 quarterly, 0.28 against 0.13 monthly.
+* **Catching up quarterly is more dangerous on SPX.** The smaller premium needs a larger size to win back the same loss. Version 1 has the same median Calmar as fixed size (0.29; it beat fixed size in 25 of 48 tests), but on Mar/Jun/Sep/Dec from 1990 a chain of up quarters followed by new losses in 2000-03 pushed it to 43x in Jun 2003: the hedge lost $133,483 and $163,927 in the quarters from Dec 2002 and Mar 2003 when the S&P fell through the trigger and came back, and the worst day was -$211,738 ([`results/spx_v1_2000_03.csv`](../results/spx_v1_2000_03.csv)).
+* **The best SPX version is monthly version 1** (sell every month, catch up after an up month): median Calmar 0.25, worst 0.21 (the best worst case of every version on either index), worst day -$44,547, at most 14x; better than fixed size in 12 of 16 tests; longest stretch below the high 1.0 years. Monthly version 2 (sell only after an up month) does badly on SPX (median 0.11).
+* **Same rule on both indexes diversifies little since 2008**: monthly P&L correlation 0.89 at fixed size, 0.86 for version 1 (0.75 and 0.40 from 1990). **Best combination tested:** the NDX best mix from section 9.7 plus SPX monthly version 1, half each: Calmar 0.37 from 1990 and 0.47 from 2008, longest stretch below the high 1.6 years.
+* **A 3x cap on quarterly version 1 keeps the median result and removes most of the stress tail.** Median Calmar 0.26 (uncapped 0.26) on NDX and 0.29 (0.29) on SPX; worst test 0.09 (0.12) on NDX and 0.11 (0.03) on SPX; capital needed $75,527 instead of $142,997 (NDX) and $80,249 instead of $642,258 (SPX); with implied vol 10% lower the worst day is -$106,229 instead of -$282,810 (NDX) and -$64,892 instead of -$640,032 (SPX).
+* **On the monthly versions a cap is mixed.** A capped catch-up takes several months, so a loss can still be open when the next one comes. NDX monthly version 1: median Calmar 0.21 with a 3x cap against 0.31 uncapped, with no smaller worst day (-$80,053 against -$80,169). SPX monthly version 1: a 3x cap keeps its Calmar (0.28 against 0.25) and needs $68,806 instead of $182,046, but with implied vol 10% lower its worst day is -$84,771 against -$60,256 uncapped (2 tests only).
+* Files: [`results/spx_vs_ndx_periods.csv`](../results/spx_vs_ndx_periods.csv), [`results/spx_robustness.csv`](../results/spx_robustness.csv), [`results/spx_start_years.csv`](../results/spx_start_years.csv), [`results/spx_recovery.csv`](../results/spx_recovery.csv), [`results/spx_combinations.csv`](../results/spx_combinations.csv), [`results/spx_correlation.csv`](../results/spx_correlation.csv), [`results/ndx_spx_together.csv`](../results/ndx_spx_together.csv), [`results/size_caps.csv`](../results/size_caps.csv), [`results/size_caps_by_test.csv`](../results/size_caps_by_test.csv).
 
 ## 10. Combined with the NQ pyramid strategy (one account)
 

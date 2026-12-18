@@ -106,3 +106,22 @@ if __name__ == "__main__":
         if name.startswith("test_"):
             fn()
             print("ok", name)
+
+
+def test_spx_inputs_use_vix_and_dividend_yield():
+    """SPX study: the underlying becomes SPX, ATM vol comes from VIX, and q from total return minus price return."""
+    from nqput.data import spx_frame
+    from nqput.volmodel import build_vol_inputs
+    dates = pd.bdate_range("1995-01-02", periods=600)
+    n = len(dates)
+    spx = 500.0 * np.exp(np.linspace(0, 0.2, n))
+    vix = 20.0 + 3.0 * np.sin(np.arange(n) / 20.0)
+    vix3m = vix * (1.1 + 0.02 * np.cos(np.arange(n) / 15.0))
+    df = pd.DataFrame({"ndx": 1000.0, "spx": spx, "spxtr": spx * np.exp(0.02 * np.arange(n) / 252), "vxn": 30.0,
+                       "vix": vix, "vxo": vix * 1.05, "vix3m": vix3m, "rf": 0.03, "volq": np.nan}, index=dates)
+    s = spx_frame(df)
+    assert np.allclose(s.ndx, spx) and abs(s.q.iloc[-1] - 0.02) < 1e-9 and s.q.iloc[0] == 0.035
+    vp = VolParams(vol_index="vix")
+    vol, _ = build_vol_inputs(s, vp)
+    assert abs(vol.atm1m.iloc[-1] - (vp.atm_a + vp.atm_b * vix[-1]) / 100) < 1e-12
+    assert abs(vol.atm3m.iloc[-1] / vol.atm1m.iloc[-1] - vix3m[-1] / vix[-1]) < 1e-12

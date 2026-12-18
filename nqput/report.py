@@ -701,6 +701,8 @@ def _h5_section(h5: dict) -> list[str]:
         L.extend(_catchup_section(h5["catchup"]))
     if "mix" in h5:
         L.extend(_mix_section(h5["mix"]))
+    if "spx" in h5 and "catchup" in h5:
+        L.extend(_spx_section(h5["spx"], h5["catchup"]))
     return L
 
 
@@ -1520,6 +1522,9 @@ def _markdown(df, ctx, runs, grid, grid01, pt, sy, sens, lad, cal, pao, snap, ca
     if "mix" in camp.get("h5", {}):
         L[-1] = L[-1].rstrip("\n")
         w(_mix_tldr(camp["h5"]["mix"]) + "\n")
+    if "spx" in camp.get("h5", {}) and "catchup" in camp["h5"]:
+        L[-1] = L[-1].rstrip("\n")
+        w(_spx_tldr(camp["h5"]["spx"], camp["h5"]["catchup"]) + "\n")
     w("## 1. What was tested\n")
     w("* **Trade.** At the close of each quarterly NQ expiry (3rd Friday of Mar/Jun/Sep/Dec), sell the put that expires "
       "at the next quarterly expiry (~13 weeks) with the **strike at the futures price (ATM-forward)**. Hold it to expiry. "
@@ -1705,3 +1710,197 @@ def _markdown(df, ctx, runs, grid, grid01, pt, sy, sens, lad, cal, pao, snap, ca
     w("Outputs: `results/*.csv` (grid of 200+ strategy variants, premium history, sensitivities), "
       "`reports/figures/*.png`, and this report.\n")
     return "\n".join(L)
+
+
+# ----------------------------------------------------------------------------- 9.8 S&P 500 and size caps
+_SPX_CANDS = ["q_fixed", "q_always", "q_after_up", "q_skip", "q_skip_cap", "m_fixed", "m_after_up", "m_skip"]
+
+
+def _spx_tldr(sx: dict, cu: dict) -> str:
+    n = cu["robust"]["by_start_year"].set_index("id")
+    s = sx["robust"]["by_start_year"].set_index("id")
+    ss = sx["robust"]["sensitivity"]
+    s_lo = ss[ss.scenario == "Implied vol -10%"].set_index("id")
+    cp = sx["caps"]
+    b = cp[cp.scenario == "Base case"].set_index(["index", "id", "cap"])
+    lo = cp[cp.scenario == "Implied vol -10%"].set_index(["index", "id", "cap"])
+    inf = float("inf")
+    return (f"12. **S&P 500 instead of Nasdaq-100, and a size cap (section 9.8).** At fixed size the SPX put earns about "
+            f"the same per $100k from a smaller premium, because the S&P moves less: median Calmar "
+            f"{s.loc['q_fixed', 'calmar_median']:.2f} against {n.loc['q_fixed', 'calmar_median']:.2f}. Catching up "
+            f"quarterly is riskier on SPX (worst day {_usd(s.loc['q_after_up', 'worst_day'])}, up to "
+            f"{s.loc['q_after_up', 'max_size_x']:.0f}x; {_usd(s_lo.loc['q_after_up', 'worst_day'])} with implied vol "
+            f"10% lower). The best SPX version is monthly version 1 (median Calmar "
+            f"{s.loc['m_after_up', 'calmar_median']:.2f}, worst {s.loc['m_after_up', 'calmar_worst']:.2f}, worst day "
+            f"{_usd(s.loc['m_after_up', 'worst_day'])}). A 3x size cap on quarterly version 1 keeps its median Calmar "
+            f"on both indexes and cuts the worst day with implied vol 10% lower from "
+            f"{_usd(lo.loc[('NDX', 'q_after_up', inf), 'worst_day'])} to {_usd(lo.loc[('NDX', 'q_after_up', 3.0), 'worst_day'])} "
+            f"(NDX) and from {_usd(lo.loc[('SPX', 'q_after_up', inf), 'worst_day'])} to "
+            f"{_usd(lo.loc[('SPX', 'q_after_up', 3.0), 'worst_day'])} (SPX).")
+
+
+def _spx_section(sx: dict, cu: dict) -> list[str]:
+    """sx from nqput.spx.run; cu = the NDX catch-up results (section 9.6) for the side-by-side tables."""
+    L: list[str] = []
+    w = L.append
+    f2 = lambda v: f"{v:.2f}"
+    pc = lambda v, d=1: f"{100 * v:.{d}f}%"
+    inf = float("inf")
+    w("### 9.8 The same strategy on the S&P 500 (ES options), and a maximum size\n")
+    w("Same engine, rules, hedge and $100k base notional; only the inputs change. Underlying = S&P 500 (the ES future "
+      "is SPX x exp((r - q) T), q = trailing 12-month dividend yield from the S&P 500 total-return index); implied vol "
+      "from VIX (VXO before 1990) instead of VXN, with the same ATM-vs-index fit (ATM about 0.89 x VIX) and skew; "
+      "commission $2.50 per ES option, slippage 0.5 vol pt and 1 bp per futures side as for NQ. There is no free SPX "
+      "ATM vol index to refit the ATM level on, so read the *implied vol -10%* columns as part of the result.\n")
+
+    p = sx["periods"].set_index(["index", "cadence"])
+    cols = [("NDX", "quarterly"), ("SPX", "quarterly"), ("NDX", "monthly"), ("SPX", "monthly")]
+    spec = [("Implied vol at entry", "iv_at_entry", pc), ("Premium, % of notional", "premium_pct", lambda v: pc(v, 2)),
+            ("P&L per period after hedge and costs", "pnl_per_period_pct", lambda v: pc(v, 2)),
+            ("P&L per year per $100k", "pnl_per_year_usd", _usd), ("Ends in the money", "share_itm", lambda v: pc(v, 0)),
+            ("-5% hedge switched on", "share_hedged", lambda v: pc(v, 0)),
+            ("Worst period", "worst_period_pct", pc), ("Index move per period, std dev", "move_sd_pct", pc),
+            ("P&L per unit of index move", "pnl_per_move_sd", f2)]
+    rows = [{"Fixed size, ATM put, -5% hedge, from 1990": lab,
+             **{f"{i} {c}": fn(p.loc[(i, c), k]) for i, c in cols}} for lab, k, fn in spec]
+    w("**One period at fixed size** (average over every roll from 1990):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    n = cu["robust"]["by_start_year"].set_index("id")
+    s = sx["robust"]["by_start_year"].set_index("id")
+    ns, ss = cu["robust"]["sensitivity"], sx["robust"]["sensitivity"]
+    n_lo = ns[ns.scenario == "Implied vol -10%"].set_index("id")
+    s_lo = ss[ss.scenario == "Implied vol -10%"].set_index("id")
+    rows = []
+    for cid in _SPX_CANDS:
+        rows.append({"Version (ATM put, -5% hedge unless noted)": n.loc[cid, "label"].replace("ATM ", ""),
+                     "Calmar median, NDX / SPX": f"{n.loc[cid, 'calmar_median']:.2f} / {s.loc[cid, 'calmar_median']:.2f}",
+                     "Calmar worst, NDX / SPX": f"{n.loc[cid, 'calmar_worst']:.2f} / {s.loc[cid, 'calmar_worst']:.2f}",
+                     "Worst day, NDX / SPX": f"{_usd(n.loc[cid, 'worst_day'])} / {_usd(s.loc[cid, 'worst_day'])}",
+                     "Max size, NDX / SPX": f"{n.loc[cid, 'max_size_x']:.0f}x / {s.loc[cid, 'max_size_x']:.0f}x",
+                     "Implied vol -10%: worst day, NDX / SPX": f"{_usd(n_lo.loc[cid, 'worst_day'])} / "
+                     f"{_usd(s_lo.loc[cid, 'worst_day'])}",
+                     "... max size": f"{n_lo.loc[cid, 'max_size_x']:.0f}x / {s_lo.loc[cid, 'max_size_x']:.0f}x"})
+    w(f"**The versions on both indexes**: {int(n.loc['q_fixed', 'tests'])} quarterly tests (three roll calendars x every "
+      f"second start year 1990-2020) and {int(n.loc['m_fixed', 'tests'])} monthly tests; the implied vol -10% columns "
+      "use starts 2008 and 1990 on every calendar:\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    ep = sx["episode"]
+    big = ep.loc[ep.size_x.idxmax()]
+    hl = ep.nsmallest(2, "hedge_pnl_usd").sort_values("entry")
+    rec = {y: sx["mix"][y]["recovery"].set_index("id") for y in ("1990", "2008")}
+    rows = []
+    for sid, r in rec["1990"].iterrows():
+        r8 = rec["2008"].loc[sid]
+        rows.append({"SPX version (one book, $100k base)": r.label, "Calmar 1990+ / 2008+": f"{r.calmar:.2f} / {r8.calmar:.2f}",
+                     "Worst drawdown 1990+ / 2008+": f"{_usd(r.max_drawdown)} / {_usd(r8.max_drawdown)}",
+                     "Longest below old high, 1990+": f"{r.longest_years:.1f} yrs ({r.longest_from:%b %Y} to "
+                     f"{r.longest_to:%b %Y})" if pd.notna(r.longest_to) else f"{r.longest_years:.1f} yrs (open)",
+                     "Longest, 2008+": f"{r8.longest_years:.1f} yrs",
+                     "Drawdowns > $10k: median length": f"{r.deep_median_months:.0f} months"})
+    w("**Recovery times on SPX** (same books as section 9.7):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    m, m8 = (sx["mix"][y]["mixes"].set_index("id") for y in ("1990", "2008"))
+    rows = [{"SPX mix (total base $100k)": r.label, "Calmar 1990+ (best part)": f"{r.calmar:.2f} ({r.best_component_calmar:.2f})",
+             "Calmar 2008+ (best part)": f"{m8.loc[mid, 'calmar']:.2f} ({m8.loc[mid, 'best_component_calmar']:.2f})",
+             "Worst drawdown vs its parts": f"{100 * r.dd_ratio:.0f}% / {100 * m8.loc[mid, 'dd_ratio']:.0f}%",
+             "Longest below old high": f"{r.longest_years:.1f} / {m8.loc[mid, 'longest_years']:.1f} yrs"}
+            for mid, r in m.iterrows()]
+    w("**Running SPX versions together** (from 1990 / from 2008):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    cr, cr8 = sx["cross"]["1990"], sx["cross"]["2008"]
+    x, x8 = cr["mixes"].set_index("id"), cr8["mixes"].set_index("id")
+    rows = [{"NDX book + SPX book (1/2 each, total base $100k)": r.label,
+             "Monthly P&L correlation of the two halves": f"{r.part_corr:.2f} / {x8.loc[mid, 'part_corr']:.2f}",
+             "Calmar 1990+ (NDX half, SPX half)": f"{r.calmar:.2f} ({r.ndx_part_calmar:.2f}, {r.spx_part_calmar:.2f})",
+             "Calmar 2008+ (NDX half, SPX half)": f"{x8.loc[mid, 'calmar']:.2f} ({x8.loc[mid, 'ndx_part_calmar']:.2f}, "
+             f"{x8.loc[mid, 'spx_part_calmar']:.2f})",
+             "Worst drawdown vs its parts": f"{100 * r.dd_ratio:.0f}% / {100 * x8.loc[mid, 'dd_ratio']:.0f}%",
+             "Longest below old high": f"{r.longest_years:.1f} / {x8.loc[mid, 'longest_years']:.1f} yrs"}
+            for mid, r in x.iterrows()]
+    w("**NDX and SPX books side by side** (from 1990 / from 2008):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    cp = sx["caps"]
+    b = cp[cp.scenario == "Base case"].set_index(["index", "id", "cap"])
+    lo = cp[cp.scenario == "Implied vol -10%"].set_index(["index", "id", "cap"])
+    rows = []
+    for cid, lab in [("q_after_up", "Version 1, quarterly"), ("m_after_up", "Monthly version 1"),
+                     ("m_skip", "Monthly version 2")]:
+        for cap in (1.0, 3.0, 5.0, 8.0, inf):
+            r = {"Version": lab, "Max size": "none" if cap == inf else ("1x (= fixed size)" if cap == 1 else f"{cap:.0f}x")}
+            for ix in ("NDX", "SPX"):
+                q, ql = b.loc[(ix, cid, cap)], lo.loc[(ix, cid, cap)]
+                r[f"{ix}: Calmar median (worst)"] = f"{q.calmar_median:.2f} ({q.calmar_worst:.2f})"
+                r[f"{ix}: worst day"] = _usd(q.worst_day)
+                r[f"{ix}: capital needed"] = _usd(q.capital_needed)
+                r[f"{ix}: worst day, implied vol -10%"] = _usd(ql.worst_day)
+            rows.append(r)
+    w("**A maximum size for the catch-up trade** (capital needed = worst cumulated loss + 10% margin on the largest "
+      "position; same tests as above):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+
+    nq, sq = p.loc[("NDX", "quarterly")], p.loc[("SPX", "quarterly")]
+    nm, sm = p.loc[("NDX", "monthly")], p.loc[("SPX", "monthly")]
+    wins = sx["robust"]["wins"]
+    w(f"* **Per $100k the SPX put earns about the same as the NDX put, with less risk.** Its premium is smaller "
+      f"({pc(sq.premium_pct, 1)} against {pc(nq.premium_pct, 1)} a quarter), but the S&P moves less (std dev of the "
+      f"quarterly move {pc(sq.move_sd_pct)} against {pc(nq.move_sd_pct)}) and the -5% hedge switches on in "
+      f"{pc(sq.share_hedged, 0)} of quarters against {pc(nq.share_hedged, 0)}: {_usd(sq.pnl_per_year_usd)} a year at fixed "
+      f"size against {_usd(nq.pnl_per_year_usd)}, {sq.pnl_per_move_sd / nq.pnl_per_move_sd:.1f}x as much per unit of index "
+      f"move. Monthly the gap is larger: {_usd(sm.pnl_per_year_usd)} a year on SPX against {_usd(nm.pnl_per_year_usd)}.")
+    w(f"* **Fixed size is better on SPX:** median Calmar {s.loc['q_fixed', 'calmar_median']:.2f} against "
+      f"{n.loc['q_fixed', 'calmar_median']:.2f} quarterly, {s.loc['m_fixed', 'calmar_median']:.2f} against "
+      f"{n.loc['m_fixed', 'calmar_median']:.2f} monthly.")
+    w(f"* **Catching up quarterly is more dangerous on SPX.** The smaller premium needs a larger size to win back the "
+      f"same loss. Version 1 has the same median Calmar as fixed size ({s.loc['q_after_up', 'calmar_median']:.2f}; it "
+      f"beat fixed size in {wins['q_after_up_vs_fixed']} of {wins['q_tests']} tests), but on Mar/Jun/Sep/Dec from 1990 a "
+      f"chain of up quarters followed by new losses in 2000-03 pushed it to {big.size_x:.0f}x in {big.entry:%b %Y}: the "
+      f"hedge lost {_usd(-hl.hedge_pnl_usd.iloc[0])} and {_usd(-hl.hedge_pnl_usd.iloc[1])} in the quarters from "
+      f"{hl.entry.iloc[0]:%b %Y} and {hl.entry.iloc[1]:%b %Y} when the S&P fell through the trigger and came back, and the "
+      f"worst day was {_usd(s.loc['q_after_up', 'worst_day'])} ([`results/spx_v1_2000_03.csv`](../results/spx_v1_2000_03.csv)).")
+    w(f"* **The best SPX version is monthly version 1** (sell every month, catch up after an up month): median Calmar "
+      f"{s.loc['m_after_up', 'calmar_median']:.2f}, worst {s.loc['m_after_up', 'calmar_worst']:.2f} (the best worst case "
+      f"of every version on either index), worst day {_usd(s.loc['m_after_up', 'worst_day'])}, at most "
+      f"{s.loc['m_after_up', 'max_size_x']:.0f}x; better than fixed size in {wins['m_after_up_vs_fixed']} of "
+      f"{wins['m_tests']} tests; longest stretch below the high {rec['1990'].loc['m1', 'longest_years']:.1f} years. "
+      f"Monthly version 2 (sell only after an up month) does badly on SPX (median {s.loc['m_skip', 'calmar_median']:.2f}).")
+    w(f"* **Same rule on both indexes diversifies little since 2008**: monthly P&L correlation "
+      f"{cr8['corr']['fixed']:.2f} at fixed size, {cr8['corr']['v1']:.2f} for version 1 ({cr['corr']['fixed']:.2f} and "
+      f"{cr['corr']['v1']:.2f} from 1990). **Best combination tested:** the NDX best mix from section 9.7 plus SPX monthly "
+      f"version 1, half each: Calmar {x.loc['ndx_best+spx_m1', 'calmar']:.2f} from 1990 and "
+      f"{x8.loc['ndx_best+spx_m1', 'calmar']:.2f} from 2008, longest stretch below the high "
+      f"{x.loc['ndx_best+spx_m1', 'longest_years']:.1f} years.")
+    nb, nl = b.loc[("NDX", "q_after_up", 3.0)], lo.loc[("NDX", "q_after_up", 3.0)]
+    sb, sl = b.loc[("SPX", "q_after_up", 3.0)], lo.loc[("SPX", "q_after_up", 3.0)]
+    nbi, nli = b.loc[("NDX", "q_after_up", inf)], lo.loc[("NDX", "q_after_up", inf)]
+    sbi, sli = b.loc[("SPX", "q_after_up", inf)], lo.loc[("SPX", "q_after_up", inf)]
+    w(f"* **A 3x cap on quarterly version 1 keeps the median result and removes most of the stress tail.** Median Calmar "
+      f"{nb.calmar_median:.2f} (uncapped {nbi.calmar_median:.2f}) on NDX and {sb.calmar_median:.2f} "
+      f"({sbi.calmar_median:.2f}) on SPX; worst test {nb.calmar_worst:.2f} ({nbi.calmar_worst:.2f}) on NDX and "
+      f"{sb.calmar_worst:.2f} ({sbi.calmar_worst:.2f}) on SPX; capital needed {_usd(nb.capital_needed)} instead of {_usd(nbi.capital_needed)} "
+      f"(NDX) and {_usd(sb.capital_needed)} instead of {_usd(sbi.capital_needed)} (SPX); with implied vol 10% lower the "
+      f"worst day is {_usd(nl.worst_day)} instead of {_usd(nli.worst_day)} (NDX) and {_usd(sl.worst_day)} instead of "
+      f"{_usd(sli.worst_day)} (SPX).")
+    mb3, mbi = b.loc[("NDX", "m_after_up", 3.0)], b.loc[("NDX", "m_after_up", inf)]
+    sb3, sbi2 = b.loc[("SPX", "m_after_up", 3.0)], b.loc[("SPX", "m_after_up", inf)]
+    sl3, sli2 = lo.loc[("SPX", "m_after_up", 3.0)], lo.loc[("SPX", "m_after_up", inf)]
+    w(f"* **On the monthly versions a cap is mixed.** A capped catch-up takes several months, so a loss can still be open "
+      f"when the next one comes. NDX monthly version 1: median Calmar {mb3.calmar_median:.2f} with a 3x cap against "
+      f"{mbi.calmar_median:.2f} uncapped, with no smaller worst day ({_usd(mb3.worst_day)} against {_usd(mbi.worst_day)}). "
+      f"SPX monthly version 1: a 3x cap keeps its Calmar ({sb3.calmar_median:.2f} against {sbi2.calmar_median:.2f}) and "
+      f"needs {_usd(sb3.capital_needed)} instead of {_usd(sbi2.capital_needed)}, but with implied vol 10% lower its worst "
+      f"day is {_usd(sl3.worst_day)} against {_usd(sli2.worst_day)} uncapped (2 tests only).")
+    w("* Files: [`results/spx_vs_ndx_periods.csv`](../results/spx_vs_ndx_periods.csv), "
+      "[`results/spx_robustness.csv`](../results/spx_robustness.csv), "
+      "[`results/spx_start_years.csv`](../results/spx_start_years.csv), "
+      "[`results/spx_recovery.csv`](../results/spx_recovery.csv), "
+      "[`results/spx_combinations.csv`](../results/spx_combinations.csv), "
+      "[`results/spx_correlation.csv`](../results/spx_correlation.csv), "
+      "[`results/ndx_spx_together.csv`](../results/ndx_spx_together.csv), "
+      "[`results/size_caps.csv`](../results/size_caps.csv), "
+      "[`results/size_caps_by_test.csv`](../results/size_caps_by_test.csv).\n")
+    return L

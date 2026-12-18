@@ -2,7 +2,8 @@
 
 Sources (all daily closes):
   * NASDAQ-100 index (NDX) ............ FRED `NASDAQ100` (primary), Yahoo `^NDX` (gap fill, pre-1986)
-  * S&P 500 (SPX) ...................... Yahoo `^GSPC` (only used for the pre-2001 VXN proxy)
+  * S&P 500 (SPX) ...................... Yahoo `^GSPC` (pre-2001 VXN proxy; underlying of the SPX study)
+  * S&P 500 total return ............... Yahoo `^SP500TR` (from 1988; dividend yield of the SPX study)
   * VXN (Cboe Nasdaq-100 vol index) .... FRED `VXNCLS`, Cboe, Yahoo `^VXN` (from 2001)
   * VIX / VXO .......................... FRED `VIXCLS` (from 1990), `VXOCLS` (1986-2021)
   * VIX3M (3-month VIX) ................ FRED `VXVCLS`, Yahoo `^VIX3M` (from 2006)
@@ -39,6 +40,7 @@ SOURCES: dict[str, tuple[str, str]] = {
     "tbill3m_fred": ("fred", "DTB3"),
     "ndx_yahoo": ("yahoo", "^NDX"),
     "spx_yahoo": ("yahoo", "^GSPC"),
+    "spxtr_yahoo": ("yahoo", "^SP500TR"),
     "vxn_yahoo": ("yahoo", "^VXN"),
     "vix3m_yahoo": ("yahoo", "^VIX3M"),
     "vxn_cboe": ("cboe", "VXN"),
@@ -127,7 +129,7 @@ def _stale_tail_cut(s: pd.Series, min_run: int = 10) -> pd.Series:
 def load_market_data(cache_dir: Path) -> pd.DataFrame:
     """Merge all sources onto the NDX trading calendar.
 
-    Columns: ndx, spx, vxn, vix, vxo, vix3m, rf (decimal), volq.
+    Columns: ndx, spx, spxtr, vxn, vix, vxo, vix3m, rf (decimal), volq.
     """
     ndx = _read(cache_dir, "ndx_fred").combine_first(_read(cache_dir, "ndx_yahoo"))
     if ndx.empty:
@@ -139,13 +141,13 @@ def load_market_data(cache_dir: Path) -> pd.DataFrame:
 
     df = pd.DataFrame(index=ndx.index)
     df["ndx"] = ndx
-    for col, s in [("spx", _read(cache_dir, "spx_yahoo")), ("vxn", vxn),
+    for col, s in [("spx", _read(cache_dir, "spx_yahoo")), ("spxtr", _read(cache_dir, "spxtr_yahoo")), ("vxn", vxn),
                    ("vix", _read(cache_dir, "vix_fred").combine_first(_read(cache_dir, "vix_cboe"))),
                    ("vxo", _read(cache_dir, "vxo_fred")),
                    ("vix3m", vix3m), ("rf", _read(cache_dir, "tbill3m_fred") / 100.0), ("volq", volq)]:
         df[col] = s.reindex(df.index)
     # forward-fill small holes (holiday mismatches) but never across long gaps
-    for col in ["spx", "vxn", "vix", "vxo", "vix3m", "rf"]:
+    for col in ["spx", "spxtr", "vxn", "vix", "vxo", "vix3m", "rf"]:
         first = df[col].first_valid_index()
         last = df[col].last_valid_index()
         if first is not None:
@@ -154,6 +156,24 @@ def load_market_data(cache_dir: Path) -> pd.DataFrame:
     df = df[df.index >= "1985-10-01"]
     df.index.name = "date"
     return df
+
+
+def spx_frame(df: pd.DataFrame, q_before: float = 0.035) -> pd.DataFrame:
+    """The same frame with the S&P 500 as the underlying, for the SPX / ES version of the study.
+
+    Column `ndx` (the underlying the engine trades) holds SPX; `q` is the S&P 500 dividend yield, the trailing
+    12 months of total return minus price return (`q_before` before the total-return index has a year of data).
+    Use with VolParams(vol_index="vix") so implied vol comes from VIX instead of VXN.
+    """
+    out = df.copy()
+    out["ndx"] = df["spx"]
+    if "spxtr" in df.columns and df.spxtr.notna().any():
+        tr = np.log(df.spxtr / df.spx).ffill()
+        q = tr.diff(252)                                     # dividends over the last 252 trading days
+        out["q"] = q.clip(lower=0.0).fillna(q_before)
+    else:
+        out["q"] = q_before
+    return out
 
 
 def realized_vol(px: pd.Series, window: int) -> pd.Series:

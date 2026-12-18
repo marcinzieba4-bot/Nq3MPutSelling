@@ -1,0 +1,61 @@
+index,scenario,id,label,cap,tests,calmar_median,calmar_worst,worst_day,max_size_x,pnl_per_year_median,capital_needed
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,48,0.2024,0.0925,-29770.0,1.0,4092.4295,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,48,0.2602,0.093,-47600.0,3.0,6342.012,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,48,0.2635,0.0727,-68718.0,5.0,6741.0634,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,48,0.2635,0.1173,-48189.0,8.0,6908.7424,118791.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,48,0.2635,0.1195,-48189.0,10.83,6956.1578,142997.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,16,0.1276,0.027,-64508.0,1.0,3650.5394,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,16,0.2113,0.07,-80053.0,3.0,7854.7604,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,16,0.2334,0.0678,-104730.0,5.0,9752.4352,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,16,0.2897,0.1313,-77817.0,8.0,10992.0798,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,16,0.3064,0.1354,-80169.0,16.28,11294.9916,195794.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,16,0.165,0.098,-25840.0,1.0,3371.4243,35840.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,16,0.2036,0.0979,-68864.0,3.0,7498.8876,98864.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,16,0.1866,0.0807,-103919.0,5.0,9434.3519,153919.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,16,0.2087,0.093,-102007.0,8.0,10316.0689,182007.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,16,0.2293,0.1763,-56906.0,23.06,10914.6613,265386.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,6,0.0709,0.0271,-45253.0,1.0,2186.4857,55253.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,6,0.0882,0.0183,-106229.0,3.0,4728.5519,136229.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,6,0.1216,0.0157,-152140.0,5.0,5652.4116,202140.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,6,0.1208,0.0135,-199951.0,8.0,6047.1964,279951.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,6,0.1219,0.0187,-282810.0,44.57,6150.458,728474.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,2,0.0323,-0.004,-97826.0,1.0,926.2418,107826.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,2,0.0776,0.0141,-144733.0,3.0,4125.3577,171556.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,2,0.0957,0.0232,-173011.0,5.0,6321.2001,222266.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,2,0.1131,0.0185,-250868.0,8.0,7023.837,330868.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,2,0.1899,0.0998,-98742.0,27.42,9923.8183,341480.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,2,0.079,0.027,-38936.0,1.0,1725.1709,48936.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,2,0.0974,0.0262,-100725.0,3.0,3999.2898,130725.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,2,0.1061,0.048,-127411.0,5.0,6836.4181,177411.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,2,0.1112,0.0448,-170046.0,8.0,8304.6988,250046.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,2,0.1519,0.1196,-77984.0,33.94,9689.7217,393061.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,48,0.2843,0.1267,-27168.0,1.0,4462.0244,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,48,0.2884,0.1108,-50249.0,3.0,6329.5452,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,48,0.2884,0.0753,-76814.0,5.0,6383.5314,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,48,0.2884,0.0542,-108980.0,8.0,6516.6408,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,48,0.2884,0.0295,-211738.0,43.05,6577.9748,642258.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,16,0.2825,0.1488,-29122.0,1.0,5763.4657,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,16,0.2752,0.1864,-38806.0,3.0,8448.02,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,16,0.281,0.1757,-48327.0,5.0,9590.89,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,16,0.2532,0.1998,-44758.0,8.0,9941.5259,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,16,0.2546,0.2135,-44547.0,14.33,10199.7564,182046.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,16,0.0996,0.0536,-26601.0,1.0,2526.9471,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,16,0.094,0.0763,-56805.0,3.0,5412.7201,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,16,0.0782,0.0689,-84941.0,5.0,6756.5675,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,16,0.0589,0.0536,-123289.0,8.0,7344.7171,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,16,0.1148,0.1069,-71260.0,30.9,8206.5175,380235.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,6,0.1729,0.0928,-31792.0,1.0,3265.3691,41792.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,6,0.1774,0.0634,-64892.0,3.0,5005.9807,94892.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,6,0.1639,0.0451,-98936.0,5.0,5538.8532,148936.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,6,0.1552,0.0313,-145337.0,8.0,5684.0098,225337.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,6,0.1515,0.0088,-640032.0,139.17,5961.0778,2031765.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,2,0.1258,0.0804,-38652.0,1.0,3494.0918,48652.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,2,0.1336,0.0521,-84771.0,3.0,5733.6368,114771.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,2,0.1141,0.0355,-136440.0,5.0,6664.0804,186440.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,2,0.1402,0.1078,-75118.0,8.0,8559.3752,155118.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,2,0.1504,0.1459,-60256.0,18.7,9067.0774,230030.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,2,0.0501,0.0402,-36958.0,1.0,1346.5606,46958.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,2,0.0584,0.0249,-95045.0,3.0,3126.236,125045.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,2,0.0735,0.0249,-135117.0,5.0,4658.1708,185117.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,2,0.0643,0.0173,-209739.0,8.0,5391.499,289739.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,2,0.0896,0.0697,-100211.0,46.49,7432.5996,565127.0

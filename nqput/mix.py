@@ -94,10 +94,10 @@ def recovery_table(books: dict, labels: dict | None = None) -> pd.DataFrame:
     return pd.DataFrame(rows)
 
 
-def mix_table(books: dict) -> pd.DataFrame:
+def mix_table(books: dict, mixes=None) -> pd.DataFrame:
     F = books["pnl"]
     rows = []
-    for mid, label, wts in MIXES:
+    for mid, label, wts in (mixes or MIXES):
         p = sum(w * F[s] for s, w in wts.items())
         parts = [_recovery_stats(F[s]) for s in wts]
         st = _recovery_stats(p)

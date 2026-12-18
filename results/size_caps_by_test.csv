@@ -1,0 +1,901 @@
+index,scenario,id,label,cap,calendar,start_year,calmar,worst_day,max_size_x,pnl_per_year,capital_needed
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1990,0.1566,-23892.0,1.0,4005.26,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1992,0.1582,-23892.0,1.0,4045.2887,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1994,0.1598,-23892.0,1.0,4087.8034,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1996,0.175,-23892.0,1.0,4476.4429,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1998,0.1565,-23892.0,1.0,4003.5737,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2000,0.1308,-23892.0,1.0,3346.9743,33892.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2002,0.2378,-15617.0,1.0,3835.8797,25617.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2004,0.2656,-15617.0,1.0,4284.4207,25617.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2006,0.2825,-13971.0,1.0,4386.6574,23971.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2008,0.3991,-12934.0,1.0,5203.8934,22934.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2010,0.3902,-10739.0,1.0,4812.7914,20739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2012,0.4219,-10739.0,1.0,5203.0376,20739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2014,0.4113,-10739.0,1.0,5074.206,20739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2016,0.5604,-9739.0,1.0,6810.7318,19739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2018,0.4803,-9739.0,1.0,5840.827,19739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2020,0.6256,-9739.0,1.0,7607.9128,19739.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1990,0.1109,-28272.0,1.0,3278.3766,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1992,0.1012,-28272.0,1.0,2990.3818,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1994,0.1101,-28272.0,1.0,3255.2952,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1996,0.0972,-28272.0,1.0,2874.1154,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1998,0.0955,-28272.0,1.0,2824.4609,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2000,0.096,-28272.0,1.0,2717.9238,38272.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2002,0.1441,-23303.0,1.0,3500.6527,33303.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2004,0.1406,-23303.0,1.0,3416.6634,33303.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2006,0.1495,-23303.0,1.0,3633.2585,33303.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2008,0.1872,-20908.0,1.0,4014.0687,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2010,0.2029,-20908.0,1.0,4350.463,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2012,0.2156,-20908.0,1.0,4623.13,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2014,0.202,-20908.0,1.0,4334.1169,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2016,0.2051,-20908.0,1.0,4401.602,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2018,0.1523,-20908.0,1.0,3273.1755,30908.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2020,0.3435,-13742.0,1.0,5302.4991,23742.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1990,0.1148,-29770.0,1.0,4165.3082,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1992,0.1035,-29770.0,1.0,3757.9508,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1994,0.1007,-29770.0,1.0,3654.3319,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1996,0.1109,-29770.0,1.0,4026.0401,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1998,0.1083,-29770.0,1.0,3932.8033,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2000,0.0925,-29770.0,1.0,3358.1172,39770.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2002,0.2441,-14806.0,1.0,4461.0659,24806.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2004,0.2421,-14806.0,1.0,4424.6286,24806.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2006,0.2474,-14806.0,1.0,4522.7692,24806.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2008,0.3546,-14064.0,1.0,4992.6738,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2010,0.3509,-14064.0,1.0,4940.4868,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2012,0.2964,-14064.0,1.0,4175.0311,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2014,0.2861,-14064.0,1.0,4031.7166,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2016,0.3393,-14064.0,1.0,4780.8965,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2018,0.2208,-14064.0,1.0,3116.6706,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2020,0.2903,-14064.0,1.0,4097.0555,24064.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1990,0.2606,-24854.0,3.0,6661.4917,54854.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1992,0.2611,-23892.0,3.0,6674.248,48108.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1994,0.2623,-23892.0,3.0,6705.9309,48108.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1996,0.2757,-23892.0,3.0,7049.6134,48108.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1998,0.2599,-23892.0,3.0,6644.8902,48108.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2000,0.23,-23892.0,3.0,5880.7853,48108.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2002,0.3319,-17804.0,3.0,6436.3227,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2004,0.341,-17804.0,3.0,6614.6784,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2006,0.3534,-17804.0,3.0,6853.6797,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2008,0.3827,-17804.0,3.0,7423.8306,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2010,0.3677,-17804.0,3.0,7132.4653,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2012,0.3854,-17804.0,3.0,7477.3892,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2014,0.395,-17804.0,3.0,7664.0878,46285.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2016,0.7133,-11776.0,2.99,9248.8422,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2018,0.6823,-11776.0,2.99,8850.0263,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2020,0.8358,-11517.0,2.99,10841.9068,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1990,0.101,-47600.0,3.0,5069.6504,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1992,0.0973,-47600.0,3.0,4884.4381,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1994,0.0989,-47600.0,3.0,4965.5487,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1996,0.093,-47600.0,3.0,4668.0303,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1998,0.0971,-47600.0,3.0,4873.2699,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2000,0.1005,-47600.0,3.0,5045.9484,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2002,0.1145,-47600.0,3.0,5746.7967,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2004,0.1136,-47600.0,3.0,5704.2124,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2006,0.1161,-47600.0,3.0,5828.9541,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2008,0.1239,-47600.0,3.0,6219.6004,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2010,0.1212,-47600.0,3.0,6082.6841,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2012,0.1222,-47600.0,3.0,6135.4943,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2014,0.1174,-47600.0,3.0,5897.1986,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2016,0.1217,-47600.0,3.0,6111.8686,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2018,0.1007,-47600.0,3.0,5062.008,75527.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2020,0.5426,-13742.0,3.0,8369.3243,40546.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1990,0.1749,-32148.0,3.0,6761.4777,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1992,0.1682,-32148.0,3.0,6502.9235,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1994,0.1664,-32148.0,3.0,6434.8483,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1996,0.168,-32148.0,3.0,6497.4188,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1998,0.1641,-32148.0,3.0,6345.2969,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2000,0.146,-32148.0,3.0,5646.9474,60530.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2002,0.2642,-22166.0,3.0,6338.7272,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2004,0.2564,-22166.0,3.0,6150.9173,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2006,0.2634,-22166.0,3.0,6320.2559,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2008,0.311,-22166.0,3.0,6898.6041,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2010,0.3075,-22166.0,3.0,6822.7363,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2012,0.284,-22166.0,3.0,6301.8839,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2014,0.2809,-22166.0,3.0,6234.0446,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2016,0.3177,-22166.0,3.0,7051.6409,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2018,0.2658,-22166.0,3.0,5904.1709,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2020,0.2608,-22166.0,3.0,5796.5649,52166.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1990,0.267,-25859.0,5.0,6929.2595,74675.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1992,0.2717,-23892.0,4.35,6946.968,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1994,0.2719,-23892.0,4.35,6952.3332,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1996,0.2818,-23892.0,4.35,7203.6582,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1998,0.2663,-23892.0,4.35,6809.8124,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2000,0.2369,-23892.0,4.35,6058.1095,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2002,0.3378,-17804.0,4.35,6550.7157,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2004,0.3475,-17804.0,4.35,6739.2581,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2006,0.3604,-17804.0,4.35,6990.3681,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2008,0.3906,-17804.0,4.35,7575.4234,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2010,0.3764,-17804.0,4.35,7302.3335,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2012,0.3954,-17804.0,4.35,7670.6636,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2014,0.4066,-17804.0,4.35,7888.4877,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2016,0.7133,-11776.0,2.99,9248.8422,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2018,0.6823,-11776.0,2.99,8850.0263,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2020,0.8358,-11517.0,2.99,10841.9068,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1990,0.0772,-68718.0,5.0,5502.9204,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1992,0.0749,-68718.0,5.0,5342.5331,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1994,0.0764,-68718.0,5.0,5451.8053,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1996,0.0727,-68718.0,5.0,5185.8473,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1998,0.0745,-68718.0,5.0,5310.1436,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2000,0.0773,-68718.0,5.0,5515.7051,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2002,0.0841,-68718.0,5.0,5994.7965,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2004,0.0838,-68718.0,5.0,5973.9409,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2006,0.0859,-68718.0,5.0,6124.8577,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2008,0.0891,-68718.0,5.0,6357.4094,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2010,0.0863,-68718.0,5.0,6154.6834,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2012,0.0871,-68718.0,5.0,6217.3244,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2014,0.084,-68718.0,5.0,5991.8262,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2016,0.0872,-68718.0,5.0,6224.0386,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2018,0.0728,-68718.0,5.0,5200.0066,117489.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2020,0.5529,-13742.0,3.23,8527.1941,42890.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1990,0.1861,-32148.0,4.41,7193.5424,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1992,0.18,-32148.0,4.41,6959.9825,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1994,0.179,-32148.0,4.41,6919.7212,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1996,0.1814,-32148.0,4.41,7013.7428,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1998,0.1784,-32148.0,4.41,6897.7636,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2000,0.1614,-32148.0,4.41,6240.5347,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2002,0.2712,-24844.0,4.41,6742.8688,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2004,0.2651,-24844.0,4.41,6590.8086,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2006,0.2736,-24844.0,4.41,6802.3898,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2008,0.289,-24844.0,4.41,7184.3337,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2010,0.2873,-24844.0,4.41,7142.7927,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2012,0.268,-24844.0,4.41,6665.2365,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2014,0.2675,-24844.0,4.41,6654.6902,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2016,0.3035,-24844.0,4.41,7550.2672,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2018,0.2618,-24844.0,4.41,6516.2701,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2020,0.2615,-24844.0,4.41,6512.5379,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1990,0.2712,-25859.0,6.26,7036.8213,88336.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1992,0.2717,-23892.0,4.35,6946.968,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1994,0.2719,-23892.0,4.35,6952.3332,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1996,0.2818,-23892.0,4.35,7203.6582,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1998,0.2663,-23892.0,4.35,6809.8124,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2000,0.2369,-23892.0,4.35,6058.1095,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2002,0.3378,-17804.0,4.35,6550.7157,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2004,0.3475,-17804.0,4.35,6739.2581,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2006,0.3604,-17804.0,4.35,6990.3681,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2008,0.3906,-17804.0,4.35,7575.4234,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2010,0.3764,-17804.0,4.35,7302.3335,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2012,0.3954,-17804.0,4.35,7670.6636,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2014,0.4066,-17804.0,4.35,7888.4877,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2016,0.7133,-11776.0,2.99,9248.8422,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2018,0.6823,-11776.0,2.99,8850.0263,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2020,0.8358,-11517.0,2.99,10841.9068,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1990,0.1215,-48189.0,8.0,6058.1308,118791.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1992,0.1189,-48189.0,8.0,5929.6212,118791.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1994,0.1218,-48189.0,8.0,6074.9849,118791.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1996,0.1173,-48189.0,8.0,5849.4,118791.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1998,0.127,-43043.0,8.0,5796.274,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2000,0.1323,-43043.0,8.0,6038.426,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2002,0.1438,-43043.0,8.0,6559.6265,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2004,0.1444,-43043.0,8.0,6588.259,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2006,0.149,-43043.0,8.0,6798.7907,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2008,0.1534,-43043.0,8.0,7001.9588,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2010,0.1507,-43043.0,8.0,6875.9298,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2012,0.1542,-43043.0,8.0,7037.0505,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2014,0.152,-43043.0,8.0,6939.75,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2016,0.1609,-43043.0,8.0,7347.6916,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2018,0.1441,-43043.0,8.0,6582.3954,114395.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2020,0.5529,-13742.0,3.23,8527.1941,42890.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1990,0.1861,-32148.0,4.41,7193.5424,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1992,0.18,-32148.0,4.41,6959.9825,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1994,0.179,-32148.0,4.41,6919.7212,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1996,0.1814,-32148.0,4.41,7013.7428,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1998,0.1784,-32148.0,4.41,6897.7636,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2000,0.1614,-32148.0,4.41,6240.5347,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2002,0.2712,-24844.0,4.41,6742.8688,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2004,0.2651,-24844.0,4.41,6590.8086,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2006,0.2736,-24844.0,4.41,6802.3898,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2008,0.289,-24844.0,4.41,7184.3337,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2010,0.2873,-24844.0,4.41,7142.7927,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2012,0.268,-24844.0,4.41,6665.2365,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2014,0.2675,-24844.0,4.41,6654.6902,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2016,0.3035,-24844.0,4.41,7550.2672,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2018,0.2618,-24844.0,4.41,6516.2701,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2020,0.2615,-24844.0,4.41,6512.5379,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1990,0.2712,-25859.0,6.26,7036.8213,88336.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1992,0.2717,-23892.0,4.35,6946.968,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1994,0.2719,-23892.0,4.35,6952.3332,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1996,0.2818,-23892.0,4.35,7203.6582,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1998,0.2663,-23892.0,4.35,6809.8124,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2000,0.2369,-23892.0,4.35,6058.1095,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2002,0.3378,-17804.0,4.35,6550.7157,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2004,0.3475,-17804.0,4.35,6739.2581,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2006,0.3604,-17804.0,4.35,6990.3681,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2008,0.3906,-17804.0,4.35,7575.4234,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2010,0.3764,-17804.0,4.35,7302.3335,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2012,0.3954,-17804.0,4.35,7670.6636,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2014,0.4066,-17804.0,4.35,7888.4877,59918.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2016,0.7133,-11776.0,2.99,9248.8422,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2018,0.6823,-11776.0,2.99,8850.0263,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2020,0.8358,-11517.0,2.99,10841.9068,40754.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1990,0.1233,-48189.0,10.83,6151.1105,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1992,0.1209,-48189.0,10.83,6027.9345,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1994,0.1239,-48189.0,10.83,6179.342,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1996,0.1195,-48189.0,10.83,5960.556,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1998,0.1337,-41658.0,10.83,5915.1368,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2000,0.1394,-41658.0,10.83,6166.2354,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2002,0.1514,-41658.0,10.83,6697.6915,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2004,0.1523,-41658.0,10.83,6738.4207,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2006,0.1574,-41658.0,10.83,6963.5245,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2008,0.1624,-41658.0,10.83,7184.2103,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2010,0.16,-41658.0,10.83,7079.9277,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2012,0.1642,-41658.0,10.83,7268.8346,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2014,0.1628,-41658.0,10.83,7207.7831,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2016,0.1732,-41658.0,10.83,7665.4135,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2018,0.1575,-41658.0,10.83,6973.3914,142997.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2020,0.5529,-13742.0,3.23,8527.1941,42890.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1990,0.1861,-32148.0,4.41,7193.5424,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1992,0.18,-32148.0,4.41,6959.9825,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1994,0.179,-32148.0,4.41,6919.7212,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1996,0.1814,-32148.0,4.41,7013.7428,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1998,0.1784,-32148.0,4.41,6897.7636,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2000,0.1614,-32148.0,4.41,6240.5347,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2002,0.2712,-24844.0,4.41,6742.8688,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2004,0.2651,-24844.0,4.41,6590.8086,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2006,0.2736,-24844.0,4.41,6802.3898,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2008,0.289,-24844.0,4.41,7184.3337,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2010,0.2873,-24844.0,4.41,7142.7927,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2012,0.268,-24844.0,4.41,6665.2365,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2014,0.2675,-24844.0,4.41,6654.6902,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2016,0.3035,-24844.0,4.41,7550.2672,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2018,0.2618,-24844.0,4.41,6516.2701,68957.0
+NDX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2020,0.2615,-24844.0,4.41,6512.5379,68957.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1990,0.0418,-64508.0,1.0,2776.8122,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1992,0.0404,-64508.0,1.0,2679.648,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1994,0.0438,-64508.0,1.0,2907.8359,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1996,0.0461,-64508.0,1.0,3057.554,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1998,0.0379,-64508.0,1.0,2519.3756,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2000,0.027,-64508.0,1.0,1795.6137,74508.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2002,0.0954,-32166.0,1.0,3225.3282,42166.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2004,0.1477,-27229.0,1.0,4075.7505,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2006,0.1653,-27229.0,1.0,4561.0888,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2008,0.1819,-27229.0,1.0,5020.2368,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2010,0.1673,-27229.0,1.0,4618.3081,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2012,0.1666,-27229.0,1.0,4599.1973,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2014,0.1553,-27229.0,1.0,4287.7546,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2016,0.1785,-27229.0,1.0,4929.6766,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2018,0.1076,-27229.0,1.0,2974.4049,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2020,0.1654,-27229.0,1.0,4569.0597,37229.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1990,0.0781,-80053.0,3.0,6396.9517,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1992,0.0757,-80053.0,3.0,6197.7696,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1994,0.0886,-80053.0,3.0,7256.5376,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1996,0.0875,-80053.0,3.0,7166.4949,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1998,0.0791,-80053.0,3.0,6479.2958,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2000,0.07,-80053.0,3.0,5737.1085,105071.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2002,0.0842,-70994.0,3.0,6120.0713,96013.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2004,0.2032,-37484.0,3.0,8040.4027,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2006,0.2194,-37484.0,3.0,8681.3718,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2008,0.2641,-34549.0,3.0,9218.9928,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2010,0.2432,-34549.0,3.0,8492.2851,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2012,0.2489,-34549.0,3.0,8691.6422,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2014,0.2395,-34549.0,3.0,8364.4586,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2016,0.2557,-34549.0,3.0,8931.3858,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2018,0.2196,-34549.0,3.0,7669.1181,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2020,0.272,-34549.0,3.0,9500.154,64549.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1990,0.0741,-104730.0,5.0,7883.1722,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1992,0.0723,-104730.0,5.0,7688.303,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1994,0.0832,-104730.0,5.0,8852.2942,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1996,0.0832,-104730.0,5.0,8850.6402,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1998,0.0766,-104730.0,5.0,8152.7544,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2000,0.0687,-104730.0,5.0,7312.6777,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2002,0.0678,-104730.0,5.0,7217.9552,151915.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2004,0.2271,-39897.0,5.0,9534.0143,87081.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2006,0.2396,-39897.0,5.0,10058.6077,87081.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2008,0.3324,-31365.0,5.0,10545.2734,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2010,0.3143,-31365.0,5.0,9970.856,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2012,0.3267,-31365.0,5.0,10365.1991,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2014,0.3199,-31365.0,5.0,10152.003,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2016,0.3428,-31365.0,5.0,10877.9415,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2018,0.3169,-31365.0,5.0,10059.1457,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2020,0.3457,-31365.0,5.0,10974.6005,81365.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1990,0.1378,-77817.0,8.0,10715.4479,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1992,0.1374,-77817.0,8.0,10682.6297,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1994,0.1448,-77817.0,8.0,11264.5098,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1996,0.1463,-77817.0,8.0,11374.2476,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1998,0.1395,-77817.0,8.0,10850.7506,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2000,0.1313,-77817.0,8.0,10213.0236,157817.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2002,0.2432,-40684.0,8.0,10293.7934,120684.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2004,0.2689,-38828.0,8.0,10520.0667,118828.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2006,0.3204,-33618.0,8.0,11026.8154,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2008,0.325,-33618.0,8.0,11182.404,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2010,0.3104,-33618.0,8.0,10683.3696,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2012,0.3214,-33618.0,8.0,11062.3965,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2014,0.3184,-33618.0,8.0,10957.3442,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2016,0.3438,-33618.0,8.0,11831.2606,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2018,0.3262,-33618.0,8.0,11229.5982,112949.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2020,0.4411,-26474.0,8.0,11885.3139,102389.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1990,0.1406,-80169.0,16.28,11267.368,195794.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1992,0.1406,-80169.0,16.28,11266.0941,195794.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1994,0.1471,-80169.0,16.28,11782.3661,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1996,0.1488,-80169.0,16.28,11925.5763,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1998,0.1428,-80169.0,16.28,11440.2125,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2000,0.1354,-80169.0,16.28,10846.6951,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2002,0.214,-49927.0,16.28,10747.1753,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2004,0.2145,-49927.0,16.28,10770.6289,194510.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2006,0.4093,-26602.0,16.28,11212.1525,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2008,0.4157,-26602.0,16.28,11387.3495,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2010,0.3983,-26602.0,16.28,10912.5041,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2012,0.4133,-26602.0,16.28,11322.6152,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2014,0.4109,-26602.0,16.28,11258.033,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2016,0.4448,-26602.0,16.28,12187.1996,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2018,0.4258,-26602.0,16.28,11666.6079,186933.0
+NDX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2020,0.4538,-26474.0,9.28,12227.7632,112667.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1990,0.1065,-25840.0,1.0,2857.6591,35840.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1992,0.1099,-25840.0,1.0,2839.8575,35840.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1994,0.1364,-22077.0,1.0,3405.4361,32077.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1996,0.1461,-22077.0,1.0,3649.1598,32077.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1998,0.1072,-22077.0,1.0,2676.6394,32077.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2000,0.098,-22077.0,1.0,2447.4732,32077.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2002,0.098,-22077.0,1.0,2448.2862,32077.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2004,0.1452,-18809.0,1.0,2772.9496,28809.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2006,0.184,-17493.0,1.0,3337.4125,27493.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2008,0.2616,-14895.0,1.0,4075.1836,24895.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2010,0.1895,-14895.0,1.0,2952.1555,24895.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2012,0.2953,-13768.0,1.0,4297.8559,23768.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2014,0.2709,-13768.0,1.0,3941.507,23768.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2016,0.3323,-13768.0,1.0,4835.9211,23768.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2018,0.2559,-13768.0,1.0,3724.0333,23768.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2020,0.4563,-11728.0,1.0,5351.7383,21728.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1990,0.1005,-68864.0,3.0,6919.5247,98864.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1992,0.0979,-68864.0,3.0,6742.8032,98864.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1994,0.2019,-36580.0,3.0,7803.2399,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1996,0.2052,-36580.0,3.0,7932.0184,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1998,0.1855,-36580.0,3.0,7170.6532,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2000,0.1759,-36580.0,3.0,6797.8616,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2002,0.1677,-36580.0,3.0,6480.49,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2004,0.1709,-36580.0,3.0,6603.9161,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2006,0.1879,-36580.0,3.0,7260.5498,66580.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2008,0.2682,-28666.0,3.0,7898.5512,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2010,0.2381,-28666.0,3.0,7010.9242,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2012,0.2716,-28666.0,3.0,7999.0963,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2014,0.2627,-28666.0,3.0,7737.2255,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2016,0.2937,-28666.0,3.0,8649.9349,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2018,0.2686,-28666.0,3.0,7910.0903,58666.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2020,0.4875,-20223.0,3.0,10030.563,50223.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1990,0.0817,-103919.0,5.0,8492.3476,153919.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1992,0.0807,-103919.0,5.0,8389.2696,153919.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1994,0.1851,-49706.0,5.0,9585.7184,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1996,0.188,-49706.0,5.0,9731.2549,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1998,0.1757,-49706.0,5.0,9094.2223,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2000,0.1669,-49706.0,5.0,8638.6843,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2002,0.1636,-49706.0,5.0,8469.0733,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2004,0.1685,-49706.0,5.0,8723.014,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2006,0.1793,-49706.0,5.0,9282.9855,99706.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2008,0.2406,-40107.0,5.0,9839.5091,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2010,0.2245,-40107.0,5.0,9181.529,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2012,0.2417,-40107.0,5.0,9884.6708,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2014,0.2376,-40107.0,5.0,9717.4412,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2016,0.2541,-40107.0,5.0,10390.9108,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2018,0.2457,-40107.0,5.0,10047.6008,90107.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2020,0.5649,-19753.0,5.0,11359.1435,69753.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1990,0.0934,-102007.0,8.0,9569.1211,182007.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1992,0.093,-102007.0,8.0,9527.6407,182007.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1994,0.2072,-48330.0,8.0,10444.5478,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1996,0.2102,-48330.0,8.0,10592.2176,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1998,0.1987,-48330.0,8.0,10014.68,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2000,0.1894,-48330.0,8.0,9545.287,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2002,0.1875,-48330.0,8.0,9448.4281,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2004,0.1923,-48330.0,8.0,9692.0821,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2006,0.2022,-48330.0,8.0,10187.5901,128330.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2008,0.2362,-44091.0,8.0,10599.7344,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2010,0.2235,-44091.0,8.0,10031.7607,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2012,0.2399,-44091.0,8.0,10765.5044,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2014,0.2392,-44091.0,8.0,10735.0791,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2016,0.2529,-44091.0,8.0,11349.669,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2018,0.2501,-44091.0,8.0,11224.6181,124091.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2020,0.5595,-21153.0,8.0,12111.7134,97277.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1990,0.1835,-56906.0,23.06,10494.0012,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1992,0.1837,-56906.0,23.06,10505.4005,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1994,0.1919,-56906.0,23.06,10975.0756,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1996,0.1941,-56906.0,23.06,11103.0098,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1998,0.1847,-56906.0,23.06,10560.7695,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2000,0.1772,-56906.0,23.06,10132.3332,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2002,0.1763,-56906.0,23.06,10082.5829,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2004,0.1815,-56906.0,23.06,10381.5659,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2006,0.2677,-39754.0,23.06,10854.2469,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2008,0.2767,-39754.0,23.06,11218.0213,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2010,0.2645,-39754.0,23.06,10723.1416,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2012,0.3123,-34780.0,23.06,11107.7662,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2014,0.313,-34780.0,23.06,11130.3902,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2016,0.3323,-34780.0,23.06,11817.6167,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2018,0.3318,-34780.0,23.06,11799.2615,265386.0
+NDX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2020,0.5728,-21153.0,8.93,12399.0609,106589.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2008,0.2527,-13551.0,1.0,3450.9529,23551.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1990,0.0546,-35632.0,1.0,2038.7715,45632.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2008,0.0872,-24315.0,1.0,2173.1468,34315.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1990,0.0271,-45253.0,1.0,1271.6383,55253.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2008,0.192,-16835.0,1.0,3237.5231,26835.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1990,0.0475,-40188.0,1.0,2199.8246,50188.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2008,0.2328,-22221.0,3.0,5945.9629,51831.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1990,0.0633,-63893.0,3.0,4153.2773,91811.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2008,0.0688,-55160.0,3.0,3955.2744,82396.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1990,0.0183,-106229.0,3.0,1973.5857,136229.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2008,0.194,-27314.0,3.0,5303.8265,57314.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1990,0.1076,-44649.0,3.0,5464.3043,74649.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2008,0.1906,-30135.0,5.0,6377.4942,80135.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1990,0.125,-42495.0,5.0,5523.0675,92495.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2008,0.06,-82220.0,5.0,5078.2875,129821.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1990,0.0157,-152140.0,5.0,2414.6675,202140.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2008,0.1866,-31345.0,5.0,5853.5403,81345.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1990,0.1182,-42807.0,5.0,5781.7557,92807.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2008,0.1752,-34118.0,8.0,6560.9302,114118.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1990,0.1259,-46205.0,8.0,6031.925,126097.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2008,0.0437,-115337.0,8.0,5146.0983,193486.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1990,0.0135,-199951.0,8.0,2731.1413,279951.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2008,0.1826,-33167.0,5.9,6062.4678,92205.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1990,0.1157,-47144.0,7.4,6160.6897,121138.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2008,0.1559,-39506.0,12.06,6675.8142,160082.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1990,0.1282,-46205.0,12.06,6140.2264,160082.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2008,0.0881,-69403.0,21.04,6319.9027,273932.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1990,0.0187,-282810.0,44.57,5332.2853,728474.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2008,0.1826,-33167.0,5.9,6062.4678,92205.0
+NDX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1990,0.1157,-47144.0,7.4,6160.6897,121138.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2008,0.0686,-32442.0,1.0,2250.4199,42442.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1990,-0.004,-97826.0,1.0,-397.9363,107826.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2008,0.1411,-43524.0,3.0,6186.1598,73524.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1990,0.0141,-144733.0,3.0,2064.5557,171556.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2008,0.1682,-50829.0,5.0,8606.651,100829.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1990,0.0232,-173011.0,5.0,4035.7492,222266.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2008,0.2077,-44790.0,8.0,9372.3437,124790.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1990,0.0185,-250868.0,8.0,4675.3303,330868.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2008,0.28,-35366.0,21.22,9996.2571,240953.0
+NDX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1990,0.0998,-98742.0,27.42,9851.3794,341480.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2008,0.131,-17645.0,1.0,2399.6304,27645.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1990,0.027,-38936.0,1.0,1050.7114,48936.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2008,0.1685,-31740.0,3.0,5349.4448,61740.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1990,0.0262,-100725.0,3.0,2649.1348,130725.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2008,0.1642,-45215.0,5.0,7551.0302,95215.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1990,0.048,-127411.0,5.0,6121.8061,177411.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2008,0.1777,-49822.0,8.0,8987.8784,129822.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1990,0.0448,-170046.0,8.0,7621.5192,250046.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2008,0.1842,-53671.0,33.94,10023.4346,393061.0
+NDX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1990,0.1196,-77984.0,33.94,9356.0088,393061.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1990,0.1875,-21178.0,1.0,4083.3224,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1992,0.1872,-21178.0,1.0,4077.9873,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1994,0.1768,-21178.0,1.0,3850.9386,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1996,0.1795,-21178.0,1.0,3909.1648,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1998,0.1794,-21178.0,1.0,3907.7434,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2000,0.1837,-21178.0,1.0,4002.6209,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2002,0.1913,-21178.0,1.0,4166.7384,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2004,0.2091,-21178.0,1.0,4555.5804,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2006,0.2122,-21178.0,1.0,4622.9239,31178.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2008,0.3764,-14418.0,1.0,5612.8264,24418.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2010,0.3666,-12333.0,1.0,5430.3288,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2012,0.3983,-12333.0,1.0,5900.59,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2014,0.3981,-12333.0,1.0,5898.3393,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2016,0.4534,-12333.0,1.0,6718.9432,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2018,0.4092,-12333.0,1.0,6066.5816,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2020,0.5458,-12333.0,1.0,8091.5265,22333.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1990,0.3118,-15049.0,1.0,4821.877,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1992,0.2965,-15049.0,1.0,4585.987,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1994,0.2916,-15049.0,1.0,4509.7194,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1996,0.2874,-15049.0,1.0,4444.775,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1998,0.284,-15049.0,1.0,4392.3226,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2000,0.2537,-15049.0,1.0,3923.9782,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2002,0.2896,-15049.0,1.0,4479.2737,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2004,0.2846,-15049.0,1.0,4403.2648,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2006,0.2762,-15049.0,1.0,4273.724,25049.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2008,0.3041,-13603.0,1.0,4705.4081,23603.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2010,0.3924,-11252.0,1.0,4711.8325,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2012,0.4336,-11252.0,1.0,5206.865,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2014,0.4264,-11252.0,1.0,5121.8956,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2016,0.5242,-11252.0,1.0,6296.5863,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2018,0.4568,-11252.0,1.0,5489.3917,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2020,0.5765,-11252.0,1.0,6929.0771,21252.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1990,0.162,-27168.0,1.0,4527.212,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1992,0.1571,-27168.0,1.0,4390.339,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1994,0.1448,-27168.0,1.0,4047.9763,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1996,0.1413,-27168.0,1.0,3950.2592,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1998,0.1338,-27168.0,1.0,3739.9861,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2000,0.1267,-27168.0,1.0,3541.9382,37168.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2002,0.2065,-19601.0,1.0,4051.8761,29601.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2004,0.2238,-19601.0,1.0,4391.0883,29601.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2006,0.2209,-19601.0,1.0,4334.0495,29601.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2008,0.3171,-13642.0,1.0,4782.787,23642.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2010,0.3388,-12588.0,1.0,4971.591,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2012,0.2915,-12588.0,1.0,4278.3718,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2014,0.2796,-12588.0,1.0,4105.002,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2016,0.3233,-12588.0,1.0,4747.2269,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2018,0.2422,-12588.0,1.0,3560.1314,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2020,0.2762,-12588.0,1.0,4062.9615,22588.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1990,0.1134,-50249.0,3.0,5797.2173,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1992,0.1132,-50249.0,3.0,5788.8936,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1994,0.1108,-50249.0,3.0,5666.759,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1996,0.1131,-50249.0,3.0,5783.3981,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1998,0.1112,-50249.0,3.0,5685.6396,80249.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2000,0.2503,-23300.0,3.0,6194.8,53300.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2002,0.3017,-21178.0,3.0,6570.5428,49903.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2004,0.3154,-21178.0,3.0,6868.2378,46954.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2006,0.3211,-21178.0,3.0,6993.8304,46954.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2008,0.5253,-14418.0,3.0,7831.466,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2010,0.5177,-12120.0,3.0,7666.4927,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2012,0.5113,-12120.0,3.0,7572.441,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2014,0.5293,-12120.0,3.0,7839.3502,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2016,0.5654,-12120.0,3.0,8374.8511,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2018,0.5473,-12120.0,3.0,8110.3598,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2020,0.6868,-12120.0,3.0,10177.2841,39908.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1990,0.2976,-20774.0,3.0,6527.9013,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1992,0.2902,-20774.0,3.0,6366.1311,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1994,0.2917,-20774.0,3.0,6399.3291,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1996,0.2918,-20774.0,3.0,6402.5449,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1998,0.2902,-20774.0,3.0,6367.7337,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2000,0.2756,-20774.0,3.0,6048.0762,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2002,0.2986,-20774.0,3.0,6551.9472,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2004,0.2872,-20774.0,3.0,6302.178,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2006,0.2897,-20774.0,3.0,6356.9125,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2008,0.3504,-17719.0,2.99,6863.6696,44331.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2010,0.4842,-11328.0,2.99,6477.9637,37705.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2012,0.4982,-11328.0,2.43,6667.0508,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2014,0.4934,-11328.0,2.43,6604.0025,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2016,0.5576,-11328.0,2.33,7463.2099,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2018,0.5172,-11328.0,2.33,6924.7601,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2020,0.6824,-11252.0,2.09,8198.7063,28418.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1990,0.1423,-40024.0,3.0,5696.5779,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1992,0.1389,-40024.0,3.0,5561.8673,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1994,0.1321,-40024.0,3.0,5290.7667,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1996,0.1311,-40024.0,3.0,5248.9042,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1998,0.1244,-40024.0,3.0,4983.1579,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2000,0.1214,-40024.0,3.0,4864.8669,69008.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2002,0.1305,-40024.0,3.0,5226.3382,65408.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2004,0.134,-40024.0,3.0,5367.7551,65408.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2006,0.1339,-40024.0,3.0,5363.9861,65408.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2008,0.2379,-23922.0,3.0,6188.5171,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2010,0.2317,-23922.0,3.0,6026.8041,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2012,0.2105,-23922.0,3.0,5476.175,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2014,0.2107,-23922.0,3.0,5484.0071,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2016,0.2381,-23922.0,3.0,6198.2748,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2018,0.2051,-23922.0,3.0,5341.3959,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2020,0.2151,-23922.0,3.0,5605.4906,53922.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1990,0.0777,-76814.0,5.0,6041.9225,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1992,0.0767,-76814.0,5.0,5962.9092,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1994,0.0753,-76814.0,5.0,5851.4453,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1996,0.0769,-76814.0,5.0,5980.1494,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1998,0.0759,-76814.0,5.0,5896.2838,126814.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2000,0.2285,-26110.0,5.0,6299.3835,76110.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2002,0.3123,-21607.0,5.0,6802.0622,71607.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2004,0.3199,-21178.0,3.56,6968.3282,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2006,0.3261,-21178.0,3.56,7103.6005,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2008,0.533,-14418.0,3.56,7945.2147,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2010,0.5263,-12120.0,3.56,7793.9393,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2012,0.5211,-12120.0,3.56,7717.3968,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2014,0.5406,-12120.0,3.56,8007.7301,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2016,0.5789,-12120.0,3.56,8575.1864,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2018,0.564,-12120.0,3.56,8357.6204,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2020,0.7087,-12120.0,3.56,10500.976,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1990,0.2976,-20774.0,3.0,6527.9013,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1992,0.2902,-20774.0,3.0,6366.1311,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1994,0.2917,-20774.0,3.0,6399.3291,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1996,0.2918,-20774.0,3.0,6402.5449,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1998,0.2902,-20774.0,3.0,6367.7337,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2000,0.2756,-20774.0,3.0,6048.0762,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2002,0.2986,-20774.0,3.0,6551.9472,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2004,0.2872,-20774.0,3.0,6302.178,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2006,0.2897,-20774.0,3.0,6356.9125,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2008,0.3504,-17719.0,2.99,6863.6696,44331.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2010,0.4842,-11328.0,2.99,6477.9637,37705.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2012,0.4982,-11328.0,2.43,6667.0508,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2014,0.4934,-11328.0,2.43,6604.0025,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2016,0.5576,-11328.0,2.33,7463.2099,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2018,0.5172,-11328.0,2.33,6924.7601,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2020,0.6824,-11252.0,2.09,8198.7063,28418.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1990,0.1189,-50847.0,5.0,6140.3678,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1992,0.1168,-50847.0,5.0,6031.3593,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1994,0.1121,-50847.0,5.0,5788.8293,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1996,0.1119,-50847.0,5.0,5779.2401,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1998,0.1075,-50847.0,5.0,5550.6173,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2000,0.106,-50847.0,5.0,5474.6011,100847.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2002,0.1169,-49874.0,5.0,5836.569,95475.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2004,0.1176,-49874.0,5.0,5871.3421,95475.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2006,0.1185,-49874.0,5.0,5915.9322,95475.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2008,0.2043,-29926.0,5.0,6542.8411,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2010,0.2006,-29926.0,5.0,6423.6956,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2012,0.185,-29926.0,5.0,5926.6725,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2014,0.1875,-29926.0,5.0,6005.5574,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2016,0.2073,-29926.0,5.0,6641.5602,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2018,0.1836,-29926.0,5.0,5885.5602,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2020,0.1868,-29926.0,5.0,5991.0487,78244.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1990,0.0559,-108980.0,8.0,6139.4047,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1992,0.0552,-108980.0,8.0,6066.0778,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1994,0.0542,-108980.0,8.0,5960.9711,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1996,0.0555,-108980.0,8.0,6096.7973,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1998,0.0548,-108980.0,8.0,6021.1685,188980.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2000,0.2211,-27680.0,6.29,6442.1483,90533.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2002,0.3114,-21724.0,5.1,6816.7897,72678.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2004,0.3199,-21178.0,3.56,6968.3282,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2006,0.3261,-21178.0,3.56,7103.6005,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2008,0.533,-14418.0,3.56,7945.2147,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2010,0.5263,-12120.0,3.56,7793.9393,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2012,0.5211,-12120.0,3.56,7717.3968,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2014,0.5406,-12120.0,3.56,8007.7301,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2016,0.5789,-12120.0,3.56,8575.1864,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2018,0.564,-12120.0,3.56,8357.6204,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2020,0.7087,-12120.0,3.56,10500.976,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1990,0.2976,-20774.0,3.0,6527.9013,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1992,0.2902,-20774.0,3.0,6366.1311,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1994,0.2917,-20774.0,3.0,6399.3291,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1996,0.2918,-20774.0,3.0,6402.5449,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1998,0.2902,-20774.0,3.0,6367.7337,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2000,0.2756,-20774.0,3.0,6048.0762,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2002,0.2986,-20774.0,3.0,6551.9472,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2004,0.2872,-20774.0,3.0,6302.178,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2006,0.2897,-20774.0,3.0,6356.9125,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2008,0.3504,-17719.0,2.99,6863.6696,44331.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2010,0.4842,-11328.0,2.99,6477.9637,37705.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2012,0.4982,-11328.0,2.43,6667.0508,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2014,0.4934,-11328.0,2.43,6604.0025,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2016,0.5576,-11328.0,2.33,7463.2099,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2018,0.5172,-11328.0,2.33,6924.7601,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2020,0.6824,-11252.0,2.09,8198.7063,28418.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1990,0.1052,-61486.0,8.0,6473.7339,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1992,0.1038,-61486.0,8.0,6384.0324,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1994,0.1002,-61486.0,8.0,6162.9946,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1996,0.1004,-61486.0,8.0,6177.6178,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1998,0.0971,-61486.0,8.0,5976.8814,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2000,0.0964,-61486.0,8.0,5932.6213,139410.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2002,0.1005,-61486.0,8.0,6181.4645,137414.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2004,0.1015,-61486.0,8.0,6246.7904,137414.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2006,0.1028,-61486.0,8.0,6327.4347,137414.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2008,0.2065,-31801.0,7.76,6998.0045,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2010,0.2046,-31801.0,7.76,6933.5411,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2012,0.1919,-31801.0,7.76,6505.3803,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2014,0.1969,-31801.0,7.76,6675.7186,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2016,0.2114,-31801.0,7.76,7168.2754,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2018,0.1925,-31801.0,7.76,6532.1406,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2020,0.2012,-31801.0,7.76,6830.5011,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1990,0.0302,-211738.0,43.05,6421.7442,642258.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1992,0.0299,-211738.0,43.05,6364.9161,642258.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1994,0.0295,-211738.0,43.05,6278.1036,642258.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1996,0.0303,-211738.0,43.05,6434.6798,642258.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1998,0.03,-211738.0,43.05,6382.9095,642258.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2000,0.2211,-27680.0,6.29,6442.1483,90533.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2002,0.3114,-21724.0,5.1,6816.7897,72678.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2004,0.3199,-21178.0,3.56,6968.3282,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2006,0.3261,-21178.0,3.56,7103.6005,47285.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2008,0.533,-14418.0,3.56,7945.2147,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2010,0.5263,-12120.0,3.56,7793.9393,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2012,0.5211,-12120.0,3.56,7717.3968,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2014,0.5406,-12120.0,3.56,8007.7301,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2016,0.5789,-12120.0,3.56,8575.1864,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2018,0.564,-12120.0,3.56,8357.6204,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2020,0.7087,-12120.0,3.56,10500.976,45569.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1990,0.2976,-20774.0,3.0,6527.9013,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1992,0.2902,-20774.0,3.0,6366.1311,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1994,0.2917,-20774.0,3.0,6399.3291,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1996,0.2918,-20774.0,3.0,6402.5449,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1998,0.2902,-20774.0,3.0,6367.7337,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2000,0.2756,-20774.0,3.0,6048.0762,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2002,0.2986,-20774.0,3.0,6551.9472,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2004,0.2872,-20774.0,3.0,6302.178,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2006,0.2897,-20774.0,3.0,6356.9125,50738.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2008,0.3504,-17719.0,2.99,6863.6696,44331.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2010,0.4842,-11328.0,2.99,6477.9637,37705.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2012,0.4982,-11328.0,2.43,6667.0508,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2014,0.4934,-11328.0,2.43,6604.0025,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2016,0.5576,-11328.0,2.33,7463.2099,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2018,0.5172,-11328.0,2.33,6924.7601,34616.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2020,0.6824,-11252.0,2.09,8198.7063,28418.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1990,0.0967,-68939.0,13.39,6740.3941,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1992,0.0956,-68939.0,13.39,6666.1363,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1994,0.0927,-68939.0,13.39,6462.2657,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1996,0.0931,-68939.0,13.39,6496.2809,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1998,0.0906,-68939.0,13.39,6317.851,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2000,0.0903,-68939.0,13.39,6298.9927,202842.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2002,0.1021,-62918.0,10.43,6429.7974,163401.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2004,0.1035,-62918.0,10.43,6517.0464,163401.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2006,0.1052,-62918.0,10.43,6623.6914,163401.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2008,0.2065,-31801.0,7.76,6998.0045,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2010,0.2046,-31801.0,7.76,6933.5411,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2012,0.1919,-31801.0,7.76,6505.3803,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2014,0.1969,-31801.0,7.76,6675.7186,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2016,0.2114,-31801.0,7.76,7168.2754,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2018,0.1925,-31801.0,7.76,6532.1406,109366.0
+SPX,Base case,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2020,0.2012,-31801.0,7.76,6830.5011,109366.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1990,0.1846,-29122.0,1.0,5427.6302,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1992,0.1849,-29122.0,1.0,5437.363,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1994,0.1784,-29122.0,1.0,5244.8145,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1996,0.1738,-29122.0,1.0,5111.6515,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1998,0.1677,-29122.0,1.0,4930.3376,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2000,0.1488,-29122.0,1.0,4376.9249,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2002,0.1611,-29122.0,1.0,4736.2521,39122.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2004,0.2755,-19985.0,1.0,5621.5845,29985.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2006,0.2894,-19985.0,1.0,5905.347,29985.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2008,0.3247,-18476.0,1.0,6285.3681,28476.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2010,0.3881,-15756.0,1.0,6115.8153,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2012,0.4022,-15756.0,1.0,6338.0785,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2014,0.3939,-15756.0,1.0,6208.8606,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2016,0.4823,-15756.0,1.0,7600.9244,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2018,0.4244,-15756.0,1.0,6690.1757,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2020,0.5079,-15756.0,1.0,8007.4376,25756.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1990,0.2142,-38806.0,3.0,8370.0998,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1992,0.21,-38806.0,3.0,8208.0796,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1994,0.2094,-38806.0,3.0,8185.3649,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1996,0.2091,-38806.0,3.0,8173.2592,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1998,0.2034,-38806.0,3.0,7951.5289,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2000,0.1864,-38806.0,3.0,7285.5448,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2002,0.1923,-38806.0,3.0,7516.1702,68806.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2004,0.2686,-29601.0,3.0,8125.8495,59601.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2006,0.2819,-29601.0,3.0,8525.9402,59601.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2008,0.3462,-26456.0,3.0,9171.5384,56456.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2010,0.4255,-20152.0,3.0,8848.2747,48961.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2012,0.4337,-20152.0,3.0,9020.4211,48206.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2014,0.43,-20152.0,3.0,8944.4196,48206.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2016,0.4788,-20152.0,3.0,9958.8243,48206.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2018,0.4607,-20152.0,3.0,9585.0112,48206.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2020,0.6861,-16768.0,3.0,11509.102,46768.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1990,0.1935,-48327.0,5.0,9404.6581,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1992,0.1903,-48327.0,5.0,9248.3504,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1994,0.1911,-48327.0,5.0,9289.4001,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1996,0.1919,-48327.0,5.0,9328.2573,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1998,0.189,-48327.0,5.0,9186.3062,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2000,0.1757,-48327.0,5.0,8540.4022,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2002,0.179,-48327.0,5.0,8700.2534,98327.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2004,0.274,-33915.0,5.0,9301.2681,83915.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2006,0.288,-33915.0,5.0,9777.1218,83915.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2008,0.3022,-33915.0,5.0,10261.6088,83915.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2010,0.4828,-20384.0,5.0,10007.9569,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2012,0.4899,-20384.0,5.0,10154.5298,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2014,0.4947,-20384.0,5.0,10254.4911,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2016,0.5378,-20384.0,5.0,11146.9469,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2018,0.5327,-20384.0,5.0,11043.7474,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2020,0.601,-20384.0,5.0,12256.2641,70384.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1990,0.2167,-44758.0,8.0,9761.4651,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1992,0.2132,-44758.0,8.0,9602.0626,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1994,0.2146,-44758.0,8.0,9664.7629,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1996,0.216,-44758.0,8.0,9727.8823,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1998,0.2135,-44758.0,8.0,9613.5464,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2000,0.1998,-44758.0,8.0,8999.7227,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2002,0.2042,-44758.0,8.0,9196.3927,124758.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2004,0.2467,-38932.0,8.0,9615.4339,108953.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2006,0.2597,-38932.0,8.0,10121.5868,108953.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2008,0.2731,-38932.0,8.0,10642.5177,108953.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2010,0.4173,-24522.0,8.0,10234.1827,99438.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2012,0.4245,-24522.0,8.0,10411.3778,99438.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2014,0.4302,-24522.0,8.0,10551.2859,99438.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2016,0.4668,-24522.0,8.0,11449.9698,99438.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2018,0.4654,-24522.0,8.0,11415.9018,99438.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2020,0.5123,-24522.0,7.29,12567.5816,97411.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1990,0.227,-44547.0,14.33,10175.9616,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1992,0.224,-44547.0,14.33,10040.2707,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1994,0.226,-44547.0,14.33,10129.862,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1996,0.2281,-44547.0,14.33,10223.0112,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1998,0.2263,-44547.0,14.33,10142.8902,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2000,0.2135,-44547.0,14.33,9568.7673,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2002,0.2189,-44547.0,14.33,9811.1014,182046.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2004,0.248,-38932.0,14.33,9665.4675,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2006,0.2611,-38932.0,14.33,10176.5015,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2008,0.2747,-38932.0,14.33,10703.2423,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2010,0.4201,-24522.0,14.33,10302.0327,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2012,0.4277,-24522.0,14.33,10488.4322,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2014,0.4338,-24522.0,14.33,10640.301,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2016,0.4711,-24522.0,14.33,11555.3411,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2018,0.4707,-24522.0,14.33,11545.2729,166061.0
+SPX,Base case,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2020,0.5123,-24522.0,7.29,12567.5816,97411.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1990,0.1041,-26601.0,1.0,2768.9935,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1992,0.0949,-26601.0,1.0,2523.3706,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1994,0.0951,-26601.0,1.0,2530.5236,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1996,0.0912,-26601.0,1.0,2425.8982,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1998,0.0747,-26601.0,1.0,1988.0556,36601.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2000,0.0536,-24998.0,1.0,1386.161,34998.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2002,0.0608,-24998.0,1.0,1572.3223,34998.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2004,0.0645,-24998.0,1.0,1668.5324,34998.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2006,0.0879,-23424.0,1.0,2065.4938,33424.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2008,0.1447,-17900.0,1.0,2590.1379,27900.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2010,0.1171,-17900.0,1.0,2096.1658,27900.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2012,0.2513,-11984.0,1.0,3171.365,21984.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2014,0.2096,-11984.0,1.0,2644.7527,21984.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2016,0.3126,-11984.0,1.0,3944.8291,21984.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2018,0.2493,-11984.0,1.0,3145.8812,21984.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2020,0.4694,-9970.0,1.0,4680.1402,19970.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1990,0.0952,-56805.0,3.0,5483.881,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1992,0.0904,-56805.0,3.0,5205.7166,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1994,0.0922,-56805.0,3.0,5309.2991,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1996,0.0917,-56805.0,3.0,5282.1967,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1998,0.0872,-56805.0,3.0,5024.1204,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2000,0.0763,-56805.0,3.0,4393.3612,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2002,0.0804,-56805.0,3.0,4629.8819,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2004,0.0809,-56805.0,3.0,4656.85,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2006,0.0927,-56805.0,3.0,5341.5592,86805.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2008,0.1733,-34577.0,3.0,6128.3546,64577.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2010,0.157,-34577.0,3.0,5551.3489,64577.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2012,0.236,-25546.0,3.0,6179.4529,55546.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2014,0.2244,-25546.0,3.0,5875.385,55546.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2016,0.2564,-25546.0,3.0,6713.8887,55546.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2018,0.2407,-25546.0,3.0,6303.3073,55546.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2020,0.5562,-14219.0,3.0,8204.0207,44219.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1990,0.077,-84941.0,5.0,6650.1888,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1992,0.0745,-84941.0,5.0,6438.7439,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1994,0.0766,-84941.0,5.0,6617.906,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1996,0.0769,-84941.0,5.0,6640.7528,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1998,0.075,-84941.0,5.0,6476.5568,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2000,0.0689,-84941.0,5.0,5951.7115,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2002,0.0697,-84941.0,5.0,6022.5989,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2004,0.0699,-84941.0,5.0,6041.5957,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2006,0.0795,-84941.0,5.0,6862.9462,134941.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2008,0.1726,-44077.0,5.0,7744.6164,94077.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2010,0.1615,-44077.0,5.0,7245.9355,94077.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2012,0.2613,-28533.0,5.0,7621.3073,78533.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2014,0.2577,-28533.0,5.0,7516.8294,78533.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2016,0.2795,-28533.0,5.0,8154.4229,78533.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2018,0.2767,-28533.0,5.0,8071.9458,78533.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2020,0.6322,-14321.0,5.0,9388.9274,64166.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1990,0.0579,-123289.0,8.0,7217.2846,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1992,0.0564,-123289.0,8.0,7038.2808,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1994,0.0582,-123289.0,8.0,7254.1921,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1996,0.0584,-123289.0,8.0,7283.6292,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1998,0.0574,-123289.0,8.0,7163.8925,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2000,0.0536,-123289.0,8.0,6690.5973,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2002,0.0544,-123289.0,8.0,6789.8977,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2004,0.0547,-123289.0,8.0,6817.2704,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2006,0.0594,-123289.0,8.0,7405.805,203289.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2008,0.1584,-52097.0,8.0,8378.5622,130169.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2010,0.1486,-52097.0,8.0,7858.4253,130169.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2012,0.2507,-31438.0,8.0,8042.7807,111438.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2014,0.2468,-31438.0,8.0,7917.1247,111438.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2016,0.269,-31438.0,8.0,8628.3629,111438.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2018,0.2698,-31438.0,8.0,8653.833,111438.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2020,0.6434,-14334.0,8.0,9564.4637,94334.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1990,0.1101,-71260.0,30.9,8005.067,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1992,0.1083,-71260.0,30.9,7871.1289,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1994,0.1119,-71260.0,30.9,8138.0904,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1996,0.1131,-71260.0,30.9,8224.6595,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1998,0.1124,-71260.0,30.9,8169.9508,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2000,0.1069,-71260.0,30.9,7772.11,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2002,0.1083,-71260.0,30.9,7870.3081,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2004,0.1099,-71260.0,30.9,7991.9011,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2006,0.1165,-71260.0,30.9,8471.3135,380235.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2008,0.1618,-53575.0,21.72,8796.15,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2010,0.1531,-53575.0,21.72,8325.4205,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2012,0.2317,-35093.0,21.72,8277.5843,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2014,0.2292,-35093.0,21.72,8188.3754,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2016,0.2505,-35093.0,21.72,8949.4547,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2018,0.2532,-35093.0,21.72,9048.0586,252328.0
+SPX,Base case,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2020,0.6435,-14601.0,12.75,9737.223,142066.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,2008,0.2619,-14954.0,1.0,4052.4585,24954.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Mar/Jun/Sep/Dec,1990,0.0928,-27620.0,1.0,2603.7518,37620.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,2008,0.1742,-16766.0,1.0,3230.8032,26766.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Jan/Apr/Jul/Oct,1990,0.1715,-19594.0,1.0,3391.7432,29594.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,2008,0.2001,-14533.0,1.0,3299.9349,24533.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",1.0,Feb/May/Aug/Nov,1990,0.0949,-31792.0,1.0,3090.9138,41792.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,2008,0.44,-14954.0,3.0,6804.5383,40839.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Mar/Jun/Sep/Dec,1990,0.0634,-64892.0,3.0,4148.8949,94892.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,2008,0.2403,-21935.0,3.0,5696.1607,51935.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Jan/Apr/Jul/Oct,1990,0.1958,-26647.0,3.0,5311.6261,56647.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,2008,0.159,-27597.0,3.0,4700.3353,57597.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",3.0,Feb/May/Aug/Nov,1990,0.1026,-43834.0,3.0,4576.7517,73834.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,2008,0.4528,-14954.0,4.13,7002.2469,52247.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Mar/Jun/Sep/Dec,1990,0.0451,-98936.0,5.0,4486.2067,148936.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,2008,0.2433,-22999.0,3.95,6027.7454,59548.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Jan/Apr/Jul/Oct,1990,0.1867,-29783.0,4.21,5650.2289,71917.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,2008,0.1412,-36482.0,5.0,5427.4775,86482.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",5.0,Feb/May/Aug/Nov,1990,0.0877,-57915.0,5.0,5083.6565,105876.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,2008,0.4528,-14954.0,4.13,7002.2469,52247.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Mar/Jun/Sep/Dec,1990,0.0313,-145337.0,8.0,4564.3787,225337.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,2008,0.2433,-22999.0,3.95,6027.7454,59548.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Jan/Apr/Jul/Oct,1990,0.1867,-29783.0,4.21,5650.2289,71917.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,2008,0.1238,-44230.0,8.0,5717.7907,124230.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",8.0,Feb/May/Aug/Nov,1990,0.075,-70974.0,8.0,5380.9764,150974.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,2008,0.4528,-14954.0,4.13,7002.2469,52247.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Mar/Jun/Sep/Dec,1990,0.0088,-640032.0,139.17,5633.8614,2031765.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,2008,0.2433,-22999.0,3.95,6027.7454,59548.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Jan/Apr/Jul/Oct,1990,0.1867,-29783.0,4.21,5650.2289,71917.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,2008,0.1162,-50307.0,12.75,6076.9648,177832.0
+SPX,Implied vol -10%,q_after_up,"Version 1: quarterly, catch up after an up quarter",inf,Feb/May/Aug/Nov,1990,0.0655,-89194.0,18.36,5894.4103,272802.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,2008,0.1713,-21264.0,1.0,3882.4997,31264.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,1.0,Monthly,1990,0.0804,-38652.0,1.0,3105.6838,48652.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,2008,0.2152,-32671.0,3.0,7039.9137,62671.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,3.0,Monthly,1990,0.0521,-84771.0,3.0,4427.3599,114771.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,2008,0.1927,-43927.0,5.0,8472.6216,93927.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,5.0,Monthly,1990,0.0355,-136440.0,5.0,4855.5391,186440.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,2008,0.1727,-52026.0,8.0,8990.2139,132026.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,8.0,Monthly,1990,0.1078,-75118.0,8.0,8128.5364,155118.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,2008,0.1548,-60256.0,18.7,9335.9301,215013.0
+SPX,Implied vol -10%,m_after_up,Monthly version 1: catch up after an up month,inf,Monthly,1990,0.1459,-60256.0,18.7,8798.2247,230030.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,2008,0.06,-19550.0,1.0,1208.1224,29550.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,1.0,Monthly,1990,0.0402,-36958.0,1.0,1484.9989,46958.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,2008,0.0919,-41836.0,3.0,3884.8353,71836.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,3.0,Monthly,1990,0.0249,-95045.0,3.0,2367.6366,125045.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,2008,0.1221,-47816.0,5.0,5930.7343,97816.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,5.0,Monthly,1990,0.0249,-135117.0,5.0,3385.6074,185117.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,2008,0.1112,-63466.0,8.0,7143.4747,143466.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,8.0,Monthly,1990,0.0173,-209739.0,8.0,3639.5232,289739.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,2008,0.1096,-70370.0,26.84,7792.0708,309023.0
+SPX,Implied vol -10%,m_skip,Monthly version 2: sell only after an up month,inf,Monthly,1990,0.0697,-100211.0,46.49,7073.1284,565127.0

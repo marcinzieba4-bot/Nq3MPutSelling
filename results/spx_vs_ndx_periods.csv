@@ -1,0 +1,5 @@
+index,cadence,periods,iv_at_entry,premium_pct,pnl_per_period_pct,pnl_per_year_usd,share_itm,share_hedged,hedge_pnl_when_used_pct,worst_period_pct,move_sd_pct,pnl_per_move_sd
+NDX,quarterly,146,0.2468,0.0477,0.01,4006.2667,0.3014,0.4521,-0.0137,-0.0821,0.1291,0.0776
+NDX,monthly,442,0.2265,0.0253,0.0023,2776.9305,0.3597,0.2805,-0.0096,-0.0835,0.0693,0.0334
+SPX,quarterly,146,0.1826,0.0351,0.0102,4084.3486,0.2808,0.3425,-0.0159,-0.0718,0.083,0.1231
+SPX,monthly,442,0.1665,0.0185,0.0045,5427.8881,0.3733,0.1561,-0.003,-0.0917,0.0483,0.0937
