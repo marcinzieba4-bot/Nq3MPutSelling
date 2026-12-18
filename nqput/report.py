@@ -699,6 +699,8 @@ def _h5_section(h5: dict) -> list[str]:
         L.extend(_ideas_section(h5["ideas"]))
     if "catchup" in h5:
         L.extend(_catchup_section(h5["catchup"]))
+    if "mix" in h5:
+        L.extend(_mix_section(h5["mix"]))
     return L
 
 
@@ -1006,6 +1008,103 @@ def _catchup_section(cu: dict) -> list[str]:
       "[`results/catchup_robustness.csv`](../results/catchup_robustness.csv), "
       "[`results/catchup_crash_2000_03.csv`](../results/catchup_crash_2000_03.csv), "
       "[`results/catchup_skip_2000_03.csv`](../results/catchup_skip_2000_03.csv).\n")
+    return L
+
+
+def _mix_tldr(mx: dict) -> str:
+    rec, m, m8 = mx["1990"]["recovery"].set_index("id"), mx["1990"]["mixes"].set_index("id"), mx["2008"]["mixes"].set_index("id")
+    c = mx["1990"]["corr"]["monthly_pnl"]
+    return (f"11. **Recovery times and mixing versions (section 9.7).** Since 1990 the longest stretch below an old "
+            f"P&L high was {rec.loc['fixed', 'longest_years']:.1f} years at fixed size, "
+            f"{rec.loc['v1', 'longest_years']:.1f} for version 1 (catch up after an up quarter) and "
+            f"{rec.loc['m2', 'longest_years']:.1f} for the monthly versions. Two rules on the same puts move together "
+            f"(monthly P&L correlation {c.loc['v1', 'v2']:.2f}); different roll dates diversify "
+            f"({c.loc['v1', 'v1_jan']:.2f}-{c.loc['v1', 'v1_feb']:.2f}). Best mix: half version 1 spread over the three "
+            f"quarterly calendars, half monthly version 2: Calmar {m.loc['ladder+m2', 'calmar']:.2f} from 1990 and "
+            f"{m8.loc['ladder+m2', 'calmar']:.2f} from 2008, longest stretch below the high "
+            f"{m.loc['ladder+m2', 'longest_years']:.1f} years.")
+
+
+def _mix_section(mx: dict) -> list[str]:
+    """mx = {"1990": {...}, "2008": {...}} from nqput.mix: recovery tables, correlations, mixes."""
+    L: list[str] = []
+    w = L.append
+    money = lambda v: _usd(v)
+    f2 = lambda v: f"{v:.2f}"
+    yrs = lambda v: f"{v:.1f} yrs"
+    a, b = mx["1990"], mx["2008"]
+    w("### 9.7 Recovery times, and running several versions together\n")
+    w("Each version is one book of $100k base notional with its own loss ledger (its catch-up only sees its own "
+      "losses), not reinvested, ATM put with the -5% hedge to expiry unless noted; daily marked P&L from "
+      f"{a['books']['pnl'].index[0]:%d %b %Y} (and from {b['books']['pnl'].index[0]:%d %b %Y}) to "
+      f"{a['books']['pnl'].index[-1]:%d %b %Y}. *Below the old high* = total P&L under its highest level so far; "
+      "the stretch ends the day P&L is back at that high. *Loss campaign* = periods from the first loss until the "
+      "cumulated loss is won back.\n")
+    rec = a["recovery"].set_index("id")
+    rec8 = b["recovery"].set_index("id")
+    rows = []
+    for sid, r in rec.iterrows():
+        r8 = rec8.loc[sid]
+        rows.append({"Version": r.label, "Calmar 1990+ / 2008+": f"{r.calmar:.2f} / {r8.calmar:.2f}",
+                     "Worst drawdown": money(r.max_drawdown),
+                     "Longest below old high, 1990+": f"{r.longest_years:.1f} yrs ({r.longest_from:%b %Y} to "
+                     f"{r.longest_to:%b %Y})" if pd.notna(r.longest_to) else f"{r.longest_years:.1f} yrs (open)",
+                     "Longest, 2008+": yrs(r8.longest_years),
+                     "Drawdowns > $10k": int(r.deep_drawdowns), "... median length": f"{r.deep_median_months:.0f} months",
+                     "... over 1 year": int(r.deep_over_1y),
+                     "Longest loss campaign": f"{int(r.longest_campaign_periods)} "
+                     + ("months" if sid.startswith("m") else "quarters")})
+    w("**Recovery times** (drawdown counts and lengths from 1990):\n")
+    w(_md_table(pd.DataFrame(rows)) + "\n")
+    c = a["corr"]["monthly_pnl"]
+    names = {"fixed": "Fixed", "v1": "V1 Mar", "v1_jan": "V1 Jan", "v1_feb": "V1 Feb", "v2": "V2", "v2_cap": "V2 cap",
+             "m1": "Monthly V1", "m2": "Monthly V2"}
+    cc = c.rename(index=names, columns=names).reset_index().rename(columns={"index": ""})
+    w("**Correlation of monthly P&L, from 1990** (V1 = sell every quarter, catch up after an up quarter; V2 = sell "
+      "only after an up quarter; Mar/Jan/Feb = roll calendar):\n")
+    w(_md_table(cc, {k: f2 for k in names.values()}) + "\n")
+    m, m8 = a["mixes"].set_index("id"), b["mixes"].set_index("id")
+    rows = []
+    for mid, r in m.iterrows():
+        r8 = m8.loc[mid]
+        rows.append({"Mix (total base $100k)": r.label,
+                     "Calmar 1990+": r.calmar, "Its parts, 1990+: best / average": f"{r.best_component_calmar:.2f} / "
+                     f"{r.avg_component_calmar:.2f}", "Calmar 2008+": r8.calmar,
+                     "Its parts, 2008+: best / average": f"{r8.best_component_calmar:.2f} / {r8.avg_component_calmar:.2f}",
+                     "Worst drawdown vs its parts": f"{100 * r.dd_ratio:.0f}% / {100 * r8.dd_ratio:.0f}%",
+                     "Longest below old high, 1990+ / 2008+": f"{r.longest_years:.1f} / {r8.longest_years:.1f} yrs"})
+    w("**Running versions together.** *Worst drawdown vs its parts* = the mix's worst drawdown as a % of the "
+      "weighted sum of its parts' worst drawdowns (100% = no diversification), from 1990 / from 2008:\n")
+    w(_md_table(pd.DataFrame(rows), {"Calmar 1990+": f2, "Calmar 2008+": f2}) + "\n")
+    f, v1, m1, m2 = rec.loc["fixed"], rec.loc["v1"], rec.loc["m1"], rec.loc["m2"]
+    lm, lm8 = m.loc["ladder+m2"], m8.loc["ladder+m2"]
+    lad, lad8 = m.loc["ladder"], m8.loc["ladder"]
+    w(f"* **Catching up shortens recovery a lot.** Fixed size stayed below its March 2000 high for "
+      f"{f.longest_years:.1f} years (until {f.longest_to:%b %Y}); version 1 for {v1.longest_years:.1f} years (until "
+      f"{v1.longest_to:%b %Y}). Since 2008 the longest stretch on the Mar/Jun/Sep/Dec calendar was about "
+      f"{rec8.loc['v1', 'longest_years']:.0f} years (2011-13), with or without catching up.")
+    yrs = (f"{m1.longest_years:.1f} years for both" if f"{m1.longest_years:.1f}" == f"{m2.longest_years:.1f}"
+           else f"{m1.longest_years:.1f} and {m2.longest_years:.1f} years")
+    w(f"* **Monthly versions recover fastest:** longest stretch below the high {yrs} since "
+      f"1990, typical drawdown over in about {m2.deep_median_months:.0f} months, only {int(m2.deep_over_1y)} longer than "
+      f"a year. The price is deeper drawdowns ({money(m2.max_drawdown)} for monthly version 2) and larger sizes.")
+    w(f"* **Two rules on the same puts barely diversify:** monthly P&L correlation {c.loc['v1', 'v2']:.2f} (version 1 "
+      f"and 2, same calendar), {c.loc['m1', 'm2']:.2f} (the two monthly versions), {c.loc['v1', 'fixed']:.2f} (version "
+      f"1 and fixed size). **Different roll dates do:** {c.loc['v1', 'v1_jan']:.2f}-{c.loc['v1', 'v1_feb']:.2f} between "
+      f"version 1 on different calendars, {c.loc['v1', 'm2']:.2f} between version 1 and monthly version 2.")
+    w(f"* **Spreading version 1 over the three calendars** gives up the lucky Mar/Jun/Sep/Dec result from 1990 "
+      f"(Calmar {lad.calmar:.2f} against {lad.best_component_calmar:.2f}) but is better than the average calendar "
+      f"({lad.avg_component_calmar:.2f}), and from 2008 it beats every single calendar ({lad8.calmar:.2f} against "
+      f"{lad8.best_component_calmar:.2f}). Its worst drawdown is {100 * lad.dd_ratio:.0f}% / {100 * lad8.dd_ratio:.0f}% "
+      "of the parts'.")
+    w(f"* **Best mix tested: half version 1 spread over the three quarterly calendars, half monthly version 2.** Calmar "
+      f"{lm.calmar:.2f} from 1990 and {lm8.calmar:.2f} from 2008, at or above its best part in both; worst drawdown "
+      f"{100 * lm.dd_ratio:.0f}% / {100 * lm8.dd_ratio:.0f}% of its parts'; longest stretch below the old high "
+      f"{lm.longest_years:.1f} years from 1990 (version 1 alone {v1.longest_years:.1f}).")
+    w("* Files: [`results/mix_recovery.csv`](../results/mix_recovery.csv), "
+      "[`results/mix_combinations.csv`](../results/mix_combinations.csv), "
+      "[`results/mix_correlation.csv`](../results/mix_correlation.csv), "
+      "[`results/mix_weekly_pnl.csv`](../results/mix_weekly_pnl.csv).\n")
     return L
 
 
@@ -1418,6 +1517,9 @@ def _markdown(df, ctx, runs, grid, grid01, pt, sy, sens, lad, cal, pao, snap, ca
     if "catchup" in camp.get("h5", {}):
         L[-1] = L[-1].rstrip("\n")
         w(_catchup_tldr(camp["h5"]["catchup"]) + "\n")
+    if "mix" in camp.get("h5", {}):
+        L[-1] = L[-1].rstrip("\n")
+        w(_mix_tldr(camp["h5"]["mix"]) + "\n")
     w("## 1. What was tested\n")
     w("* **Trade.** At the close of each quarterly NQ expiry (3rd Friday of Mar/Jun/Sep/Dec), sell the put that expires "
       "at the next quarterly expiry (~13 weeks) with the **strike at the futures price (ATM-forward)**. Hold it to expiry. "

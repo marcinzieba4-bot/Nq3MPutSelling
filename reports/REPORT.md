@@ -15,6 +15,7 @@
 8. **From 2008, winning back every loss in one quarter (section 9).** On $100k of base notional, not reinvested: a normal quarter that expires OTM pays about $4,216; total P&L $242,680 (fixed size: $151,765). The worst cumulated loss was -$53,140 at an expiry and -$104,425 inside a quarter, holding up to 7.9x size ($793,846 of notional).
 9. **Combined with the NQ pyramid strategy in one account (section 10).** Per $100k pyramid unit plus 1-2 put units (-5% hedge, recovery rule): Calmar 0.43 alone, 0.47-0.50 combined, with $85,366-$95,197 a year instead of $75,535. The pyramid holds little NQ when the market is down, so one account needs 19-24% less capital than two. Profit per dollar of peak capital does not improve (36% alone, 35% and 32% combined), and in choppy corrections (2010, 2015-16, 2025) both lose together. The longest stretch below an old P&L high shrinks from 3.6 to 2.5 years (pyramid + 2 put units).
 10. **Time the catch-up trade (section 9.6).** Keep selling every quarter, but make the bigger catch-up trade only after NQ has risen for a quarter. With the -5% hedge, over 48 start-year and calendar tests: median Calmar 0.26 against 0.20 at fixed size and 0.19 catching up at once; worst day -$48,189 instead of -$131,230, at most 11x size. It is still a martingale: with implied vol 10% below the model it needed up to 45x. Selling only after an up quarter (and catching up then) was worse: worst day -$259,738, up to 36x.
+11. **Recovery times and mixing versions (section 9.7).** Since 1990 the longest stretch below an old P&L high was 9.6 years at fixed size, 3.4 for version 1 (catch up after an up quarter) and 1.3 for the monthly versions. Two rules on the same puts move together (monthly P&L correlation 0.84); different roll dates diversify (0.36-0.46). Best mix: half version 1 spread over the three quarterly calendars, half monthly version 2: Calmar 0.28 from 1990 and 0.41 from 2008, longest stretch below the high 1.7 years.
 
 ## 1. What was tested
 
@@ -708,6 +709,54 @@ A put is sold every period. After a loss the recovery rule sizes one trade so th
 | 2003-07-18 | yes | 1.0x | -$1,537 | -$7,758 | -$1,537 | -$1,817 |
 
 * Full results: [`results/catchup_summary.csv`](../results/catchup_summary.csv) (every strike, hedge and timing), [`results/catchup_study.csv`](../results/catchup_study.csv), [`results/catchup_robustness.csv`](../results/catchup_robustness.csv), [`results/catchup_crash_2000_03.csv`](../results/catchup_crash_2000_03.csv), [`results/catchup_skip_2000_03.csv`](../results/catchup_skip_2000_03.csv).
+
+### 9.7 Recovery times, and running several versions together
+
+Each version is one book of $100k base notional with its own loss ledger (its catch-up only sees its own losses), not reinvested, ATM put with the -5% hedge to expiry unless noted; daily marked P&L from 16 Mar 1990 (and from 20 Mar 2008) to 18 Sep 2026. *Below the old high* = total P&L under its highest level so far; the stretch ends the day P&L is back at that high. *Loss campaign* = periods from the first loss until the cumulated loss is won back.
+
+**Recovery times** (drawdown counts and lengths from 1990):
+
+| Version | Calmar 1990+ / 2008+ | Worst drawdown | Longest below old high, 1990+ | Longest, 2008+ | Drawdowns > $10k | ... median length | ... over 1 year | Longest loss campaign |
+|---|---|---|---|---|---|---|---|---|
+| Fixed size, quarterly | 0.16 / 0.40 | $25,556 | 9.6 yrs (Mar 2000 to Oct 2009) | 1.9 yrs | 8 | 17 months | 5 | 22 quarters |
+| Version 1: quarterly, catch up after an up quarter | 0.27 / 0.39 | $25,939 | 3.4 yrs (Mar 2000 to Aug 2003) | 1.9 yrs | 13 | 13 months | 7 | 14 quarters |
+| Version 1 on Jan/Apr/Jul/Oct | 0.12 / 0.17 | $49,855 | 4.4 yrs (Jan 1999 to Jun 2003) | 1.2 yrs | 9 | 15 months | 5 | 23 quarters |
+| Version 1 on Feb/May/Aug/Nov | 0.19 / 0.31 | $38,648 | 3.4 yrs (Mar 2000 to Aug 2003) | 1.4 yrs | 7 | 8 months | 3 | 14 quarters |
+| Version 2: quarterly, sell only after an up quarter | 0.22 / 0.24 | $28,580 | 2.8 yrs (Mar 2000 to Jan 2003) | 2.0 yrs | 14 | 12 months | 7 | 14 quarters |
+| Version 2 with the delta cap | 0.13 / 0.33 | $50,976 | 3.2 yrs (Mar 2000 to May 2003) | 1.6 yrs | 11 | 16 months | 7 | 13 quarters |
+| Monthly version 1: catch up after an up month | 0.14 / 0.45 | $80,111 | 1.3 yrs (Jul 2000 to Nov 2001) | 0.8 yrs | 25 | 5 months | 1 | 16 months |
+| Monthly version 2: sell only after an up month | 0.19 / 0.28 | $57,190 | 1.3 yrs (Jul 2000 to Oct 2001) | 0.8 yrs | 27 | 5 months | 1 | 16 months |
+
+**Correlation of monthly P&L, from 1990** (V1 = sell every quarter, catch up after an up quarter; V2 = sell only after an up quarter; Mar/Jan/Feb = roll calendar):
+
+|  | Fixed | V1 Mar | V1 Jan | V1 Feb | V2 | V2 cap | Monthly V1 | Monthly V2 |
+|---|---|---|---|---|---|---|---|---|
+| Fixed | 1.00 | 0.89 | 0.41 | 0.45 | 0.71 | 0.47 | 0.50 | 0.42 |
+| V1 Mar | 0.89 | 1.00 | 0.36 | 0.46 | 0.84 | 0.47 | 0.41 | 0.34 |
+| V1 Jan | 0.41 | 0.36 | 1.00 | 0.44 | 0.32 | 0.44 | 0.42 | 0.35 |
+| V1 Feb | 0.45 | 0.46 | 0.44 | 1.00 | 0.45 | 0.47 | 0.45 | 0.36 |
+| V2 | 0.71 | 0.84 | 0.32 | 0.45 | 1.00 | 0.60 | 0.26 | 0.23 |
+| V2 cap | 0.47 | 0.47 | 0.44 | 0.47 | 0.60 | 1.00 | 0.27 | 0.21 |
+| Monthly V1 | 0.50 | 0.41 | 0.42 | 0.45 | 0.26 | 0.27 | 1.00 | 0.75 |
+| Monthly V2 | 0.42 | 0.34 | 0.35 | 0.36 | 0.23 | 0.21 | 0.75 | 1.00 |
+
+**Running versions together.** *Worst drawdown vs its parts* = the mix's worst drawdown as a % of the weighted sum of its parts' worst drawdowns (100% = no diversification), from 1990 / from 2008:
+
+| Mix (total base $100k) | Calmar 1990+ | Its parts, 1990+: best / average | Calmar 2008+ | Its parts, 2008+: best / average | Worst drawdown vs its parts | Longest below old high, 1990+ / 2008+ |
+|---|---|---|---|---|---|---|
+| Version 1 on all three quarterly calendars (1/3 each) | 0.22 | 0.27 / 0.19 | 0.49 | 0.39 / 0.29 | 80% / 53% | 3.3 / 1.3 yrs |
+| Version 1 + monthly version 1 (1/2 each) | 0.18 | 0.27 / 0.21 | 0.52 | 0.45 / 0.42 | 97% / 81% | 1.6 / 1.5 yrs |
+| Version 1 + monthly version 2 (1/2 each) | 0.28 | 0.27 / 0.23 | 0.35 | 0.39 / 0.34 | 75% / 90% | 1.6 / 1.5 yrs |
+| Version 1 + version 2 with delta cap (1/2 each) | 0.25 | 0.27 / 0.20 | 0.40 | 0.39 / 0.36 | 71% / 90% | 3.3 / 1.8 yrs |
+| Monthly version 1 + monthly version 2 (1/2 each) | 0.21 | 0.19 / 0.16 | 0.39 | 0.45 / 0.37 | 78% / 91% | 1.3 / 0.8 yrs |
+| Version 1 ladder (1/6 each calendar) + monthly version 2 (1/2) | 0.28 | 0.27 / 0.19 | 0.41 | 0.39 / 0.29 | 65% / 67% | 1.7 / 1.5 yrs |
+
+* **Catching up shortens recovery a lot.** Fixed size stayed below its March 2000 high for 9.6 years (until Oct 2009); version 1 for 3.4 years (until Aug 2003). Since 2008 the longest stretch on the Mar/Jun/Sep/Dec calendar was about 2 years (2011-13), with or without catching up.
+* **Monthly versions recover fastest:** longest stretch below the high 1.3 years for both since 1990, typical drawdown over in about 5 months, only 1 longer than a year. The price is deeper drawdowns ($57,190 for monthly version 2) and larger sizes.
+* **Two rules on the same puts barely diversify:** monthly P&L correlation 0.84 (version 1 and 2, same calendar), 0.75 (the two monthly versions), 0.89 (version 1 and fixed size). **Different roll dates do:** 0.36-0.46 between version 1 on different calendars, 0.34 between version 1 and monthly version 2.
+* **Spreading version 1 over the three calendars** gives up the lucky Mar/Jun/Sep/Dec result from 1990 (Calmar 0.22 against 0.27) but is better than the average calendar (0.19), and from 2008 it beats every single calendar (0.49 against 0.39). Its worst drawdown is 80% / 53% of the parts'.
+* **Best mix tested: half version 1 spread over the three quarterly calendars, half monthly version 2.** Calmar 0.28 from 1990 and 0.41 from 2008, at or above its best part in both; worst drawdown 65% / 67% of its parts'; longest stretch below the old high 1.7 years from 1990 (version 1 alone 3.4).
+* Files: [`results/mix_recovery.csv`](../results/mix_recovery.csv), [`results/mix_combinations.csv`](../results/mix_combinations.csv), [`results/mix_correlation.csv`](../results/mix_correlation.csv), [`results/mix_weekly_pnl.csv`](../results/mix_weekly_pnl.csv).
 
 ## 10. Combined with the NQ pyramid strategy (one account)
 

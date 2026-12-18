@@ -17,7 +17,7 @@ import pandas as pd
 
 from nqput import analysis as A
 from nqput import combo
-from nqput import catchup, ideas
+from nqput import catchup, ideas, mix
 from nqput.backtest import MarketParams
 from nqput.data import download_all, load_market_data
 from nqput.volmodel import VolParams
@@ -156,6 +156,8 @@ def main() -> None:
     cu["episode"].to_csv(RES / "catchup_crash_2000_03.csv", index=False)
     cu["skip_episode"].to_csv(RES / "catchup_skip_2000_03.csv", index=False)
     h5["catchup"] = cu
+    # recovery times of the versions, and running several together
+    h5["mix"] = mix.run(df, vp, mp, RES)
     camp["h5"] = h5
 
     if (PYRAMID / "equity_daily.csv").exists():
