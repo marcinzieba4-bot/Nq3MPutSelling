@@ -752,7 +752,8 @@ def calmar_by_test(df: pd.DataFrame, vp: VolParams, mp: MarketParams, base: floa
 
 
 # ----------------------------------------------------------------------------- reinvesting after successful series
-def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_frac: float, reinvest: bool) -> dict:
+def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_frac: float, reinvest: bool,
+                 up_filter: bool = False) -> dict:
     """Account-level simulation. Base notional = base_frac x account; with `reinvest` the base is reset to
     base_frac x equity whenever a quarter ends at a new equity high (a series fully won back), and stays
     fixed during a losing series. Margin (u.margin_frac of notional) caps the size; equity <= 0 is ruin."""
@@ -767,6 +768,8 @@ def run_reinvest(units: list[UnitCycle], recover: bool, capital: float, base_fra
         deficit = max(0.0, hwm - E)
         m = 1.0 + deficit / (base * max(u.premium_frac, 1e-4)) if recover else 1.0
         m = max(0.0, min(m, E / (base * u.margin_frac) if E > 0 else 0.0))
+        if up_filter and not c.prev_up:
+            m = 0.0
         eq = E + np.cumsum(m * base * u.ret)
         if (eq <= 0).any():
             k = int(np.argmax(eq <= 0))

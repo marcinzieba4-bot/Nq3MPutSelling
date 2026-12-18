@@ -531,6 +531,49 @@ Baseline: the -5% hedge kept to expiry, base = 1x a $100k account, reinvesting a
 * **Switching to stocks after the market falls 40% (from its 52-week high)** buys too early in a long bear market: it helped a little after 2008-09 but wiped out two of the three 1990 tests in 2001-02, protective put or not. The -5% hedge is already delta-neutral in a crash; going long re-adds the risk it removed.
 * Full results: [`results/improvement_study.csv`](../results/improvement_study.csv).
 
+### 9.5 Only after an up quarter, monthly puts, OTM puts (all with the -5% hedge)
+
+Every variant keeps the delta hedge from 5% below the strike until expiry, on $100k of notional at a time, not reinvested (dollar Calmar = profit per year / worst drawdown). *Only if NQ rose*: sell only when the Nasdaq-100 closed higher at the roll than at the previous roll; otherwise stay flat until the next roll. *Monthly*: a 1-month put sold at each monthly expiry (3rd Friday), so there is one test per start year instead of three roll calendars. *OTM*: the strike is that % below the futures price; the hedge still starts 5% below the strike, except in the 'hedge from 5% below entry' row, where it starts at the same NQ level as for the ATM put. 'Median of calendars' is over the three quarterly calendars (one value for monthly). The first row of each table is the baseline of section 9.2; win rates are since 1990, on Mar/Jun/Sep/Dec or monthly.
+
+**Fixed size:**
+
+| Variant | Win rate | Profit / yr from 2008 | Calmar from 2008 (median of calendars) | Calmar from 1990 (median of calendars) | Worst day, any test |
+|---|---|---|---|---|---|
+| ATM, quarterly (baseline) | 55% | $5,204 | 0.35 | 0.11 | -$29,770 |
+| ATM, quarterly, only if NQ rose last quarter | 58% | $3,440 | 0.26 | 0.17 | -$31,883 |
+| 2.5% OTM, quarterly | 68% | $3,760 | 0.21 | 0.14 | -$33,684 |
+| 5% OTM, quarterly | 77% | $3,599 | 0.29 | 0.11 | -$34,711 |
+| 10% OTM, quarterly | 88% | $3,527 | 0.20 | 0.11 | -$41,467 |
+| 5% OTM, quarterly, hedge from 5% below entry | 60% | $2,938 | 0.24 | 0.10 | -$24,084 |
+| 5% OTM, quarterly, only if NQ rose last quarter | 79% | $2,085 | 0.23 | 0.19 | -$21,714 |
+| ATM, monthly | 64% | $5,020 | 0.18 | 0.04 | -$64,508 |
+| ATM, monthly, only if NQ rose last month | 68% | $4,075 | 0.26 | 0.11 | -$25,840 |
+| 2.5% OTM, monthly | 77% | $3,830 | 0.18 | 0.05 | -$63,507 |
+| 5% OTM, monthly | 86% | $3,796 | 0.21 | 0.07 | -$52,795 |
+
+**Recovery rule:**
+
+| Variant | Win rate | Profit / yr from 2008 | Calmar from 2008 (median of calendars) | Calmar from 1990 (median of calendars) | Worst day, any test | Biggest size | Reinvested account wiped out |
+|---|---|---|---|---|---|---|---|
+| ATM, quarterly (baseline) | 55% | $10,133 | 0.24 | 0.07 | -$131,230 | 18x | no |
+| ATM, quarterly, only if NQ rose last quarter | 58% | $6,785 | 0.24 | 0.22 | -$259,738 | 36x | 2 test(s) |
+| 2.5% OTM, quarterly | 68% | $8,923 | 0.27 | 0.11 | -$169,241 | 16x | 1 test(s) |
+| 5% OTM, quarterly | 77% | $7,691 | 0.26 | 0.04 | -$225,771 | 28x | no |
+| 10% OTM, quarterly | 88% | $5,533 | 0.21 | 0.11 | -$163,651 | 23x | 1 test(s) |
+| 5% OTM, quarterly, hedge from 5% below entry | 60% | $6,347 | 0.30 | 0.07 | -$86,583 | 9x | no |
+| 5% OTM, quarterly, only if NQ rose last quarter | 79% | $4,796 | 0.28 | 0.17 | -$80,104 | 15x | no |
+| ATM, monthly | 64% | $17,005 | 0.13 | 0.01 | -$1,451,354 | 220x | no |
+| ATM, monthly, only if NQ rose last month | 68% | $11,218 | 0.28 | 0.18 | -$56,906 | 23x | no |
+| 2.5% OTM, monthly | 77% | $12,293 | 0.12 | 0.00 | -$5,357,489 | 996x | 1 test(s) |
+| 5% OTM, monthly | 86% | $8,679 | 0.08 | 0.00 | -$5,494,101 | 665x | 1 test(s) |
+
+* **Only after an up quarter: not worth it.** On average the quarters it skips were the better ones. Since 1990, hedged ATM quarters sold after a down quarter made $1,073 on average per $100k (premium $5,866), against $902 after an up quarter (premium $4,285): implied vol is higher after a fall. At fixed size profit fell by about a third. Calmar was lower on 3 of 3 calendars from 2008; from 1990 it was higher on 2 of 3, because the filter sat out part of the 2000-02 crash, and lower on the other. With the recovery rule it is dangerous: skipped quarters leave the loss open, so it was won back later at bigger sizes; in a $100k account margin capped those sizes, the loss was still open in January 2020, and the put sold then at 6.8x the account wiped it out in the March 2020 crash (2020-03-16, Jan/Apr/Jul/Oct calendar).
+* **Monthly puts: no.** From 2008 they collected more premium ($26,737 a year per $100k against $16,866 for the quarterly put) but made about the same profit ($5,020 against $5,204): the extra premium went out again in put payouts, because a 1-month put is hit by every sharp monthly drop. The worst day from 1990 was -$64,508 against -$29,770 at worst for the quarterly put, and with the recovery rule the size reached 220x.
+* **Monthly with 'only if NQ rose last month' is the one place the filter works:** months sold after a down month made -$19 on average, against $371 after an up month. It lifts monthly puts to a Calmar of 0.26 from 2008 at fixed size, within the quarterly put's range (0.19-0.40 across calendars) but below its median of 0.35; from 1990 it ties the quarterly median (0.11). With the recovery rule it needs up to 23x size.
+* **OTM puts: no.** They win more often (55% ATM, 77% at 5% OTM, 88% at 10% OTM, since 1990) but earn less, and Calmar from 2008 fell from 0.35 to 0.20-0.29 at fixed size; from 1990 it is about the same. With the recovery rule the smaller premium needs bigger multiples (up to 28x). Starting the hedge at the ATM level (5% OTM, hedge from 5% below entry) shrinks the recovery rule's worst day from -$131,230 to -$86,583, but profit from 2008 falls from $10,133 to $6,347 a year.
+* **Nothing here beats the baseline** (ATM, quarterly, -5% hedge to expiry) at fixed size from 2008; from 1990 the filtered variants score higher on some calendars and lower on others.
+* Full results: [`results/ideas_study.csv`](../results/ideas_study.csv), [`results/ideas_summary.csv`](../results/ideas_summary.csv), [`results/ideas_after_up_down.csv`](../results/ideas_after_up_down.csv).
+
 ## 10. Combined with the NQ pyramid strategy (one account)
 
 The pyramid study (repo NQPyramidingUP, its chosen version: buy when NQ has recovered 70% of a 5% pullback, add a unit every +1% with a 1% stop on each, sell everything at +20%, and sell 20-delta 7-day calls against every contract) is long only while NQ rallies. After a fall it is stopped out and sits flat, so it needs little capital exactly when the puts here need the most. In one account, one strategy's spare capital can carry the other's need.

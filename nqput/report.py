@@ -695,6 +695,8 @@ def _h5_section(h5: dict) -> list[str]:
       f"{cm[(cm.variant == 'Hedge from -5% to expiry') & (cm.start_year == 1990)].calmar.max():.2f}.\n")
     L.extend(_reinvest_section(h5["reinvest"]))
     L.extend(_improve_section(h5["improve"]))
+    if "ideas" in h5:
+        L.extend(_ideas_section(h5["ideas"]))
     return L
 
 
@@ -735,6 +737,96 @@ def _improve_section(im: pd.DataFrame) -> list[str]:
       "market: it helped a little after 2008-09 but wiped out two of the three 1990 tests in 2001-02, protective put "
       "or not. The -5% hedge is already delta-neutral in a crash; going long re-adds the risk it removed.")
     w("* Full results: [`results/improvement_study.csv`](../results/improvement_study.csv).\n")
+    return L
+
+
+def _ideas_section(ideas: dict) -> list[str]:
+    t, sm, ud = ideas["table"], ideas["summary"], ideas["updown"]
+    L: list[str] = []
+    w = L.append
+    w("### 9.5 Only after an up quarter, monthly puts, OTM puts (all with the -5% hedge)\n")
+    w("Every variant keeps the delta hedge from 5% below the strike until expiry, on $100k of notional at a time, "
+      "not reinvested (dollar Calmar = profit per year / worst drawdown). *Only if NQ rose*: sell only when the "
+      "Nasdaq-100 closed higher at the roll than at the previous roll; otherwise stay flat until the next roll. "
+      "*Monthly*: a 1-month put sold at each monthly expiry (3rd Friday), so there is one test per start year "
+      "instead of three roll calendars. *OTM*: the strike is that % below the futures price; the hedge still starts "
+      "5% below the strike, except in the 'hedge from 5% below entry' row, where it starts at the same NQ level as "
+      "for the ATM put. 'Median of calendars' is over the three quarterly calendars (one value for monthly). The first row of each "
+      "table is the baseline of section 9.2; win rates are since 1990, on Mar/Jun/Sep/Dec or monthly.\n")
+    b = sm.set_index(["idea", "sizing"])
+    money = lambda v: _usd(v)
+    for sz in ("Fixed size", "Recovery rule"):
+        x = sm[sm.sizing == sz].copy()
+        x["wiped"] = x.wiped_2008 + x.wiped_1990
+        x["worst_day"] = x[["worst_day_any_cal_2008", "worst_day_any_cal_1990"]].min(axis=1)
+        x["max_size"] = x[["max_size_2008", "max_size_1990"]].max(axis=1)
+        cols = {"label": "Variant", "win_rate_1990": "Win rate", "pnl_per_year_2008": "Profit / yr from 2008",
+                "calmar_median_2008": "Calmar from 2008 (median of calendars)",
+                "calmar_median_1990": "Calmar from 1990 (median of calendars)",
+                "worst_day": "Worst day, any test"}
+        if sz == "Recovery rule":
+            cols.update({"max_size": "Biggest size", "wiped": "Reinvested account wiped out"})
+        x = x[list(cols)].rename(columns=cols)
+        w(f"**{sz}:**\n")
+        fmt = {"Win rate": lambda v: f"{100 * v:.0f}%", "Profit / yr from 2008": money,
+               "Calmar from 2008 (median of calendars)": lambda v: f"{v:.2f}",
+               "Calmar from 1990 (median of calendars)": lambda v: f"{v:.2f}", "Worst day, any test": money,
+               "Biggest size": lambda v: f"{v:.0f}x", "Reinvested account wiped out": lambda v: f"{int(v)} test(s)" if v else "no"}
+        w(_md_table(x, fmt) + "\n")
+
+    u = ud.set_index(["cadence", "prev_up"])
+    q_dn, q_up = u.loc[("quarterly", False)], u.loc[("quarterly", True)]
+    m_dn, m_up = u.loc[("monthly", False)], u.loc[("monthly", True)]
+    f = t[t.sizing == "Fixed size"].set_index(["idea", "calendar", "start_year"])
+    cals = ["Mar/Jun/Sep/Dec", "Jan/Apr/Jul/Oct", "Feb/May/Aug/Nov"]
+    worse08 = sum(f.loc[("up_only", c, 2008), "calmar"] < f.loc[("base", c, 2008), "calmar"] for c in cals)
+    worse90 = sum(f.loc[("up_only", c, 1990), "calmar"] < f.loc[("base", c, 1990), "calmar"] for c in cals)
+    rec = t[(t.sizing == "Recovery rule") & (t.idea == "up_only")]
+    wiped = sorted(set(rec.reinv_ruined.dropna().astype(str)) - {""})
+    w(f"* **Only after an up quarter: not worth it.** On average the quarters it skips were the better ones. Since "
+      f"1990, hedged ATM quarters sold after a down quarter made {money(q_dn.avg_pnl)} on average per $100k (premium "
+      f"{money(q_dn.avg_premium)}), against {money(q_up.avg_pnl)} after an up quarter (premium {money(q_up.avg_premium)}): "
+      f"implied vol is higher after a fall. At fixed size profit fell by about a third. Calmar was lower on "
+      f"{worse08} of 3 calendars from 2008; from 1990 it was higher on {3 - worse90} of 3, because the filter sat out "
+      f"part of the 2000-02 crash, and lower on the other. With the recovery rule it is "
+      f"dangerous: skipped quarters leave the loss open, so it was won back later at bigger sizes; in a $100k account "
+      f"margin capped those sizes, the loss was still open in January 2020, and the put sold then at 6.8x the account "
+      f"wiped it out in the March 2020 crash ({', '.join(wiped)}, Jan/Apr/Jul/Oct calendar).")
+    bm, bq = b.loc[("m_atm", "Fixed size")], b.loc[("base", "Fixed size")]
+    q08 = t[(t.idea == "base") & (t.sizing == "Fixed size") & (t.start_year == 2008)].calmar
+    qlo, qhi = q08.min(), q08.max()
+    mf = t[(t.idea == "m_atm") & (t.sizing == "Fixed size") & (t.start_year == 2008)].iloc[0]
+    qf = t[(t.idea == "base") & (t.sizing == "Fixed size") & (t.start_year == 2008) & (t.calendar == cals[0])].iloc[0]
+    w(f"* **Monthly puts: no.** From 2008 they collected more premium ({money(mf.premium_per_year)} a year per $100k "
+      f"against {money(qf.premium_per_year)} for the quarterly put) but made about the same profit "
+      f"({money(mf.pnl_per_year)} against {money(qf.pnl_per_year)}): the extra premium went out again in put payouts, "
+      f"because a 1-month put is hit by every sharp monthly drop. The worst day from 1990 was "
+      f"{money(bm.worst_day_any_cal_1990)} against {money(bq.worst_day_any_cal_1990)} at worst for the quarterly put, "
+      f"and with the recovery rule the size reached {b.loc[('m_atm', 'Recovery rule'), 'max_size_1990']:.0f}x.")
+    w(f"* **Monthly with 'only if NQ rose last month' is the one place the filter works:** months sold after a down "
+      f"month made {money(m_dn.avg_pnl)} on average, against {money(m_up.avg_pnl)} after an up month. It lifts monthly "
+      f"puts to a Calmar of {b.loc[('m_up', 'Fixed size'), 'calmar_median_2008']:.2f} from 2008 at fixed size, within "
+      f"the quarterly put's range ({qlo:.2f}-{qhi:.2f} across calendars) but below its median of "
+      f"{bq.calmar_median_2008:.2f}; from 1990 it ties the quarterly median "
+      f"({b.loc[('m_up', 'Fixed size'), 'calmar_median_1990']:.2f}). With the recovery rule it needs up to "
+      f"{b.loc[('m_up', 'Recovery rule'), 'max_size_1990']:.0f}x size.")
+    o5, o10 = b.loc[("otm5", "Fixed size")], b.loc[("otm10", "Fixed size")]
+    o25 = b.loc[("otm25", "Fixed size")]
+    oe_r, base_r = b.loc[("otm5_e", "Recovery rule")], b.loc[("base", "Recovery rule")]
+    w(f"* **OTM puts: no.** They win more often ({100 * bq.win_rate_1990:.0f}% ATM, {100 * o5.win_rate_1990:.0f}% at 5% OTM, "
+      f"{100 * o10.win_rate_1990:.0f}% at 10% OTM, since 1990) but earn less, and Calmar from 2008 fell from "
+      f"{bq.calmar_median_2008:.2f} to {min(o25.calmar_median_2008, o5.calmar_median_2008, o10.calmar_median_2008):.2f}-"
+      f"{max(o25.calmar_median_2008, o5.calmar_median_2008, o10.calmar_median_2008):.2f} at fixed size; from 1990 it is "
+      f"about the same. With the recovery rule the smaller premium needs bigger multiples (up to "
+      f"{max(b.loc[(i, 'Recovery rule'), 'max_size_1990'] for i in ('otm25', 'otm5', 'otm10')):.0f}x). Starting the hedge at "
+      f"the ATM level (5% OTM, hedge from 5% below entry) shrinks the recovery rule's worst day from "
+      f"{money(base_r.worst_day_any_cal_1990)} to {money(oe_r.worst_day_any_cal_1990)}, but profit from 2008 falls from "
+      f"{money(base_r.pnl_per_year_2008)} to {money(oe_r.pnl_per_year_2008)} a year.")
+    w("* **Nothing here beats the baseline** (ATM, quarterly, -5% hedge to expiry) at fixed size from 2008; from 1990 "
+      "the filtered variants score higher on some calendars and lower on others.")
+    w("* Full results: [`results/ideas_study.csv`](../results/ideas_study.csv), "
+      "[`results/ideas_summary.csv`](../results/ideas_summary.csv), "
+      "[`results/ideas_after_up_down.csv`](../results/ideas_after_up_down.csv).\n")
     return L
 
 

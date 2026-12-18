@@ -65,6 +65,7 @@ class Sizing:
     max_mult: float = np.inf           # cap on the size multiplier
     extra_profit: float = 0.0          # extra target as fraction of deficit
     trend_filter: bool = False         # only sell when NDX > 200-day average at the roll
+    up_filter: bool = False            # only sell when NDX rose since the previous roll
     dd_limit: float | None = None      # e.g. 0.5: never size so a stress move breaks -50% from the equity high
     dd_stress: float = 0.40            # NQ fall by expiry the drawdown limit is sized against
 
@@ -110,6 +111,7 @@ class Cycle:
     atm: np.ndarray                    # ATM vol for the remaining maturity each day
     src: str                           # IV source at entry
     trend_up: bool = True              # NDX close above its 200-day average at entry
+    prev_up: bool = True               # NDX closed higher at this roll than at the previous roll
 
     @property
     def F0(self) -> float:
@@ -123,7 +125,7 @@ def build_cycles(df: pd.DataFrame, vol: pd.DataFrame, months=(3, 6, 9, 12), star
     exps = expiry_dates(dates, months, start)
     ma200 = df.ndx.rolling(200, min_periods=150).mean()
     cycles: list[Cycle] = []
-    for e0, e1 in zip(exps[:-1], exps[1:]):
+    for j, (e0, e1) in enumerate(zip(exps[:-1], exps[1:])):
         if e0 > dates[-1]:
             break
         i0 = dates.get_loc(e0)
@@ -142,7 +144,8 @@ def build_cycles(df: pd.DataFrame, vol: pd.DataFrame, months=(3, 6, 9, 12), star
             continue  # inputs not available yet at the very start
         cycles.append(Cycle(entry=e0, expiry=e1, open=e1 > dates[-1], dates=d, S=S, F=F, tau=tau, r=r,
                             atm=atm, src=str(vol.vxn_src.iloc[i0]),
-                            trend_up=bool(df.ndx.iloc[i0] > ma200.iloc[i0])))
+                            trend_up=bool(df.ndx.iloc[i0] > ma200.iloc[i0]),
+                            prev_up=bool(j == 0 or df.ndx.iloc[i0] > df.ndx.loc[exps[j - 1]])))
     return cycles
 
 
@@ -312,6 +315,8 @@ def run_sizing(units: list[UnitCycle], sz: Sizing, mp: MarketParams, name: str =
             raise ValueError(sz.mode)
         m = min(m, sz.max_mult)
         if sz.trend_filter and not c.trend_up:
+            m = 0.0
+        if sz.up_filter and not c.prev_up:
             m = 0.0
         dd_budget, m_dd = np.nan, np.inf
         if sz.dd_limit is not None:

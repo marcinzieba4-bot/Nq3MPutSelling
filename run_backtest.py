@@ -17,6 +17,7 @@ import pandas as pd
 
 from nqput import analysis as A
 from nqput import combo
+from nqput import ideas
 from nqput.backtest import MarketParams
 from nqput.data import download_all, load_market_data
 from nqput.volmodel import VolParams
@@ -137,6 +138,12 @@ def main() -> None:
     imp.round(4).to_csv(RES / "improvement_study.csv", index=False)
     h5["improve"] = A.improvement_summary(imp)
     h5["improve"].round(4).to_csv(RES / "improvement_summary.csv", index=False)
+    # only after an up quarter, monthly puts, OTM puts (all with the -5% hedge)
+    it = ideas.idea_study(df, vp, mp)
+    it.round(4).to_csv(RES / "ideas_study.csv", index=False)
+    h5["ideas"] = {"table": it, "summary": ideas.idea_summary(it), "updown": ideas.after_up_down(df, vp, mp)}
+    h5["ideas"]["summary"].round(4).to_csv(RES / "ideas_summary.csv", index=False)
+    h5["ideas"]["updown"].round(4).to_csv(RES / "ideas_after_up_down.csv", index=False)
     camp["h5"] = h5
 
     if (PYRAMID / "equity_daily.csv").exists():

@@ -1,0 +1,5 @@
+cadence,prev_up,trades,avg_pnl,avg_premium,loss_share,total_pnl
+monthly,False,158,-18.8476,3065.4005,0.4241,-2977.9136
+monthly,True,284,370.6392,2228.747,0.3204,105261.5195
+quarterly,False,134,1072.723,5866.247,0.5075,143744.8757
+quarterly,True,306,902.0859,4285.024,0.4183,276038.2807
